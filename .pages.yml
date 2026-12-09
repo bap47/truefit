@@ -106,6 +106,17 @@ content:
         - value: '2'
           label: Phóng 200%
       description: Phóng to vào đúng phần đã chọn ở ô trên
+    - name: ti_le
+      label: Tỉ lệ khung ảnh
+      type: select
+      default: 4-3
+      options:
+        values:
+        - value: 4-3
+          label: Ngang 4:3 (ảnh 1200×900)
+        - value: 1-1
+          label: Vuông 1:1 (ảnh 900×900)
+      description: Khung ảnh trên thẻ và ảnh lớn đầu trang của riêng mục này
     - name: mo_ta
       label: Mô tả ngắn (hiện khi tìm Google / gửi link)
       type: text
@@ -209,6 +220,17 @@ content:
         - value: '2'
           label: Phóng 200%
       description: Phóng to vào đúng phần đã chọn ở ô trên
+    - name: ti_le
+      label: Tỉ lệ khung ảnh
+      type: select
+      default: 4-3
+      options:
+        values:
+        - value: 4-3
+          label: Ngang 4:3 (ảnh 1200×900)
+        - value: 1-1
+          label: Vuông 1:1 (ảnh 900×900)
+      description: Khung ảnh trên thẻ và ảnh lớn đầu trang của riêng mục này
     - name: mo_ta
       label: Mô tả ngắn (hiện khi tìm Google / gửi link)
       type: text
@@ -341,6 +363,17 @@ content:
         - value: '2'
           label: Phóng 200%
       description: Phóng to vào đúng phần đã chọn ở ô trên
+    - name: ti_le
+      label: Tỉ lệ khung ảnh
+      type: select
+      default: 4-3
+      options:
+        values:
+        - value: 4-3
+          label: Ngang 4:3 (ảnh 1200×900)
+        - value: 1-1
+          label: Vuông 1:1 (ảnh 900×900)
+      description: Khung ảnh trên thẻ và ảnh lớn đầu trang của riêng mục này
     - name: san_pham
       label: Sản phẩm đã làm
       type: reference
@@ -466,6 +499,17 @@ content:
         - value: '2'
           label: Phóng 200%
       description: Phóng to vào đúng phần đã chọn ở ô trên
+    - name: ti_le
+      label: Tỉ lệ khung ảnh
+      type: select
+      default: 4-3
+      options:
+        values:
+        - value: 4-3
+          label: Ngang 4:3 (ảnh 1200×900)
+        - value: 1-1
+          label: Vuông 1:1 (ảnh 900×900)
+      description: Khung ảnh trên thẻ và ảnh lớn đầu trang của riêng mục này
     - name: san_pham
       label: Sản phẩm đã làm
       type: reference
