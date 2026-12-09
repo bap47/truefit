@@ -37,6 +37,26 @@ content:
         search: title
         value: '{path}'
         label: '{title}'
+    - name: an_dong_phuc
+      label: 🙈 Đồng phục đang ẩn khỏi web
+      type: reference
+      list: true
+      options:
+        collection: sp_dong_phuc
+        search: title
+        value: '{path}'
+        label: '{title}'
+      description: Muốn ẩn sản phẩm nào thì bấm ✕ ở danh sách trên rồi chọn nó ở đây (và ngược lại để hiện lại). Lưu xong web tự cập nhật ô «Ẩn khỏi web» của sản phẩm
+    - name: an_qua_tang
+      label: 🙈 Quà tặng đang ẩn khỏi web
+      type: reference
+      list: true
+      options:
+        collection: sp_qua_tang
+        search: title
+        value: '{path}'
+        label: '{title}'
+      description: Giống ô trên, dành cho sản phẩm quà tặng
   - name: sp_dong_phuc
     label: 👕 Đồng phục
     type: collection
