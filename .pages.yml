@@ -312,6 +312,26 @@ content:
         search: title
         value: '{path}'
         label: '{title}'
+    - name: an_qua_tang
+      label: 🙈 Đối tác quà tặng đang ẩn khỏi web
+      type: reference
+      list: true
+      options:
+        collection: kh_qua_tang
+        search: title
+        value: '{path}'
+        label: '{title} – {tieu_de_bai}'
+      description: Ẩn = Add item chọn đối tác rồi Save. Hiện lại = bấm ✕ rồi Save
+    - name: an_dong_phuc
+      label: 🙈 Đối tác đồng phục đang ẩn khỏi web
+      type: reference
+      list: true
+      options:
+        collection: kh_dong_phuc
+        search: title
+        value: '{path}'
+        label: '{title}'
+      description: Ẩn = Add item chọn đối tác rồi Save. Hiện lại = bấm ✕ rồi Save
   - name: kh_dong_phuc
     label: 👕 Đối tác đồng phục
     type: collection
@@ -322,6 +342,7 @@ content:
       fields:
       - san_pham
       - title
+      - an
       default:
         sort: ngay_tao
         order: asc
@@ -441,6 +462,10 @@ content:
       label: 'Câu chuyện ④ Kết quả'
       type: text
       description: 'Giao bao nhiêu, đúng hạn, phản hồi của khách. Mẹo: xuống dòng 2 lần để tách đoạn, bọc **chữ** để in đậm'
+    - name: an
+      label: Ẩn khỏi web
+      type: boolean
+      default: false
     - name: ngay_tao
       label: Ngày thêm (tự động – mục mới tự xếp sau cùng)
       type: date
@@ -458,6 +483,7 @@ content:
       fields:
       - tieu_de_bai
       - title
+      - an
       default:
         sort: ngay_tao
         order: asc
@@ -578,6 +604,10 @@ content:
       label: 'Câu chuyện ④ Kết quả'
       type: text
       description: 'Giao bao nhiêu, đúng hạn, phản hồi của khách. Mẹo: xuống dòng 2 lần để tách đoạn, bọc **chữ** để in đậm'
+    - name: an
+      label: Ẩn khỏi web
+      type: boolean
+      default: false
     - name: ngay_tao
       label: Ngày thêm (tự động – mục mới tự xếp sau cùng)
       type: date
