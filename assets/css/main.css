@@ -1112,3 +1112,7 @@ main#noi-dung:has(+ .tf-footer:not(.tf-footer--home)) > section:last-child { pad
 .tf-social { flex-wrap: nowrap; }
 .tf-social a { flex: 0 1 40px; width: auto; height: auto; aspect-ratio: 1; min-width: 30px; }
 .tf-social svg { width: 50%; height: 50%; max-width: 20px; max-height: 20px; }
+
+/* Tỉ lệ khung ảnh chọn trong CMS (ti_le): 1-1 = vuông 900×900, mặc định 4:3 */
+.tf-story__img[data-tile="1-1"] { aspect-ratio: 1 / 1; }
+.tf-pd__media[data-tile="1-1"] .tf-pd__main { aspect-ratio: 1 / 1 !important; flex: none !important; min-height: 0 !important; }
