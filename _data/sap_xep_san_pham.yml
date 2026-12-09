@@ -20,7 +20,6 @@ qua_tang:
   - _san_pham/qua-tang/tui-day-rut.md
   - _san_pham/qua-tang/non-luoi-trai.md
   - _san_pham/qua-tang/huy-hieu.md
-  - _san_pham/qua-tang/pin-cai-ao.md
   - _san_pham/qua-tang/nam-cham-tu-lanh.md
   - _san_pham/qua-tang/strap-lanyard.md
   - _san_pham/qua-tang/binh-giu-nhiet.md
@@ -31,3 +30,6 @@ qua_tang:
   - _san_pham/qua-tang/tui-det-kim.md
   - _san_pham/qua-tang/vo.md
   - _san_pham/qua-tang/khan-tam-khan-chay-bo.md
+an_dong_phuc: []
+an_qua_tang:
+  - _san_pham/qua-tang/pin-cai-ao.md
