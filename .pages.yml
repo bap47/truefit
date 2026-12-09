@@ -58,12 +58,23 @@ content:
       type: string
       required: true
       description: 'Muốn tự chọn chỗ xuống dòng thì gõ dấu | tại đó (VD: Đại sứ quán Việt Nam | tại Brunei)'
+    - name: ti_le
+      label: Tỉ lệ khung ảnh
+      type: select
+      default: 4-3
+      options:
+        values:
+        - value: 4-3
+          label: Ngang 4:3 (ảnh 1200×900)
+        - value: 1-1
+          label: Vuông 1:1 (ảnh 900×900)
+      description: Khung ảnh trên thẻ và ảnh lớn đầu trang của riêng mục này
     - name: thu_vien
       label: Hình ảnh sản phẩm
       type: image
       options:
         multiple: true
-      description: 'Ảnh ngang 1200×900 (JPG/WebP, dưới 500KB). Chọn được nhiều ảnh, kéo ⋮⋮ để đổi thứ tự. Ảnh đầu tiên là ảnh chính trên thẻ và đầu trang. Bấm ảnh trên web để xem to.'
+      description: 'Kích thước theo ô «Tỉ lệ khung ảnh» ngay trên: 4:3 → 1200×900, 1:1 → 900×900 (JPG/WebP, dưới 500KB). Chọn được nhiều ảnh, kéo ⋮⋮ để đổi thứ tự. Ảnh đầu tiên là ảnh chính trên thẻ và đầu trang. Bấm ảnh trên web để xem to.'
     - name: can_anh
       label: Ảnh bìa – phần muốn thấy
       type: select
@@ -106,17 +117,6 @@ content:
         - value: '2'
           label: Phóng 200%
       description: Phóng to vào đúng phần đã chọn ở ô trên
-    - name: ti_le
-      label: Tỉ lệ khung ảnh
-      type: select
-      default: 4-3
-      options:
-        values:
-        - value: 4-3
-          label: Ngang 4:3 (ảnh 1200×900)
-        - value: 1-1
-          label: Vuông 1:1 (ảnh 900×900)
-      description: Khung ảnh trên thẻ và ảnh lớn đầu trang của riêng mục này
     - name: mo_ta
       label: Mô tả ngắn (hiện khi tìm Google / gửi link)
       type: text
@@ -172,12 +172,23 @@ content:
       type: string
       required: true
       description: 'Muốn tự chọn chỗ xuống dòng thì gõ dấu | tại đó (VD: Đại sứ quán Việt Nam | tại Brunei)'
+    - name: ti_le
+      label: Tỉ lệ khung ảnh
+      type: select
+      default: 4-3
+      options:
+        values:
+        - value: 4-3
+          label: Ngang 4:3 (ảnh 1200×900)
+        - value: 1-1
+          label: Vuông 1:1 (ảnh 900×900)
+      description: Khung ảnh trên thẻ và ảnh lớn đầu trang của riêng mục này
     - name: thu_vien
       label: Hình ảnh sản phẩm
       type: image
       options:
         multiple: true
-      description: 'Ảnh ngang 1200×900 (JPG/WebP, dưới 500KB). Chọn được nhiều ảnh, kéo ⋮⋮ để đổi thứ tự. Ảnh đầu tiên là ảnh chính trên thẻ và đầu trang. Bấm ảnh trên web để xem to.'
+      description: 'Kích thước theo ô «Tỉ lệ khung ảnh» ngay trên: 4:3 → 1200×900, 1:1 → 900×900 (JPG/WebP, dưới 500KB). Chọn được nhiều ảnh, kéo ⋮⋮ để đổi thứ tự. Ảnh đầu tiên là ảnh chính trên thẻ và đầu trang. Bấm ảnh trên web để xem to.'
     - name: can_anh
       label: Ảnh bìa – phần muốn thấy
       type: select
@@ -220,17 +231,6 @@ content:
         - value: '2'
           label: Phóng 200%
       description: Phóng to vào đúng phần đã chọn ở ô trên
-    - name: ti_le
-      label: Tỉ lệ khung ảnh
-      type: select
-      default: 4-3
-      options:
-        values:
-        - value: 4-3
-          label: Ngang 4:3 (ảnh 1200×900)
-        - value: 1-1
-          label: Vuông 1:1 (ảnh 900×900)
-      description: Khung ảnh trên thẻ và ảnh lớn đầu trang của riêng mục này
     - name: mo_ta
       label: Mô tả ngắn (hiện khi tìm Google / gửi link)
       type: text
@@ -315,12 +315,23 @@ content:
       label: Logo
       type: image
       description: PNG nền trong, khoảng 600×400. Không bắt buộc – để trống thì đối tác không hiện ở dải logo trang chủ.
+    - name: ti_le
+      label: Tỉ lệ khung ảnh
+      type: select
+      default: 4-3
+      options:
+        values:
+        - value: 4-3
+          label: Ngang 4:3 (ảnh 1200×900)
+        - value: 1-1
+          label: Vuông 1:1 (ảnh 900×900)
+      description: Khung ảnh trên thẻ và ảnh lớn đầu trang của riêng mục này
     - name: thu_vien
       label: Hình ảnh dự án
       type: image
       options:
         multiple: true
-      description: 'Ảnh ngang 1200×900 (JPG/WebP, dưới 500KB). Chọn được nhiều ảnh, kéo ⋮⋮ để đổi thứ tự. Ảnh đầu tiên là ảnh bìa trên thẻ và ảnh lớn đầu trang. Để trống sẽ lấy hình sản phẩm.'
+      description: 'Kích thước theo ô «Tỉ lệ khung ảnh» ngay trên: 4:3 → 1200×900, 1:1 → 900×900 (JPG/WebP, dưới 500KB). Chọn được nhiều ảnh, kéo ⋮⋮ để đổi thứ tự. Ảnh đầu tiên là ảnh bìa trên thẻ và ảnh lớn đầu trang. Để trống sẽ lấy hình sản phẩm.'
     - name: can_anh
       label: Ảnh bìa – phần muốn thấy
       type: select
@@ -363,17 +374,6 @@ content:
         - value: '2'
           label: Phóng 200%
       description: Phóng to vào đúng phần đã chọn ở ô trên
-    - name: ti_le
-      label: Tỉ lệ khung ảnh
-      type: select
-      default: 4-3
-      options:
-        values:
-        - value: 4-3
-          label: Ngang 4:3 (ảnh 1200×900)
-        - value: 1-1
-          label: Vuông 1:1 (ảnh 900×900)
-      description: Khung ảnh trên thẻ và ảnh lớn đầu trang của riêng mục này
     - name: san_pham
       label: Sản phẩm đã làm
       type: reference
@@ -451,12 +451,23 @@ content:
       label: Logo
       type: image
       description: PNG nền trong, khoảng 600×400. Không bắt buộc – để trống thì đối tác không hiện ở dải logo trang chủ.
+    - name: ti_le
+      label: Tỉ lệ khung ảnh
+      type: select
+      default: 4-3
+      options:
+        values:
+        - value: 4-3
+          label: Ngang 4:3 (ảnh 1200×900)
+        - value: 1-1
+          label: Vuông 1:1 (ảnh 900×900)
+      description: Khung ảnh trên thẻ và ảnh lớn đầu trang của riêng mục này
     - name: thu_vien
       label: Hình ảnh dự án
       type: image
       options:
         multiple: true
-      description: 'Ảnh ngang 1200×900 (JPG/WebP, dưới 500KB). Chọn được nhiều ảnh, kéo ⋮⋮ để đổi thứ tự. Ảnh đầu tiên là ảnh bìa trên thẻ và ảnh lớn đầu trang. Để trống sẽ lấy hình sản phẩm.'
+      description: 'Kích thước theo ô «Tỉ lệ khung ảnh» ngay trên: 4:3 → 1200×900, 1:1 → 900×900 (JPG/WebP, dưới 500KB). Chọn được nhiều ảnh, kéo ⋮⋮ để đổi thứ tự. Ảnh đầu tiên là ảnh bìa trên thẻ và ảnh lớn đầu trang. Để trống sẽ lấy hình sản phẩm.'
     - name: can_anh
       label: Ảnh bìa – phần muốn thấy
       type: select
@@ -499,17 +510,6 @@ content:
         - value: '2'
           label: Phóng 200%
       description: Phóng to vào đúng phần đã chọn ở ô trên
-    - name: ti_le
-      label: Tỉ lệ khung ảnh
-      type: select
-      default: 4-3
-      options:
-        values:
-        - value: 4-3
-          label: Ngang 4:3 (ảnh 1200×900)
-        - value: 1-1
-          label: Vuông 1:1 (ảnh 900×900)
-      description: Khung ảnh trên thẻ và ảnh lớn đầu trang của riêng mục này
     - name: san_pham
       label: Sản phẩm đã làm
       type: reference
