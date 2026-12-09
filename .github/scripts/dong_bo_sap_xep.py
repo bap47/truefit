@@ -1,10 +1,11 @@
 # Tự đồng bộ danh sách "Sắp xếp thứ tự": bỏ mục đã xoá, thêm mục mới vào cuối.
-# Sản phẩm: danh sách "Đang ẩn" (an_dong_phuc / an_qua_tang) đồng bộ hai chiều với ô "Ẩn khỏi web" (an) của từng sản phẩm.
-#  - Lần đẩy có sửa trang Sắp xếp  -> danh sách quyết định, ghi lại ô "Ẩn khỏi web" trong từng sản phẩm.
-#  - Lần đẩy chỉ sửa sản phẩm      -> ô "Ẩn khỏi web" quyết định, chuyển mục sang/ra khỏi danh sách "Đang ẩn".
+# Sản phẩm + Đối tác: danh sách "Đang ẩn" (an_dong_phuc / an_qua_tang) đồng bộ hai chiều với ô "Ẩn khỏi web" (an) của từng mục.
+#  - Lần đẩy có sửa trang Sắp xếp  -> danh sách quyết định, ghi lại ô "Ẩn khỏi web" trong từng mục.
+#  - Lần đẩy chỉ sửa sản phẩm/đối tác     -> ô "Ẩn khỏi web" quyết định, chuyển mục sang/ra khỏi danh sách "Đang ẩn".
 import os, re, glob, subprocess
 
 XEP_SP = '_data/sap_xep_san_pham.yml'
+XEP_KH = '_data/sap_xep_doi_tac.yml'
 
 def ngay(p):
     try:
@@ -64,11 +65,11 @@ def file_da_sua():
     return None  # không rõ -> coi như chỉ sửa sản phẩm
 
 da_sua = file_da_sua()
-list_quyet = da_sua is not None and XEP_SP in da_sua
 
 for file, goc, thu_tu, co_an in [(XEP_SP, '_san_pham', ['dong_phuc', 'qua_tang'], True),
-                                 ('_data/sap_xep_doi_tac.yml', '_khach_hang', ['qua_tang', 'dong_phuc'], False)]:
+                                 (XEP_KH, '_khach_hang', ['qua_tang', 'dong_phuc'], True)]:
     ds = doc(file)
+    list_quyet = da_sua is not None and file in da_sua
     for k in thu_tu:
         thu_muc = goc + '/' + k.replace('_', '-')
         co = sorted(glob.glob(thu_muc + '/*.md'), key=lambda p: (ngay(p), p))
