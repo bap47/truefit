@@ -8,4 +8,5 @@ mo_ta: Khăn bandana in logo thương hiệu, phù hợp làm quà sự kiện, 
   Liên hệ TrueFit để được tư vấn và báo giá.
 an: false
 ngay_tao: 2026-10-01T08:13
+thu_tu: 2
 ---

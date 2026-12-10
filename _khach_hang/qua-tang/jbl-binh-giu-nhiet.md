@@ -13,4 +13,5 @@ noi_bat: false
 tieu_de_bai: Bình giữ nhiệt
 ngay_tao: 2026-10-01T08:07
 an: false
+thu_tu: 8
 ---

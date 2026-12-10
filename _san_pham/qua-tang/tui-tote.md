@@ -11,4 +11,5 @@ chat_lieu: Kaki, canvas
 ban_chay: false
 an: false
 ngay_tao: 2026-10-01T08:00
+thu_tu: 5
 ---

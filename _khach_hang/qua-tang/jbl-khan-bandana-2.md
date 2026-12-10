@@ -15,4 +15,5 @@ tieu_de_bai: Khăn bandana
 an: false
 ngay_tao: 2026-12-09T18:24
 sp_lien_quan: []
+thu_tu: 13
 ---

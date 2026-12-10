@@ -11,4 +11,5 @@ chat_lieu: Cá sấu 100%, Cá sấu 65/35, Cá sấu poly
 ban_chay: false
 an: false
 ngay_tao: 2026-10-01T08:00
+thu_tu: 1
 ---

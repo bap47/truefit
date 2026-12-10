@@ -13,4 +13,5 @@ da_may: 70 áo
 noi_bat: false
 ngay_tao: 2026-10-01T08:20
 an: false
+thu_tu: 2
 ---

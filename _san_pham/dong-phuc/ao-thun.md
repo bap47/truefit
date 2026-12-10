@@ -11,4 +11,5 @@ chat_lieu: Cotton 100%, Cotton 65/35, Cá sấu poly
 ban_chay: false
 an: false
 ngay_tao: 2026-10-01T08:01
+thu_tu: 2
 ---

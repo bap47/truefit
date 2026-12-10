@@ -14,4 +14,5 @@ gom:
 dat_tu: 100 áo
 an: false
 ngay_tao: 2026-10-01T08:07
+thu_tu: 7
 ---

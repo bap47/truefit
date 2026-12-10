@@ -11,4 +11,5 @@ chat_lieu: Kaki
 ban_chay: false
 an: false
 ngay_tao: 2026-10-01T08:06
+thu_tu: 6
 ---

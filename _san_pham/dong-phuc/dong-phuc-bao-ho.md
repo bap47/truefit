@@ -11,4 +11,5 @@ dat_tu: 20 bộ
 chat_lieu: Kaki
 an: false
 ngay_tao: 2026-10-01T08:02
+thu_tu: 4
 ---

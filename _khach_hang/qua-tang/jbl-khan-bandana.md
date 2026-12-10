@@ -14,4 +14,5 @@ noi_bat: false
 tieu_de_bai: Khăn bandana
 ngay_tao: 2026-10-01T08:01
 an: false
+thu_tu: 5
 ---

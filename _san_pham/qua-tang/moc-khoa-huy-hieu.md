@@ -8,4 +8,5 @@ mo_ta: In hoặc thêu logo theo yêu cầu. Liên hệ TrueFit để được t
   và báo giá.
 an: false
 ngay_tao: 2026-10-01T09:02
+thu_tu: 3
 ---
