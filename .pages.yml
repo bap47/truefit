@@ -158,6 +158,10 @@ content:
       label: Ẩn khỏi web
       type: boolean
       default: false
+    - name: thu_tu
+      label: Thứ tự (tự động)
+      type: number
+      readonly: true
     - name: ngay_tao
       label: Ngày thêm (tự động – mục mới tự xếp sau cùng)
       type: date
@@ -272,6 +276,10 @@ content:
       label: Ẩn khỏi web
       type: boolean
       default: false
+    - name: thu_tu
+      label: Thứ tự (tự động)
+      type: number
+      readonly: true
     - name: ngay_tao
       label: Ngày thêm (tự động – mục mới tự xếp sau cùng)
       type: date
@@ -460,6 +468,10 @@ content:
       label: Ẩn khỏi web
       type: boolean
       default: false
+    - name: thu_tu
+      label: Thứ tự (tự động)
+      type: number
+      readonly: true
     - name: ngay_tao
       label: Ngày thêm (tự động – mục mới tự xếp sau cùng)
       type: date
@@ -602,6 +614,10 @@ content:
       label: Ẩn khỏi web
       type: boolean
       default: false
+    - name: thu_tu
+      label: Thứ tự (tự động)
+      type: number
+      readonly: true
     - name: ngay_tao
       label: Ngày thêm (tự động – mục mới tự xếp sau cùng)
       type: date
