@@ -107,13 +107,20 @@ def doi_bst(it):
         o['reorder'] = {'key': 'thu_tu'}            # kéo thả thứ tự ngay trong danh sách
         o['description'] = 'Kéo thả để đổi thứ tự (nút sắp xếp trên danh sách). Bật «Ẩn khỏi web» trong từng mục để ẩn.'
         o['table_columns'] = ['title'] + (['tieu_de_bai'] if 'tieu_de_bai' in ten else []) + ['an']
+    duong_web = {'_san_pham': 'san-pham', '_khach_hang': 'khach-hang', '_chinh_sach': 'chinh-sach', '_quy_trinh': 'quy-trinh'}
+    goc_web = duong_web.get(it['path'].split('/')[0])
+    if goc_web: o['preview_path'] = goc_web + '/{{slug}}/'   # nút «Xem trên web»
     if 'thu_vien' in ten: o['thumbnail'] = ['thu_vien.*', 'logo'] if 'logo' in ten else ['thu_vien.*']
     elif 'anh' in ten: o['thumbnail'] = 'anh'
     return o
 
 def doi_file(it):
-    return {'name': it['name'], 'label': it.get('label') or it['name'], 'file': it['path'],
-            'fields': [x for x in (doi_truong(f) for f in it.get('fields') or []) if x]}
+    o = {'name': it['name'], 'label': it.get('label') or it['name'], 'file': it['path'],
+         'fields': [x for x in (doi_truong(f) for f in it.get('fields') or []) if x]}
+    if it['path'].startswith('_data/trang_chu/'): o['preview_path'] = '/'
+    elif it['path'] == '_data/sap_xep_san_pham.yml': o['preview_path'] = 'san-pham/'
+    elif it['path'] == '_data/sap_xep_doi_tac.yml': o['preview_path'] = 'khach-hang/'
+    return o
 
 def bo_bieu_tuong(s):
     return re.sub(r'^\W+\s*', '', s or '').strip()
@@ -143,7 +150,7 @@ cfg = {
                                     'delete': 'Xoá {{collection}} “{{slug}}” (Sveltia CMS)', 'uploadMedia': 'Tải ảnh “{{path}}” (Sveltia CMS)', 'deleteMedia': 'Xoá ảnh “{{path}}” (Sveltia CMS)'}},
     'app_title': 'TrueFit – Quản lý nội dung',
     'site_url': 'https://truefituniform.shop',
-    'show_preview_links': False,
+    'show_preview_links': True,
     'media_folder': media.get('input', 'assets/uploads'),
     'public_folder': media.get('output', '/assets/uploads'),
     'slug': {'encoding': 'ascii', 'clean_accents': True, 'sanitize_replacement': '-'},
