@@ -21,6 +21,107 @@ slug:
   clean_accents: true
   sanitize_replacement: '-'
 collections:
+- name: g_san_pham_xep
+  label: ↕️ Sắp xếp sản phẩm
+  files:
+  - name: xep_san_pham
+    label: ↕️ Sắp xếp sản phẩm
+    file: _data/sap_xep_san_pham.yml
+    fields:
+    - name: dong_phuc
+      label: 👕 Sản phẩm đồng phục
+      required: false
+      fields:
+      - name: muc
+        label: Mục
+        required: false
+        widget: select
+        options:
+        - label: Tạp dề
+          value: _san_pham/dong-phuc/tap-de.md
+        - label: Áo bảo hộ
+          value: _san_pham/dong-phuc/ao-bao-ho.md
+        - label: Áo khoác gió
+          value: _san_pham/dong-phuc/ao-khoac-gio.md
+        - label: Áo thun cổ tròn
+          value: _san_pham/dong-phuc/ao-thun.md
+        - label: Áo thun cổ trụ
+          value: _san_pham/dong-phuc/ao-polo.md
+        - label: Đồ bảo hộ
+          value: _san_pham/dong-phuc/dong-phuc-bao-ho.md
+        - label: Đồng phục công sở
+          value: _san_pham/dong-phuc/dong-phuc-cong-so.md
+        - label: Đồng phục học sinh
+          value: _san_pham/dong-phuc/dong-phuc-hoc-sinh.md
+        dropdown_threshold: 0
+      - name: an
+        label: Ẩn khỏi web
+        required: false
+        default: false
+        widget: boolean
+      widget: list
+      summary: '{{muc}}'
+    - name: qua_tang
+      label: 🎁 Sản phẩm quà tặng
+      required: false
+      fields:
+      - name: muc
+        label: Mục
+        required: false
+        widget: select
+        options:
+        - label: Balo
+          value: _san_pham/qua-tang/balo.md
+        - label: Bình giữ nhiệt
+          value: _san_pham/qua-tang/binh-giu-nhiet.md
+        - label: Bút
+          value: _san_pham/qua-tang/but.md
+        - label: Huy hiệu
+          value: _san_pham/qua-tang/huy-hieu.md
+        - label: Khăn bandana
+          value: _san_pham/qua-tang/khan-bandana.md
+        - label: Khăn tắm, khăn chạy bộ
+          value: _san_pham/qua-tang/khan-tam-khan-chay-bo.md
+        - label: Lót ly gốm
+          value: _san_pham/qua-tang/lot-ly-gom.md
+        - label: Mini bag
+          value: _san_pham/qua-tang/mini-bag.md
+        - label: Móc khóa - Huy hiệu
+          value: _san_pham/qua-tang/moc-khoa-huy-hieu.md
+        - label: Nam châm hít tủ lạnh
+          value: _san_pham/qua-tang/nam-cham-tu-lanh.md
+        - label: Notebook
+          value: _san_pham/qua-tang/notebook.md
+        - label: Nón lưỡi trai
+          value: _san_pham/qua-tang/non-luoi-trai.md
+        - label: Pin cài áo
+          value: _san_pham/qua-tang/pin-cai-ao.md
+        - label: Pouch
+          value: _san_pham/qua-tang/pouch.md
+        - label: Strap - Lanyard
+          value: _san_pham/qua-tang/strap-lanyard.md
+        - label: Toiletry bag
+          value: _san_pham/qua-tang/toiletry-bag.md
+        - label: Túi chéo
+          value: _san_pham/qua-tang/tui-cheo.md
+        - label: Túi dây rút
+          value: _san_pham/qua-tang/tui-day-rut.md
+        - label: Túi dệt kim - Knit Tote Bag
+          value: _san_pham/qua-tang/tui-det-kim.md
+        - label: Túi tote
+          value: _san_pham/qua-tang/tui-tote.md
+        - label: Túi đeo bao tử - Crossbody
+          value: _san_pham/qua-tang/tui-deo-bao-tu.md
+        - label: Vớ
+          value: _san_pham/qua-tang/vo.md
+        dropdown_threshold: 0
+      - name: an
+        label: Ẩn khỏi web
+        required: false
+        default: false
+        widget: boolean
+      widget: list
+      summary: '{{muc}}'
 - name: sp_dong_phuc
   label: 👕 Đồng phục
   folder: _san_pham/dong-phuc
@@ -264,6 +365,101 @@ collections:
   thumbnail:
   - thu_vien.*
 - divider: true
+- name: g_doi_tac_xep
+  label: ↕️ Sắp xếp đối tác
+  files:
+  - name: xep_doi_tac
+    label: ↕️ Sắp xếp đối tác
+    file: _data/sap_xep_doi_tac.yml
+    fields:
+    - name: qua_tang
+      label: 🎁 Đối tác quà tặng
+      required: false
+      fields:
+      - name: muc
+        label: Mục
+        required: false
+        widget: select
+        options:
+        - label: JBL – Bình giữ nhiệt
+          value: _khach_hang/qua-tang/jbl-binh-giu-nhiet.md
+        - label: JBL – Combo 4 pin cánh bướm
+          value: _khach_hang/qua-tang/jbl-pin-canh-buom.md
+        - label: JBL – Combo túi pouch + túi tote
+          value: _khach_hang/qua-tang/jbl-combo-pouch-tote.md
+        - label: JBL – Khăn bandana
+          value: _khach_hang/qua-tang/jbl-khan-bandana-2.md
+        - label: JBL – Khăn bandana
+          value: _khach_hang/qua-tang/jbl-khan-bandana.md
+        - label: JBL – Mini bag
+          value: _khach_hang/qua-tang/jbl.md
+        - label: JBL – Quạt
+          value: _khach_hang/qua-tang/jbl-quat.md
+        - label: JBL – Sổ tay
+          value: _khach_hang/qua-tang/jbl-so-tay.md
+        - label: JBL – Túi mini
+          value: _khach_hang/qua-tang/jbl-tui-mini.md
+        - label: JBL – Túi đa năng
+          value: _khach_hang/qua-tang/jbl-tui-da-nang.md
+        - label: PGI – Khăn bandana
+          value: _khach_hang/qua-tang/pgi.md
+        - label: Quà đáp lễ tốt nghiệp – Lót ly gốm
+          value: _khach_hang/qua-tang/qua-dap-le-tot-nghiep.md
+        - label: Techcombank – Túi tote
+          value: _khach_hang/qua-tang/techcombank.md
+        - label: Đại sứ quán Việt Nam tại Brunei – Túi pouch đa năng
+          value: _khach_hang/qua-tang/dai-su-quan-viet-nam-brunei.md
+        dropdown_threshold: 0
+      - name: an
+        label: Ẩn khỏi web
+        required: false
+        default: false
+        widget: boolean
+      widget: list
+      summary: '{{muc}}'
+    - name: dong_phuc
+      label: 👕 Đối tác đồng phục
+      required: false
+      fields:
+      - name: muc
+        label: Mục
+        required: false
+        widget: select
+        options:
+        - label: Chợ Quảng Ninh
+          value: _khach_hang/dong-phuc/cho-quang-ninh.md
+        - label: Công ty CP Xử lý Môi trường Việt Nam
+          value: _khach_hang/dong-phuc/xu-ly-moi-truong-viet-nam.md
+        - label: Công ty TNHH Cao Phát
+          value: _khach_hang/dong-phuc/cao-phat.md
+        - label: Công ty TNHH Cơ khí Thương Mại D&T
+          value: _khach_hang/dong-phuc/co-khi-dt.md
+        - label: Công ty TNHH TMDV Rồng Đỏ
+          value: _khach_hang/dong-phuc/rong-do.md
+        - label: Công ty TNHH Đầu tư Bất động sản Hausland
+          value: _khach_hang/dong-phuc/hausland.md
+        - label: F88 Đông Nam Bộ
+          value: _khach_hang/dong-phuc/f88.md
+        - label: Gia Nguyễn
+          value: _khach_hang/dong-phuc/gia-nguyen.md
+        - label: Giáo xứ Tân Định
+          value: _khach_hang/dong-phuc/giao-xu-tan-dinh.md
+        - label: Kè Café
+          value: _khach_hang/dong-phuc/ke-cafe.md
+        - label: Prime
+          value: _khach_hang/dong-phuc/prime.md
+        - label: Tenis Club
+          value: _khach_hang/dong-phuc/tenis-club.md
+        - label: Trường TH Hiệp Tân
+          value: _khach_hang/dong-phuc/truong-th-hiep-tan.md
+        dropdown_threshold: 0
+      - name: an
+        label: Ẩn khỏi web
+        required: false
+        default: false
+        widget: boolean
+      widget: list
+      summary: '{{muc}}'
 - name: kh_dong_phuc
   label: 👕 Đối tác đồng phục
   folder: _khach_hang/dong-phuc
