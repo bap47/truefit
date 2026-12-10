@@ -132,16 +132,24 @@ for g in cms.get('content') or []:
         files = [doi_file(x) for x in g['items'] if x.get('type') == 'file' and not x['name'].startswith('xep_')]
         cols = [doi_bst(x) for x in g['items'] if x.get('type') == 'collection']
         if collections: collections.append({'divider': True})
-        for x in xep:  # trang «Sắp xếp thứ tự» giống Pages CMS – mở thẳng 1 lần bấm (singleton)
-            f = doi_file(x)
-            f['label'] = '↕️ Sắp xếp ' + bo_bieu_tuong(g.get('label')).lower()
-            singletons.append(f)
+        # trang «Sắp xếp thứ tự» không đưa vào Sveltia: đã kéo thả ngay trong từng danh sách (nút «Sắp xếp lại»)
         collections.extend(cols)
         if files:
             collections.append({'name': g['name'], 'label': g.get('label') or g['name'], 'files': files})
     elif g.get('type') == 'collection': collections.append(doi_bst(g))
     elif g.get('type') == 'file':
         collections.append({'name': g['name'], 'label': g.get('label') or g['name'], 'files': [doi_file(g)]})
+
+# Menu Sveltia: tên ngắn + biểu tượng gọn (chỉ đổi hiển thị trong Sveltia, không ảnh hưởng Pages CMS)
+MENU = {
+    'sp_dong_phuc': ('Đồng phục', 'checkroom'), 'sp_qua_tang': ('Quà tặng', 'redeem'),
+    'kh_dong_phuc': ('Đối tác đồng phục', 'handshake'), 'kh_qua_tang': ('Đối tác quà tặng', 'handshake'),
+    'g_trang_chu': ('Trang chủ', 'home'), 'quy_trinh': ('Quy trình', 'route'), 'chinh_sach': ('Chính sách', 'policy'),
+    'tin_tuc': ('Tin tức', 'newspaper'), 'g_cai_dat': ('Cài đặt chung', 'settings'),
+}
+for c in collections:
+    if c.get('name') in MENU:
+        c['label'], c['icon'] = MENU[c['name']]
 
 media = cms.get('media') or {}
 cfg = {
@@ -155,7 +163,6 @@ cfg = {
     'public_folder': media.get('output', '/assets/uploads'),
     'slug': {'encoding': 'ascii', 'clean_accents': True, 'sanitize_replacement': '-'},
     'collections': collections,
-    'singletons': singletons,
 }
 hdr = '# TỰ TẠO từ .pages.yml bởi .github/scripts/tao_cau_hinh_sveltia.py – đừng sửa tay file này.\n'
 moi = hdr + yaml.safe_dump(cfg, allow_unicode=True, sort_keys=False, width=1000)
