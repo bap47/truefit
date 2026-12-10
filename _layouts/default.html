@@ -28,6 +28,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   <script>document.documentElement.classList.add('js');</script>
+  {% if page.path %}<meta name="tf-nguon" content="{{ page.path }}">{% endif %}
+  <script>/* Chế độ sửa trực tiếp: mở bằng #sua cuối địa chỉ */try{if(location.hash==='#sua'||localStorage.getItem('tf_sua')==='1'){var tfs=document.createElement('script');tfs.src='{{ '/assets/js/sua.js' | relative_url }}?v={{ site.time | date: '%s' }}';tfs.defer=true;document.head.appendChild(tfs);}}catch(e){}</script>
   {% if page.url == "/" %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"TrueFit","alternateName":"TrueFit Uniform","url":{{ site.url | jsonify }},"logo":{{ '/assets/img/logo-truefit.png' | absolute_url | jsonify }},"description":{{ site.description | jsonify }},"email":{{ site.data.lien_he.email | jsonify }},"telephone":"+84909914059","contactPoint":{"@type":"ContactPoint","telephone":"+84909914059","contactType":"customer service","areaServed":"VN","availableLanguage":"Vietnamese"},"sameAs":["https://www.facebook.com/truefituniform","https://www.instagram.com/truefituniform","https://www.tiktok.com/@truefituniform"]}</script>{% endif %}
 </head>
 <body>
