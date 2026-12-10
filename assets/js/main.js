@@ -211,6 +211,8 @@
       var tr = form.querySelector('[data-trang]'); if (tr) tr.value = location.href;
       send.disabled = true; msg.className = 'tf-qform__msg'; msg.textContent = 'Đang gửi…';
       var fd = new FormData(form), isW3 = /web3forms/.test(form.dataset.ajax), body = fd, hd = { 'Accept': 'application/json' };
+      // Báo ngay qua Telegram (Google Apps Script) – gửi song song, không ảnh hưởng mail
+      if (form.dataset.tg) { try { var tg = new URLSearchParams(); fd.forEach(function (v, k) { if (k !== 'access_key') tg.append(k, v); }); fetch(form.dataset.tg, { method: 'POST', mode: 'no-cors', body: tg }); } catch (er) {} }
       if (isW3) { var o = {}; fd.forEach(function (v, k) { o[k] = v; }); body = JSON.stringify(o); hd['Content-Type'] = 'application/json'; }
       fetch(form.dataset.ajax, { method: 'POST', headers: hd, body: body })
         .then(function (r) { return r.json().then(function (j) { if (!r.ok || String(j.success) === 'false') throw j; return j; }); })
