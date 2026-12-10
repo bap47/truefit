@@ -1314,6 +1314,11 @@ collections:
       hint: Dán mã lấy từ web3forms.com vào đây. Có mã thì form báo giá gửi qua Web3Forms (nhanh hơn), mail về đúng email đã đăng ký mã.
       required: false
       widget: string
+    - name: telegram_url
+      label: Link nhận báo giá qua Telegram
+      hint: Link Google Apps Script (kết thúc bằng /exec). Có link thì mỗi yêu cầu báo giá được báo ngay qua Telegram và lưu vào Google Sheet; mail vẫn nhận như cũ. Để trống = tắt.
+      required: false
+      widget: string
     - name: kenh
       label: Icon liên hệ ở footer
       required: false
