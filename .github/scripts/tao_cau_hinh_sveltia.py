@@ -107,6 +107,10 @@ def doi_bst(it):
         o['reorder'] = {'key': 'thu_tu'}            # kéo thả thứ tự ngay trong danh sách
         o['description'] = 'Kéo thả để đổi thứ tự (nút sắp xếp trên danh sách). Bật «Ẩn khỏi web» trong từng mục để ẩn.'
         o['table_columns'] = ['title'] + (['tieu_de_bai'] if 'tieu_de_bai' in ten else []) + ['an']
+        # nhìn tổng quát: chia nhóm Đang hiện / Đang ẩn + bộ lọc
+        o['view_groups'] = {'groups': [{'name': 'trang_thai', 'label': 'Đang ẩn khỏi web', 'field': 'an', 'eq': True}], 'default': 'trang_thai'}
+        o['view_filters'] = {'filters': [{'name': 'dang_hien', 'label': 'Đang hiện', 'field': 'an', 'ne': True},
+                                         {'name': 'dang_an', 'label': 'Đang ẩn', 'field': 'an', 'eq': True}]}
     duong_web = {'_san_pham': 'san-pham', '_khach_hang': 'khach-hang', '_chinh_sach': 'chinh-sach', '_quy_trinh': 'quy-trinh'}
     goc_web = duong_web.get(it['path'].split('/')[0])
     if goc_web: o['preview_path'] = goc_web + '/{{slug}}/'   # nút «Xem trên web»
