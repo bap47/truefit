@@ -18,45 +18,42 @@ content:
     label: ↕️ Sắp xếp thứ tự (kéo thả)
     type: file
     path: _data/sap_xep_san_pham.yml
+    description: Kéo ⋮⋮ để đổi thứ tự. Tick «Ẩn khỏi web» để ẩn món đó (lưu xong khoảng 30 giây web tự cập nhật)
     fields:
     - name: dong_phuc
       label: 👕 Sản phẩm đồng phục
-      type: reference
+      type: object
       list: true
-      options:
-        collection: sp_dong_phuc
-        search: title
-        value: '{path}'
-        label: '{title}'
+      fields:
+      - name: muc
+        label: Mục
+        type: reference
+        options:
+          collection: sp_dong_phuc
+          search: title
+          value: '{path}'
+          label: '{title}'
+      - name: an
+        label: Ẩn khỏi web
+        type: boolean
+        default: false
     - name: qua_tang
       label: 🎁 Sản phẩm quà tặng
-      type: reference
+      type: object
       list: true
-      options:
-        collection: sp_qua_tang
-        search: title
-        value: '{path}'
-        label: '{title}'
-    - name: an_dong_phuc
-      label: 🙈 Đồng phục đang ẩn khỏi web
-      type: reference
-      list: true
-      options:
-        collection: sp_dong_phuc
-        search: title
-        value: '{path}'
-        label: '{title}'
-      description: Muốn ẩn sản phẩm nào thì bấm ✕ ở danh sách trên rồi chọn nó ở đây (và ngược lại để hiện lại). Lưu xong web tự cập nhật ô «Ẩn khỏi web» của sản phẩm
-    - name: an_qua_tang
-      label: 🙈 Quà tặng đang ẩn khỏi web
-      type: reference
-      list: true
-      options:
-        collection: sp_qua_tang
-        search: title
-        value: '{path}'
-        label: '{title}'
-      description: Giống ô trên, dành cho sản phẩm quà tặng
+      fields:
+      - name: muc
+        label: Mục
+        type: reference
+        options:
+          collection: sp_qua_tang
+          search: title
+          value: '{path}'
+          label: '{title}'
+      - name: an
+        label: Ẩn khỏi web
+        type: boolean
+        default: false
   - name: sp_dong_phuc
     label: 👕 Đồng phục
     type: collection
@@ -293,45 +290,42 @@ content:
     label: ↕️ Sắp xếp thứ tự (kéo thả)
     type: file
     path: _data/sap_xep_doi_tac.yml
+    description: Kéo ⋮⋮ để đổi thứ tự. Tick «Ẩn khỏi web» để ẩn đối tác đó (lưu xong khoảng 30 giây web tự cập nhật)
     fields:
     - name: qua_tang
       label: 🎁 Đối tác quà tặng
-      type: reference
+      type: object
       list: true
-      options:
-        collection: kh_qua_tang
-        search: title
-        value: '{path}'
-        label: '{title} – {tieu_de_bai}'
+      fields:
+      - name: muc
+        label: Mục
+        type: reference
+        options:
+          collection: kh_qua_tang
+          search: title
+          value: '{path}'
+          label: '{title} – {tieu_de_bai}'
+      - name: an
+        label: Ẩn khỏi web
+        type: boolean
+        default: false
     - name: dong_phuc
       label: 👕 Đối tác đồng phục
-      type: reference
+      type: object
       list: true
-      options:
-        collection: kh_dong_phuc
-        search: title
-        value: '{path}'
-        label: '{title}'
-    - name: an_qua_tang
-      label: 🙈 Đối tác quà tặng đang ẩn khỏi web
-      type: reference
-      list: true
-      options:
-        collection: kh_qua_tang
-        search: title
-        value: '{path}'
-        label: '{title} – {tieu_de_bai}'
-      description: Ẩn = Add item chọn đối tác rồi Save. Hiện lại = bấm ✕ rồi Save
-    - name: an_dong_phuc
-      label: 🙈 Đối tác đồng phục đang ẩn khỏi web
-      type: reference
-      list: true
-      options:
-        collection: kh_dong_phuc
-        search: title
-        value: '{path}'
-        label: '{title}'
-      description: Ẩn = Add item chọn đối tác rồi Save. Hiện lại = bấm ✕ rồi Save
+      fields:
+      - name: muc
+        label: Mục
+        type: reference
+        options:
+          collection: kh_dong_phuc
+          search: title
+          value: '{path}'
+          label: '{title}'
+      - name: an
+        label: Ẩn khỏi web
+        type: boolean
+        default: false
   - name: kh_dong_phuc
     label: 👕 Đối tác đồng phục
     type: collection
