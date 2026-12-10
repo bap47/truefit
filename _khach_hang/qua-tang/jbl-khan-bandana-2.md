@@ -3,10 +3,9 @@ title: JBL
 logo: /assets/uploads/Logo2.png
 ti_le: 4-3
 thu_vien:
-  - /assets/uploads/IMG_9880.JPG
-  - /assets/uploads/IMG_9879.JPG
-  - /assets/uploads/IMG_9875.JPG
-  - /assets/uploads/IMG_9884.JPG
+  - /assets/uploads/IMG_9883.JPG
+  - /assets/uploads/IMG_9877.JPG
+  - /assets/uploads/IMG_9884-1.JPG
 can_anh: giua
 phong_to: "1"
 san_pham:
