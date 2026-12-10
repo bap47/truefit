@@ -1111,7 +1111,7 @@ content:
     - name: telegram_url
       label: Link nhận báo giá qua Telegram
       type: string
-      description: 'Link Google Apps Script (kết thúc bằng /exec). Có link thì mỗi yêu cầu báo giá được báo ngay qua Telegram và lưu vào Google Sheet; mail vẫn nhận như cũ. Để trống = tắt.'
+      description: 'Link Google Apps Script (kết thúc bằng /exec). Có link thì yêu cầu báo giá gửi về Telegram thay cho mail (và lưu vào Google Sheet); Telegram lỗi mới gửi mail dự phòng. Để trống = gửi mail như cũ.'
     - name: kenh
       label: Icon liên hệ ở footer
       type: object
