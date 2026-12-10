@@ -49,9 +49,39 @@
       .then(function (r) { return r.text().then(function (x) { var j = null; try { j = x ? JSON.parse(x) : null; } catch (e) {} if (!r.ok) { var err = new Error((j && j.message) || ('Lỗi ' + r.status)); err.status = r.status; throw err; } return j; }); });
   }
   function duongApi(p) { return p.split('/').map(encodeURIComponent).join('/'); }
-  function docFile(p) { return goiApi('/contents/' + duongApi(p) + '?ref=' + NHANH + '&t=' + Date.now()).then(function (j) { return { text: b64ra(j.content), sha: j.sha }; }); }
-  function docFileHoacRong(p) { return docFile(p).catch(function (e) { if (e.status === 404) return null; throw e; }); }
-  function lietKe(thuMuc) { return goiApi('/contents/' + duongApi(thuMuc) + '?ref=' + NHANH + '&t=' + Date.now()).then(function (ds) { return (ds || []).filter(function (x) { return x.type === 'file'; }); }); }
+  // Đọc: lấy ảnh chụp repo (2 lần gọi API) rồi đọc file qua raw.githubusercontent.com theo đúng commit
+  // -> không tốn lượt gọi API (GitHub giới hạn 60 lượt/giờ khi chưa có mã). Lúc đăng thì đọc bản mới nhất qua API.
+  var cay = null;
+  function napCay() {
+    if (cay) return cay;
+    cay = goiApi('/commits/' + NHANH + '?t=' + Date.now()).then(function (c) {
+      return goiApi('/git/trees/' + c.commit.tree.sha + '?recursive=1').then(function (t) {
+        var theoDuong = {};
+        (t.tree || []).forEach(function (x) { if (x.type === 'blob') theoDuong[x.path] = x.sha; });
+        return { commit: c.sha, file: theoDuong };
+      });
+    });
+    cay.catch(function () { cay = null; });
+    return cay;
+  }
+  function docFile(p) {
+    return napCay().then(function (c) {
+      if (!c.file[p]) { var e = new Error('Không tìm thấy ' + p); e.status = 404; throw e; }
+      return fetch('https://raw.githubusercontent.com/' + REPO + '/' + c.commit + '/' + duongApi(p)).then(function (r) {
+        if (!r.ok) { var e2 = new Error('Lỗi ' + r.status + ' khi đọc ' + p); e2.status = r.status; throw e2; }
+        return r.text().then(function (text) { return { text: text, sha: c.file[p] }; });
+      });
+    });
+  }
+  function docFileMoiNhat(p) { return goiApi('/contents/' + duongApi(p) + '?ref=' + NHANH + '&t=' + Date.now()).then(function (j) { return { text: b64ra(j.content), sha: j.sha }; }); }
+  function docFileHoacRong(p) { return docFileMoiNhat(p).catch(function (e) { if (e.status === 404) return null; throw e; }); }
+  function lietKe(thuMuc) {
+    return napCay().then(function (c) {
+      var goc = thuMuc.replace(/\/$/, '') + '/';
+      return Object.keys(c.file).filter(function (p) { return p.indexOf(goc) === 0 && p.slice(goc.length).indexOf('/') < 0; }).sort()
+        .map(function (p) { return { type: 'file', name: p.slice(goc.length), path: p, sha: c.file[p] }; });
+    });
+  }
 
   var Y = function () { return window.jsyaml; };
   function tachFile(text) {
@@ -125,7 +155,7 @@
     '.sua-bar b{font-weight:700;white-space:nowrap}.sua-bar .sua-tt{opacity:.8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:min(340px,60vw)}',
     '.sua-bar button{font:600 13px Montserrat,system-ui,sans-serif;border:0;border-radius:999px;padding:.5rem .9rem;cursor:pointer;background:#3a3a3c;color:#fff}',
     '.sua-bar button.sua-chinh{background:#f26522}.sua-bar button:disabled{opacity:.4;cursor:default}',
-    'body.sua-mo-bang .sua-bar{left:calc(50% - 210px)}',
+    'body.sua-mo-bang .sua-bar{left:calc((100vw - 420px) / 2);max-width:calc(100vw - 444px)}',
     '.sua-nhom{margin:2rem 0 1rem;font:700 1.1rem Montserrat,system-ui,sans-serif;display:flex;gap:.6rem;align-items:center;flex-wrap:wrap}.sua-nhom small{font-weight:500;color:#888;font-size:.85rem}',
     '.sua-nhom button{margin-left:auto;font:600 13px Montserrat,system-ui;border:1.5px dashed #f26522;background:#fff7f2;color:#d4500f;border-radius:999px;padding:.45rem .9rem;cursor:pointer}',
     '.sua-o{position:relative;cursor:grab}.sua-o>a{height:100%}.sua-o:active{cursor:grabbing}',
@@ -149,7 +179,7 @@
     '.sua-dang .sua-tai{display:inline-block;width:12px;height:12px;border:2px solid #fff;border-top-color:transparent;border-radius:50%;animation:sua-q .8s linear infinite;vertical-align:-2px;margin-right:6px}@keyframes sua-q{to{transform:rotate(360deg)}}',
     /* bảng sửa bên phải */
     '.sua-bang{position:fixed;top:0;right:0;bottom:0;width:420px;max-width:100vw;z-index:100001;background:#fff;box-shadow:-10px 0 40px rgba(0,0,0,.18);display:flex;flex-direction:column;font:400 14px/1.5 Montserrat,system-ui,sans-serif;color:#1d1d1f}',
-    'body.sua-mo-bang{margin-right:420px}@media (max-width:900px){body.sua-mo-bang{margin-right:0}.sua-bang{width:100vw}body.sua-mo-bang .sua-bar{left:50%}}',
+    'body.sua-mo-bang{margin-right:420px}@media (max-width:900px){body.sua-mo-bang{margin-right:0}.sua-bang{width:100vw}body.sua-mo-bang .sua-bar{left:50%;max-width:calc(100vw - 24px)}}',
     '.sua-bang header{display:flex;align-items:center;gap:.6rem;padding:1rem 1.1rem;border-bottom:1px solid #eee}.sua-bang header h3{margin:0;font-size:1rem;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}',
     '.sua-bang .sua-than{overflow:auto;padding:1rem 1.1rem 7rem;flex:1}',
     '.sua-truong{margin:0 0 1.1rem}.sua-truong>label,.sua-truong>.sua-nhan-truong{display:block;font-weight:700;font-size:13px;margin-bottom:.35rem}.sua-truong>label .sua-bb{color:#f26522}',
@@ -249,7 +279,7 @@
     var loiNhan = 'Sửa trên web: ' + (nhan.length ? nhan.slice(0, 4).join(', ') + (nhan.length > 4 ? '…' : '') : 'cập nhật');
     function thu(lan) { return dangTatCa(loiNhan).catch(function (err) { if ((err.status === 409 || err.status === 422) && lan < 2) return thu(lan + 1); throw err; }); }
     thu(0).then(function () {
-      choDang = {}; anhMoi = {}; bar.classList.remove('sua-dang');
+      choDang = {}; anhMoi = {}; cay = null; dsAnhCo = null; tenTheoBst = {}; bar.classList.remove('sua-dang');
       khiDaDang.forEach(function (f) { f(); }); baoDoi();
       bao('Đã đăng! Khoảng 1–2 phút nữa web sẽ cập nhật.', false, 6000);
     }).catch(function (err) {
