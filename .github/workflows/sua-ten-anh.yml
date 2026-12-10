@@ -1,0 +1,30 @@
+name: Sua ten anh
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'assets/uploads/**'
+permissions:
+  contents: write
+concurrency:
+  group: sua-ten-anh
+  cancel-in-progress: false
+jobs:
+  sua:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: python3 .github/scripts/sua_ten_anh.py
+        env:
+          TRUOC: ${{ github.event.before }}
+          SAU: ${{ github.sha }}
+      - run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "truefit-bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A
+            git commit -m "Tự sửa đường dẫn ảnh sau khi đổi tên"
+            git pull --rebase origin main && git push
+          fi
