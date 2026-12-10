@@ -1,6 +1,6 @@
 # Tự đồng bộ trang "Sắp xếp thứ tự" (sản phẩm + đối tác).
 # Mỗi dòng: muc (đường dẫn file) + an (ô tick "Ẩn"). Bỏ mục đã xoá, thêm mục mới vào cuối.
-# Ô tick "Ẩn" đồng bộ hai chiều với ô "Ẩn khỏi web" (an) trong từng mục:
+# Ô tick "Ẩn" đồng bộ hai chiều với ô "Ẩn khỏi web" (an) trong từng mục; thứ tự đồng bộ với ô thu_tu (Sveltia CMS):
 #  - Lần đẩy có sửa trang Sắp xếp -> ô tick trong trang Sắp xếp quyết định.
 #  - Lần đẩy khác                 -> ô "Ẩn khỏi web" trong từng mục quyết định.
 import os, re, glob, subprocess
@@ -59,21 +59,32 @@ def dang_an(p):
     m = re.match(r'^---\n(.*?)\n---', s, re.S)
     return bool(m and re.search(r'^an:\s*true\s*$', m.group(1), re.M))
 
-def dat_an(p, an):
+def doc_so(p, khoa):
+    s = open(p, encoding='utf-8').read()
+    m = re.match(r'^---\n(.*?)\n---', s, re.S)
+    k = m and re.search(r'^' + khoa + r':\s*"?(\d+)"?\s*$', m.group(1), re.M)
+    return int(k.group(1)) if k else None
+
+def dat_truong(p, gia_tri):
+    """Ghi các dòng 'khoa: gia_tri' vào front matter (sửa dòng có sẵn hoặc thêm mới), chỉ ghi khi khác."""
     s = open(p, encoding='utf-8').read()
     m = re.match(r'^---\n(.*?)\n---', s, re.S)
     if not m:
         return
     fm = m.group(1)
-    co_dong = re.search(r'^an:.*$', fm, re.M)
-    if co_dong and dang_an(p) == an:
-        return
-    if co_dong:
-        fm = re.sub(r'^an:.*$', 'an: ' + ('true' if an else 'false'), fm, count=1, flags=re.M)
-    else:
-        fm = fm + '\nan: ' + ('true' if an else 'false')
-    open(p, 'w', encoding='utf-8').write('---\n' + fm + '\n---' + s[m.end():])
-    print('an' if an else 'hien', p)
+    for khoa, gt in gia_tri.items():
+        dong = khoa + ': ' + gt
+        if re.search(r'^' + khoa + r':.*$', fm, re.M):
+            fm = re.sub(r'^' + khoa + r':.*$', dong, fm, count=1, flags=re.M)
+        else:
+            fm = fm + '\n' + dong
+    moi = '---\n' + fm + '\n---' + s[m.end():]
+    if moi != s:
+        open(p, 'w', encoding='utf-8').write(moi)
+        print('sua', p, gia_tri)
+
+def dat_an(p, an):
+    dat_truong(p, {'an': 'true' if an else 'false'})
 
 def file_da_sua():
     truoc, sau = os.environ.get('TRUOC', ''), os.environ.get('SAU', 'HEAD')
@@ -103,9 +114,16 @@ for file, goc, thu_tu in [('_data/sap_xep_san_pham.yml', '_san_pham', ['dong_phu
             elif an:
                 tick[f] = True  # kiểu cũ: có trong danh sách "đang ẩn"
         thu += [f for f in co if f not in tick]
+        # Thứ tự kéo thả trong Sveltia CMS lưu ở ô thu_tu của từng mục:
+        # lần đẩy chỉ sửa mục (không sửa trang Sắp xếp) -> xếp lại theo thu_tu
+        if not list_quyet and da_sua is not None and any(f in da_sua for f in co):
+            so = {f: doc_so(f, 'thu_tu') for f in thu}
+            if any(so[f] is not None for f in thu):
+                vi_tri = {f: i for i, f in enumerate(thu)}
+                thu = sorted(thu, key=lambda f: (so[f] if so[f] is not None else 10 ** 6, vi_tri[f]))
         moi[k] = []
-        for f in thu:
+        for i, f in enumerate(thu):
             an = tick.get(f, False) if (list_quyet and f in tick) else dang_an(f)
-            dat_an(f, an)
+            dat_truong(f, {'an': 'true' if an else 'false', 'thu_tu': str(i + 1)})
             moi[k].append([f, an])
     ghi(file, 'Thứ tự – kéo ⋮⋮ để đổi vị trí, tick «Ẩn» để ẩn khỏi web. Tự cập nhật khi thêm/xoá mục.', moi, thu_tu)
