@@ -13,4 +13,5 @@ da_may: 5.000 mini bag
 noi_bat: true
 tieu_de_bai: Mini bag
 ngay_tao: 2026-10-01T08:00
+an: false
 ---

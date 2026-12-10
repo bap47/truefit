@@ -1,32 +1,57 @@
-# Thứ tự – kéo ⋮⋮ trong CMS để đổi vị trí. Tự cập nhật khi thêm/xoá mục.
+# Thứ tự – kéo ⋮⋮ để đổi vị trí, tick «Ẩn» để ẩn khỏi web. Tự cập nhật khi thêm/xoá mục.
 qua_tang:
-  - _khach_hang/qua-tang/jbl-combo-pouch-tote.md
-  - _khach_hang/qua-tang/jbl.md
-  - _khach_hang/qua-tang/pgi.md
-  - _khach_hang/qua-tang/dai-su-quan-viet-nam-brunei.md
-  - _khach_hang/qua-tang/jbl-khan-bandana.md
-  - _khach_hang/qua-tang/qua-dap-le-tot-nghiep.md
-  - _khach_hang/qua-tang/jbl-so-tay.md
-  - _khach_hang/qua-tang/jbl-binh-giu-nhiet.md
-  - _khach_hang/qua-tang/jbl-pin-canh-buom.md
-  - _khach_hang/qua-tang/jbl-tui-mini.md
-  - _khach_hang/qua-tang/jbl-quat.md
-  - _khach_hang/qua-tang/techcombank.md
-  - _khach_hang/qua-tang/jbl-khan-bandana-2.md
+  - muc: _khach_hang/qua-tang/jbl-combo-pouch-tote.md
+    an: false
+  - muc: _khach_hang/qua-tang/jbl.md
+    an: false
+  - muc: _khach_hang/qua-tang/pgi.md
+    an: false
+  - muc: _khach_hang/qua-tang/dai-su-quan-viet-nam-brunei.md
+    an: false
+  - muc: _khach_hang/qua-tang/jbl-khan-bandana.md
+    an: false
+  - muc: _khach_hang/qua-tang/qua-dap-le-tot-nghiep.md
+    an: false
+  - muc: _khach_hang/qua-tang/jbl-so-tay.md
+    an: false
+  - muc: _khach_hang/qua-tang/jbl-binh-giu-nhiet.md
+    an: false
+  - muc: _khach_hang/qua-tang/jbl-pin-canh-buom.md
+    an: false
+  - muc: _khach_hang/qua-tang/jbl-tui-mini.md
+    an: false
+  - muc: _khach_hang/qua-tang/jbl-quat.md
+    an: false
+  - muc: _khach_hang/qua-tang/techcombank.md
+    an: false
+  - muc: _khach_hang/qua-tang/jbl-khan-bandana-2.md
+    an: false
+  - muc: _khach_hang/qua-tang/jbl-tui-da-nang.md
+    an: true
 dong_phuc:
-  - _khach_hang/dong-phuc/cao-phat.md
-  - _khach_hang/dong-phuc/hausland.md
-  - _khach_hang/dong-phuc/co-khi-dt.md
-  - _khach_hang/dong-phuc/gia-nguyen.md
-  - _khach_hang/dong-phuc/tenis-club.md
-  - _khach_hang/dong-phuc/rong-do.md
-  - _khach_hang/dong-phuc/ke-cafe.md
-  - _khach_hang/dong-phuc/truong-th-hiep-tan.md
-  - _khach_hang/dong-phuc/xu-ly-moi-truong-viet-nam.md
-  - _khach_hang/dong-phuc/f88.md
-  - _khach_hang/dong-phuc/giao-xu-tan-dinh.md
-  - _khach_hang/dong-phuc/cho-quang-ninh.md
-  - _khach_hang/dong-phuc/prime.md
-an_qua_tang:
-  - _khach_hang/qua-tang/jbl-tui-da-nang.md
-an_dong_phuc: []
+  - muc: _khach_hang/dong-phuc/cao-phat.md
+    an: false
+  - muc: _khach_hang/dong-phuc/hausland.md
+    an: false
+  - muc: _khach_hang/dong-phuc/co-khi-dt.md
+    an: false
+  - muc: _khach_hang/dong-phuc/gia-nguyen.md
+    an: false
+  - muc: _khach_hang/dong-phuc/tenis-club.md
+    an: false
+  - muc: _khach_hang/dong-phuc/rong-do.md
+    an: false
+  - muc: _khach_hang/dong-phuc/ke-cafe.md
+    an: false
+  - muc: _khach_hang/dong-phuc/truong-th-hiep-tan.md
+    an: false
+  - muc: _khach_hang/dong-phuc/xu-ly-moi-truong-viet-nam.md
+    an: false
+  - muc: _khach_hang/dong-phuc/f88.md
+    an: false
+  - muc: _khach_hang/dong-phuc/giao-xu-tan-dinh.md
+    an: false
+  - muc: _khach_hang/dong-phuc/cho-quang-ninh.md
+    an: false
+  - muc: _khach_hang/dong-phuc/prime.md
+    an: false

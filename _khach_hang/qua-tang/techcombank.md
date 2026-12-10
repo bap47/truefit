@@ -13,4 +13,5 @@ san_pham:
 tieu_de_bai: Túi tote
 ngay_tao: 2026-12-09T18:25
 sp_lien_quan: []
+an: false
 ---

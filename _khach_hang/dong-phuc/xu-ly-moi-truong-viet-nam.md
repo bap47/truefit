@@ -12,4 +12,5 @@ san_pham:
 da_may: 50 áo
 noi_bat: false
 ngay_tao: 2026-10-01T08:11
+an: false
 ---

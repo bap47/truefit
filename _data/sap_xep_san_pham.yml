@@ -1,35 +1,63 @@
-# Thứ tự – kéo ⋮⋮ trong CMS để đổi vị trí. Tự cập nhật khi thêm/xoá mục.
+# Thứ tự – kéo ⋮⋮ để đổi vị trí, tick «Ẩn» để ẩn khỏi web. Tự cập nhật khi thêm/xoá mục.
 dong_phuc:
-  - _san_pham/dong-phuc/ao-polo.md
-  - _san_pham/dong-phuc/ao-thun.md
-  - _san_pham/dong-phuc/ao-khoac-gio.md
-  - _san_pham/dong-phuc/dong-phuc-bao-ho.md
-  - _san_pham/dong-phuc/ao-bao-ho.md
-  - _san_pham/dong-phuc/tap-de.md
-  - _san_pham/dong-phuc/dong-phuc-cong-so.md
-  - _san_pham/dong-phuc/dong-phuc-hoc-sinh.md
+  - muc: _san_pham/dong-phuc/ao-polo.md
+    an: false
+  - muc: _san_pham/dong-phuc/ao-thun.md
+    an: false
+  - muc: _san_pham/dong-phuc/ao-khoac-gio.md
+    an: false
+  - muc: _san_pham/dong-phuc/dong-phuc-bao-ho.md
+    an: false
+  - muc: _san_pham/dong-phuc/ao-bao-ho.md
+    an: false
+  - muc: _san_pham/dong-phuc/tap-de.md
+    an: false
+  - muc: _san_pham/dong-phuc/dong-phuc-cong-so.md
+    an: false
+  - muc: _san_pham/dong-phuc/dong-phuc-hoc-sinh.md
+    an: false
 qua_tang:
-  - _san_pham/qua-tang/notebook.md
-  - _san_pham/qua-tang/khan-bandana.md
-  - _san_pham/qua-tang/moc-khoa-huy-hieu.md
-  - _san_pham/qua-tang/balo.md
-  - _san_pham/qua-tang/tui-tote.md
-  - _san_pham/qua-tang/pouch.md
-  - _san_pham/qua-tang/toiletry-bag.md
-  - _san_pham/qua-tang/tui-cheo.md
-  - _san_pham/qua-tang/tui-day-rut.md
-  - _san_pham/qua-tang/non-luoi-trai.md
-  - _san_pham/qua-tang/huy-hieu.md
-  - _san_pham/qua-tang/nam-cham-tu-lanh.md
-  - _san_pham/qua-tang/strap-lanyard.md
-  - _san_pham/qua-tang/binh-giu-nhiet.md
-  - _san_pham/qua-tang/mini-bag.md
-  - _san_pham/qua-tang/but.md
-  - _san_pham/qua-tang/lot-ly-gom.md
-  - _san_pham/qua-tang/tui-deo-bao-tu.md
-  - _san_pham/qua-tang/tui-det-kim.md
-  - _san_pham/qua-tang/vo.md
-  - _san_pham/qua-tang/khan-tam-khan-chay-bo.md
-an_dong_phuc: []
-an_qua_tang:
-  - _san_pham/qua-tang/pin-cai-ao.md
+  - muc: _san_pham/qua-tang/notebook.md
+    an: false
+  - muc: _san_pham/qua-tang/khan-bandana.md
+    an: false
+  - muc: _san_pham/qua-tang/moc-khoa-huy-hieu.md
+    an: false
+  - muc: _san_pham/qua-tang/balo.md
+    an: false
+  - muc: _san_pham/qua-tang/tui-tote.md
+    an: false
+  - muc: _san_pham/qua-tang/pouch.md
+    an: false
+  - muc: _san_pham/qua-tang/toiletry-bag.md
+    an: false
+  - muc: _san_pham/qua-tang/tui-cheo.md
+    an: false
+  - muc: _san_pham/qua-tang/tui-day-rut.md
+    an: false
+  - muc: _san_pham/qua-tang/non-luoi-trai.md
+    an: false
+  - muc: _san_pham/qua-tang/huy-hieu.md
+    an: false
+  - muc: _san_pham/qua-tang/nam-cham-tu-lanh.md
+    an: false
+  - muc: _san_pham/qua-tang/strap-lanyard.md
+    an: false
+  - muc: _san_pham/qua-tang/binh-giu-nhiet.md
+    an: false
+  - muc: _san_pham/qua-tang/mini-bag.md
+    an: false
+  - muc: _san_pham/qua-tang/but.md
+    an: false
+  - muc: _san_pham/qua-tang/lot-ly-gom.md
+    an: false
+  - muc: _san_pham/qua-tang/tui-deo-bao-tu.md
+    an: false
+  - muc: _san_pham/qua-tang/tui-det-kim.md
+    an: false
+  - muc: _san_pham/qua-tang/vo.md
+    an: false
+  - muc: _san_pham/qua-tang/khan-tam-khan-chay-bo.md
+    an: false
+  - muc: _san_pham/qua-tang/pin-cai-ao.md
+    an: true

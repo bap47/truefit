@@ -11,4 +11,5 @@ san_pham:
 da_may: 30 áo
 noi_bat: false
 ngay_tao: 2026-10-01T08:15
+an: false
 ---

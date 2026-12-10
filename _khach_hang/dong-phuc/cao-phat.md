@@ -13,4 +13,5 @@ san_pham:
 da_may: 1.000 áo mỗi năm
 noi_bat: true
 ngay_tao: 2026-10-01T08:12
+an: false
 ---

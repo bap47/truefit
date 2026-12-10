@@ -15,4 +15,5 @@ thoi_gian: 30 ngày
 noi_bat: true
 tieu_de_bai: Combo túi pouch + túi tote
 ngay_tao: 2026-10-01T08:02
+an: false
 ---

@@ -13,4 +13,5 @@ da_may: 500 khăn bandana
 noi_bat: true
 tieu_de_bai: Khăn bandana
 ngay_tao: 2026-10-01T08:04
+an: false
 ---
