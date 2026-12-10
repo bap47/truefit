@@ -1108,6 +1108,10 @@ content:
       label: Mã Web3Forms (Access Key)
       type: string
       description: Dán mã lấy từ web3forms.com vào đây. Có mã thì form báo giá gửi qua Web3Forms (nhanh hơn), mail về đúng email đã đăng ký mã.
+    - name: telegram_url
+      label: Link nhận báo giá qua Telegram
+      type: string
+      description: 'Link Google Apps Script (kết thúc bằng /exec). Có link thì mỗi yêu cầu báo giá được báo ngay qua Telegram và lưu vào Google Sheet; mail vẫn nhận như cũ. Để trống = tắt.'
     - name: kenh
       label: Icon liên hệ ở footer
       type: object
