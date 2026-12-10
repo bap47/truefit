@@ -125,17 +125,17 @@ def doi_file(it):
 def bo_bieu_tuong(s):
     return re.sub(r'^\W+\s*', '', s or '').strip()
 
-collections = []
+collections, singletons = [], []
 for g in cms.get('content') or []:
     if g.get('type') == 'group':
         xep = [x for x in g['items'] if x.get('type') == 'file' and x['name'].startswith('xep_')]
         files = [doi_file(x) for x in g['items'] if x.get('type') == 'file' and not x['name'].startswith('xep_')]
         cols = [doi_bst(x) for x in g['items'] if x.get('type') == 'collection']
         if collections: collections.append({'divider': True})
-        for x in xep:  # trang «Sắp xếp thứ tự» giống Pages CMS
+        for x in xep:  # trang «Sắp xếp thứ tự» giống Pages CMS – mở thẳng 1 lần bấm (singleton)
             f = doi_file(x)
             f['label'] = '↕️ Sắp xếp ' + bo_bieu_tuong(g.get('label')).lower()
-            collections.append({'name': g['name'] + '_xep', 'label': f['label'], 'files': [f]})
+            singletons.append(f)
         collections.extend(cols)
         if files:
             collections.append({'name': g['name'], 'label': g.get('label') or g['name'], 'files': files})
@@ -155,6 +155,7 @@ cfg = {
     'public_folder': media.get('output', '/assets/uploads'),
     'slug': {'encoding': 'ascii', 'clean_accents': True, 'sanitize_replacement': '-'},
     'collections': collections,
+    'singletons': singletons,
 }
 hdr = '# TỰ TẠO từ .pages.yml bởi .github/scripts/tao_cau_hinh_sveltia.py – đừng sửa tay file này.\n'
 moi = hdr + yaml.safe_dump(cfg, allow_unicode=True, sort_keys=False, width=1000)
