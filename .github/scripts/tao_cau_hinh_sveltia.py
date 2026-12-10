@@ -115,17 +115,25 @@ def doi_file(it):
     return {'name': it['name'], 'label': it.get('label') or it['name'], 'file': it['path'],
             'fields': [x for x in (doi_truong(f) for f in it.get('fields') or []) if x]}
 
+def bo_bieu_tuong(s):
+    return re.sub(r'^\W+\s*', '', s or '').strip()
+
 collections = []
 for g in cms.get('content') or []:
     if g.get('type') == 'group':
+        xep = [x for x in g['items'] if x.get('type') == 'file' and x['name'].startswith('xep_')]
         files = [doi_file(x) for x in g['items'] if x.get('type') == 'file' and not x['name'].startswith('xep_')]
         cols = [doi_bst(x) for x in g['items'] if x.get('type') == 'collection']
         if collections: collections.append({'divider': True})
+        for x in xep:  # trang «Sắp xếp thứ tự» giống Pages CMS
+            f = doi_file(x)
+            f['label'] = '↕️ Sắp xếp ' + bo_bieu_tuong(g.get('label')).lower()
+            collections.append({'name': g['name'] + '_xep', 'label': f['label'], 'files': [f]})
         collections.extend(cols)
         if files:
             collections.append({'name': g['name'], 'label': g.get('label') or g['name'], 'files': files})
     elif g.get('type') == 'collection': collections.append(doi_bst(g))
-    elif g.get('type') == 'file' and not g['name'].startswith('xep_'):
+    elif g.get('type') == 'file':
         collections.append({'name': g['name'], 'label': g.get('label') or g['name'], 'files': [doi_file(g)]})
 
 media = cms.get('media') or {}
