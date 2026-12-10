@@ -140,6 +140,23 @@ collections:
   reorder:
     key: thu_tu
   description: Kéo thả để đổi thứ tự (nút sắp xếp trên danh sách). Bật «Ẩn khỏi web» trong từng mục để ẩn.
+  view_groups:
+    groups:
+    - name: trang_thai
+      label: Đang ẩn khỏi web
+      field: an
+      eq: true
+    default: trang_thai
+  view_filters:
+    filters:
+    - name: dang_hien
+      label: Đang hiện
+      field: an
+      ne: true
+    - name: dang_an
+      label: Đang ẩn
+      field: an
+      eq: true
   preview_path: san-pham/{{slug}}/
   thumbnail:
   - thu_vien.*
@@ -263,6 +280,23 @@ collections:
   reorder:
     key: thu_tu
   description: Kéo thả để đổi thứ tự (nút sắp xếp trên danh sách). Bật «Ẩn khỏi web» trong từng mục để ẩn.
+  view_groups:
+    groups:
+    - name: trang_thai
+      label: Đang ẩn khỏi web
+      field: an
+      eq: true
+    default: trang_thai
+  view_filters:
+    filters:
+    - name: dang_hien
+      label: Đang hiện
+      field: an
+      ne: true
+    - name: dang_an
+      label: Đang ẩn
+      field: an
+      eq: true
   preview_path: san-pham/{{slug}}/
   thumbnail:
   - thu_vien.*
@@ -424,6 +458,23 @@ collections:
   reorder:
     key: thu_tu
   description: Kéo thả để đổi thứ tự (nút sắp xếp trên danh sách). Bật «Ẩn khỏi web» trong từng mục để ẩn.
+  view_groups:
+    groups:
+    - name: trang_thai
+      label: Đang ẩn khỏi web
+      field: an
+      eq: true
+    default: trang_thai
+  view_filters:
+    filters:
+    - name: dang_hien
+      label: Đang hiện
+      field: an
+      ne: true
+    - name: dang_an
+      label: Đang ẩn
+      field: an
+      eq: true
   preview_path: khach-hang/{{slug}}/
   thumbnail:
   - thu_vien.*
@@ -585,6 +636,23 @@ collections:
   reorder:
     key: thu_tu
   description: Kéo thả để đổi thứ tự (nút sắp xếp trên danh sách). Bật «Ẩn khỏi web» trong từng mục để ẩn.
+  view_groups:
+    groups:
+    - name: trang_thai
+      label: Đang ẩn khỏi web
+      field: an
+      eq: true
+    default: trang_thai
+  view_filters:
+    filters:
+    - name: dang_hien
+      label: Đang hiện
+      field: an
+      ne: true
+    - name: dang_an
+      label: Đang ẩn
+      field: an
+      eq: true
   preview_path: khach-hang/{{slug}}/
   thumbnail:
   - thu_vien.*
