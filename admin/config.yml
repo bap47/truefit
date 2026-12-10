@@ -13,7 +13,7 @@ backend:
     deleteMedia: Xoá ảnh “{{path}}” (Sveltia CMS)
 app_title: TrueFit – Quản lý nội dung
 site_url: https://truefituniform.shop
-show_preview_links: false
+show_preview_links: true
 media_folder: assets/uploads
 public_folder: /assets/uploads
 slug:
@@ -122,6 +122,7 @@ collections:
         widget: boolean
       widget: list
       summary: '{{muc}}'
+    preview_path: san-pham/
 - name: sp_dong_phuc
   label: 👕 Đồng phục
   folder: _san_pham/dong-phuc
@@ -241,6 +242,7 @@ collections:
   reorder:
     key: thu_tu
   description: Kéo thả để đổi thứ tự (nút sắp xếp trên danh sách). Bật «Ẩn khỏi web» trong từng mục để ẩn.
+  preview_path: san-pham/{{slug}}/
   thumbnail:
   - thu_vien.*
 - name: sp_qua_tang
@@ -362,6 +364,7 @@ collections:
   reorder:
     key: thu_tu
   description: Kéo thả để đổi thứ tự (nút sắp xếp trên danh sách). Bật «Ẩn khỏi web» trong từng mục để ẩn.
+  preview_path: san-pham/{{slug}}/
   thumbnail:
   - thu_vien.*
 - divider: true
@@ -460,6 +463,7 @@ collections:
         widget: boolean
       widget: list
       summary: '{{muc}}'
+    preview_path: khach-hang/
 - name: kh_dong_phuc
   label: 👕 Đối tác đồng phục
   folder: _khach_hang/dong-phuc
@@ -616,6 +620,7 @@ collections:
   reorder:
     key: thu_tu
   description: Kéo thả để đổi thứ tự (nút sắp xếp trên danh sách). Bật «Ẩn khỏi web» trong từng mục để ẩn.
+  preview_path: khach-hang/{{slug}}/
   thumbnail:
   - thu_vien.*
   - logo
@@ -775,6 +780,7 @@ collections:
   reorder:
     key: thu_tu
   description: Kéo thả để đổi thứ tự (nút sắp xếp trên danh sách). Bật «Ẩn khỏi web» trong từng mục để ẩn.
+  preview_path: khach-hang/{{slug}}/
   thumbnail:
   - thu_vien.*
   - logo
@@ -845,6 +851,7 @@ collections:
         widget: string
       widget: list
       summary: '{{tieu_de}}'
+    preview_path: /
   - name: tc_2
     label: 2. Giới thiệu + khung ảnh
     file: _data/trang_chu/2_gioi_thieu.yml
@@ -883,6 +890,7 @@ collections:
         widget: string
       widget: list
       summary: '{{anh}}'
+    preview_path: /
   - name: tc_3
     label: 3. Cam kết & số liệu
     file: _data/trang_chu/3_cam_ket.yml
@@ -924,6 +932,7 @@ collections:
         widget: string
       widget: list
       summary: '{{nhom}}'
+    preview_path: /
   - name: tc_2b
     label: 4. Ô Đồng phục | Quà tặng
     file: _data/trang_chu/2b_hai_huong.yml
@@ -966,6 +975,7 @@ collections:
         widget: string
       widget: list
       summary: '{{ten}}'
+    preview_path: /
   - name: tc_7
     label: 5. Được đặt nhiều nhất
     file: _data/trang_chu/7_san_pham.yml
@@ -1065,6 +1075,7 @@ collections:
       default: 4
       widget: number
       value_type: int
+    preview_path: /
   - name: tc_5
     label: 6. Quy trình
     file: _data/trang_chu/5_quy_trinh.yml
@@ -1078,6 +1089,7 @@ collections:
       hint: Các bước tự lấy từ «📄 Trang thông tin › Quy trình đặt hàng» (chọn quy trình nào ở «⚙️ Cài đặt chung › Thông tin chung»)
       required: false
       widget: string
+    preview_path: /
   - name: tc_6
     label: 7. Đối tác
     file: _data/trang_chu/6_khach_hang.yml
@@ -1171,6 +1183,7 @@ collections:
       max: 6
       collapsed: true
       summary: '{{dong_phuc}}'
+    preview_path: /
   - name: tc_9
     label: 8. Báo giá & cuối trang
     file: _data/trang_chu/9_cuoi_trang.yml
@@ -1196,6 +1209,7 @@ collections:
       label: Mô tả khối kêu gọi
       required: false
       widget: text
+    preview_path: /
 - divider: true
 - name: quy_trinh
   label: Quy trình đặt hàng
@@ -1243,6 +1257,7 @@ collections:
     widget: markdown
   table_columns:
   - title
+  preview_path: quy-trinh/{{slug}}/
 - name: chinh_sach
   label: Chính sách
   folder: _chinh_sach
@@ -1260,6 +1275,7 @@ collections:
     label: Nội dung
     required: false
     widget: markdown
+  preview_path: chinh-sach/{{slug}}/
 - name: tin_tuc
   label: Tin tức
   folder: _posts
