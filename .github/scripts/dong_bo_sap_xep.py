@@ -1,11 +1,9 @@
-# Tự đồng bộ danh sách "Sắp xếp thứ tự": bỏ mục đã xoá, thêm mục mới vào cuối.
-# Sản phẩm + Đối tác: danh sách "Đang ẩn" (an_dong_phuc / an_qua_tang) đồng bộ hai chiều với ô "Ẩn khỏi web" (an) của từng mục.
-#  - Lần đẩy có sửa trang Sắp xếp  -> danh sách quyết định, ghi lại ô "Ẩn khỏi web" trong từng mục.
-#  - Lần đẩy chỉ sửa sản phẩm/đối tác     -> ô "Ẩn khỏi web" quyết định, chuyển mục sang/ra khỏi danh sách "Đang ẩn".
+# Tự đồng bộ trang "Sắp xếp thứ tự" (sản phẩm + đối tác).
+# Mỗi dòng: muc (đường dẫn file) + an (ô tick "Ẩn"). Bỏ mục đã xoá, thêm mục mới vào cuối.
+# Ô tick "Ẩn" đồng bộ hai chiều với ô "Ẩn khỏi web" (an) trong từng mục:
+#  - Lần đẩy có sửa trang Sắp xếp -> ô tick trong trang Sắp xếp quyết định.
+#  - Lần đẩy khác                 -> ô "Ẩn khỏi web" trong từng mục quyết định.
 import os, re, glob, subprocess
-
-XEP_SP = '_data/sap_xep_san_pham.yml'
-XEP_KH = '_data/sap_xep_doi_tac.yml'
 
 def ngay(p):
     try:
@@ -14,23 +12,43 @@ def ngay(p):
     except Exception:
         return ''
 
+def bo_ngoac(v):
+    return v.strip().strip('"\'').strip()
+
 def doc(path):
-    ds, cur = {}, None
-    if os.path.exists(path):
-        for line in open(path, encoding='utf-8'):
-            m = re.match(r'^([a-z_]+):\s*(\[\])?\s*$', line)
-            if m:
-                cur = m.group(1); ds[cur] = []; continue
-            m = re.match(r'^\s*-\s*(?:muc:\s*)?["\']?([^"\'\n]+?)["\']?\s*$', line)
-            if m and cur:
-                ds[cur].append(m.group(1))
+    """Trả về {nhom: [[file, an_hoac_None], ...]}; đọc cả kiểu cũ (- file, an_nhom:)."""
+    ds, cur, cuoi = {}, None, None
+    if not os.path.exists(path):
+        return ds
+    for line in open(path, encoding='utf-8'):
+        m = re.match(r'^([a-z_]+):\s*(\[\])?\s*$', line)
+        if m:
+            cur = m.group(1); ds[cur] = []; cuoi = None; continue
+        if cur is None:
+            continue
+        m = re.match(r'^\s*-\s*muc:\s*(.+?)\s*$', line)
+        if m:
+            cuoi = [bo_ngoac(m.group(1)), None]; ds[cur].append(cuoi); continue
+        m = re.match(r'^\s+an:\s*(\S+)\s*$', line)
+        if m and cuoi is not None:
+            cuoi[1] = bo_ngoac(m.group(1)).lower() == 'true'; continue
+        m = re.match(r'^\s*-\s*(an:\s*\S+)\s*$', line)
+        if m:  # "- an: x" đứng trước "muc:"
+            cuoi = ['', bo_ngoac(m.group(1)[3:]).lower() == 'true']; ds[cur].append(cuoi); continue
+        m = re.match(r'^\s+muc:\s*(.+?)\s*$', line)
+        if m and cuoi is not None and not cuoi[0]:
+            cuoi[0] = bo_ngoac(m.group(1)); continue
+        m = re.match(r'^\s*-\s*(.+?)\s*$', line)
+        if m:
+            cuoi = [bo_ngoac(m.group(1)), None]; ds[cur].append(cuoi)
     return ds
 
 def ghi(path, tieu_de, ds, thu_tu):
     out = ['# ' + tieu_de]
     for k in thu_tu:
-        out.append(k + ':' + ('' if ds.get(k) else ' []'))
-        out += ['  - ' + x for x in ds.get(k, [])]
+        out.append(k + ':' + ('' if ds[k] else ' []'))
+        for f, an in ds[k]:
+            out += ['  - muc: ' + f, '    an: ' + ('true' if an else 'false')]
     s = '\n'.join(out) + '\n'
     if not os.path.exists(path) or open(path, encoding='utf-8').read() != s:
         open(path, 'w', encoding='utf-8').write(s)
@@ -44,13 +62,16 @@ def dang_an(p):
 def dat_an(p, an):
     s = open(p, encoding='utf-8').read()
     m = re.match(r'^---\n(.*?)\n---', s, re.S)
-    if not m or dang_an(p) == an:
+    if not m:
         return
     fm = m.group(1)
-    if re.search(r'^an:.*$', fm, re.M):
+    co_dong = re.search(r'^an:.*$', fm, re.M)
+    if co_dong and dang_an(p) == an:
+        return
+    if co_dong:
         fm = re.sub(r'^an:.*$', 'an: ' + ('true' if an else 'false'), fm, count=1, flags=re.M)
     else:
-        fm = fm + '\nan: true'
+        fm = fm + '\nan: ' + ('true' if an else 'false')
     open(p, 'w', encoding='utf-8').write('---\n' + fm + '\n---' + s[m.end():])
     print('an' if an else 'hien', p)
 
@@ -62,32 +83,29 @@ def file_da_sua():
             return set(r.stdout.split())
     except Exception:
         pass
-    return None  # không rõ -> coi như chỉ sửa sản phẩm
+    return None
 
 da_sua = file_da_sua()
 
-for file, goc, thu_tu, co_an in [(XEP_SP, '_san_pham', ['dong_phuc', 'qua_tang'], True),
-                                 (XEP_KH, '_khach_hang', ['qua_tang', 'dong_phuc'], True)]:
+for file, goc, thu_tu in [('_data/sap_xep_san_pham.yml', '_san_pham', ['dong_phuc', 'qua_tang']),
+                          ('_data/sap_xep_doi_tac.yml', '_khach_hang', ['qua_tang', 'dong_phuc'])]:
     ds = doc(file)
     list_quyet = da_sua is not None and file in da_sua
+    moi = {}
     for k in thu_tu:
         thu_muc = goc + '/' + k.replace('_', '-')
         co = sorted(glob.glob(thu_muc + '/*.md'), key=lambda p: (ngay(p), p))
-        cu = [x for x in dict.fromkeys(ds.get(k, [])) if x in co]
-        if not co_an:
-            ds[k] = cu + [x for x in co if x not in cu]
-            continue
-        ka = 'an_' + k
-        an_cu = [x for x in dict.fromkeys(ds.get(ka, [])) if x in co]
-        if list_quyet:
-            an = set(an_cu)
-        else:
-            an = {x for x in co if dang_an(x)}
-        ds[ka] = [x for x in an_cu if x in an] + [x for x in co if x in an and x not in an_cu]
-        hien = [x for x in cu if x not in an]
-        ds[k] = hien + [x for x in co if x not in an and x not in hien]
-        for x in co:
-            dat_an(x, x in an)
-    if co_an:
-        thu_tu = thu_tu + ['an_' + k for k in thu_tu]
-    ghi(file, 'Thứ tự – kéo ⋮⋮ trong CMS để đổi vị trí. Tự cập nhật khi thêm/xoá mục.', ds, thu_tu)
+        dong = [d for d in ds.get(k, []) + [[f, True] for f, _ in ds.get('an_' + k, [])] if d[0] in co]
+        thu, tick = [], {}
+        for f, an in dong:
+            if f not in tick:
+                thu.append(f); tick[f] = bool(an)
+            elif an:
+                tick[f] = True  # kiểu cũ: có trong danh sách "đang ẩn"
+        thu += [f for f in co if f not in tick]
+        moi[k] = []
+        for f in thu:
+            an = tick.get(f, False) if (list_quyet and f in tick) else dang_an(f)
+            dat_an(f, an)
+            moi[k].append([f, an])
+    ghi(file, 'Thứ tự – kéo ⋮⋮ để đổi vị trí, tick «Ẩn» để ẩn khỏi web. Tự cập nhật khi thêm/xoá mục.', moi, thu_tu)
