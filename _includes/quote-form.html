@@ -1,6 +1,6 @@
 {% assign lh = site.data.lien_he %}
 {% if lh.web3forms_key and lh.web3forms_key != "" %}{% assign w3 = true %}{% endif %}
-    <form class="tf-qform" method="POST" {% if w3 %}action="https://api.web3forms.com/submit" data-ajax="https://api.web3forms.com/submit"{% else %}action="https://formsubmit.co/{{ lh.email_bao_gia | default: lh.email }}" data-ajax="https://formsubmit.co/ajax/{{ lh.email_bao_gia | default: lh.email }}"{% endif %}>
+    <form class="tf-qform" method="POST" {% if lh.telegram_url and lh.telegram_url != "" %}data-tg="{{ lh.telegram_url }}" {% endif %}{% if w3 %}action="https://api.web3forms.com/submit" data-ajax="https://api.web3forms.com/submit"{% else %}action="https://formsubmit.co/{{ lh.email_bao_gia | default: lh.email }}" data-ajax="https://formsubmit.co/ajax/{{ lh.email_bao_gia | default: lh.email }}"{% endif %}>
       {% if include.tieu_de %}<p class="tf-eyebrow" style="text-align:left">Yêu cầu báo giá</p>
       <h2 id="bg-title">Để lại thông tin, TrueFit liên hệ ngay</h2>{% endif %}
       <div class="tf-qform__grid">
