@@ -12,8 +12,10 @@
           <label class="tf-chip"><input type="radio" name="Nhu cầu" value="Quà tặng"><span>Quà tặng</span></label>
           <label class="tf-chip"><input type="radio" name="Nhu cầu" value="Cả hai"><span>Cả hai</span></label>
         </fieldset>
-        <label>Sản phẩm<input name="Sản phẩm" placeholder="VD: Áo polo" data-sp-field></label>
+        <label><span data-nhan="Sản phẩm" data-nhan-hai="Sản phẩm đồng phục">Sản phẩm</span><input name="Sản phẩm" placeholder="VD: Áo polo" data-sp-field></label>
         <label>Số lượng dự kiến<input name="Số lượng" inputmode="numeric" placeholder="VD: 100"></label>
+        <label data-ca-hai hidden>Sản phẩm quà tặng<input name="Sản phẩm 2" placeholder="VD: Bình giữ nhiệt" disabled></label>
+        <label data-ca-hai hidden>Số lượng dự kiến<input name="Số lượng 2" inputmode="numeric" placeholder="VD: 50" disabled></label>
         <label class="is-full">Ghi chú<textarea name="Ghi chú" rows="3" placeholder="Màu sắc, thời gian cần hàng, link logo…"></textarea></label>
       </div>
       {% if w3 %}<input type="hidden" name="access_key" value="{{ lh.web3forms_key }}">
