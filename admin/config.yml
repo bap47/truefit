@@ -452,6 +452,7 @@ collections:
     default: '{{now}}'
   table_columns:
   - title
+  - san_pham
   - tieu_de_bai
   - an
   summary: '{{tieu_de_bai}} – {{title}}'
@@ -630,6 +631,7 @@ collections:
     default: '{{now}}'
   table_columns:
   - title
+  - san_pham
   - tieu_de_bai
   - an
   summary: '{{tieu_de_bai}} – {{title}}'
