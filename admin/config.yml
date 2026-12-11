@@ -1316,7 +1316,7 @@ collections:
       widget: string
     - name: telegram_url
       label: Link nhận báo giá qua Telegram
-      hint: Link Google Apps Script (kết thúc bằng /exec). Có link thì yêu cầu báo giá gửi về Telegram thay cho mail (và lưu vào Google Sheet); Telegram lỗi mới gửi mail dự phòng. Để trống = gửi mail như cũ.
+      hint: Link Google Apps Script (kết thúc bằng /exec). Có link thì yêu cầu báo giá gửi về Telegram thay cho mail; Telegram lỗi mới gửi mail dự phòng. Để trống = gửi mail như cũ.
       required: false
       widget: string
     - name: kenh
