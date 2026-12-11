@@ -52,6 +52,11 @@ collections:
     required: false
     widget: image
     multiple: true
+  - name: diem_anh
+    label: Ảnh bìa – vùng hiển thị (kéo chọn)
+    hint: Ở trang sửa mới (/admin) kéo khung sáng trên ảnh để chọn vùng hiện trên thẻ & đầu trang. Có giá trị thì thay cho ô «phần muốn thấy» bên dưới (trừ khi chọn «Hiện đủ ảnh»). Để trống = dùng ô bên dưới.
+    required: false
+    widget: diem_anh
   - name: can_anh
     label: Ảnh bìa – phần muốn thấy
     hint: Chọn phần của ảnh đầu tiên được đưa vào khung (thẻ sản phẩm + ảnh lớn đầu trang). Ảnh gốc không bị cắt
@@ -192,6 +197,11 @@ collections:
     required: false
     widget: image
     multiple: true
+  - name: diem_anh
+    label: Ảnh bìa – vùng hiển thị (kéo chọn)
+    hint: Ở trang sửa mới (/admin) kéo khung sáng trên ảnh để chọn vùng hiện trên thẻ & đầu trang. Có giá trị thì thay cho ô «phần muốn thấy» bên dưới (trừ khi chọn «Hiện đủ ảnh»). Để trống = dùng ô bên dưới.
+    required: false
+    widget: diem_anh
   - name: can_anh
     label: Ảnh bìa – phần muốn thấy
     hint: Chọn phần của ảnh đầu tiên được đưa vào khung (thẻ sản phẩm + ảnh lớn đầu trang). Ảnh gốc không bị cắt
@@ -338,6 +348,11 @@ collections:
     required: false
     widget: image
     multiple: true
+  - name: diem_anh
+    label: Ảnh bìa – vùng hiển thị (kéo chọn)
+    hint: Ở trang sửa mới (/admin) kéo khung sáng trên ảnh để chọn vùng hiện trên thẻ & đầu trang. Có giá trị thì thay cho ô «phần muốn thấy» bên dưới (trừ khi chọn «Hiện đủ ảnh»). Để trống = dùng ô bên dưới.
+    required: false
+    widget: diem_anh
   - name: can_anh
     label: Ảnh bìa – phần muốn thấy
     hint: Chọn phần của ảnh đầu tiên được đưa vào khung (thẻ đối tác + ảnh lớn đầu trang). Ảnh gốc không bị cắt
@@ -453,7 +468,6 @@ collections:
   table_columns:
   - title
   - san_pham
-  - tieu_de_bai
   - an
   summary: '{{tieu_de_bai}} – {{title}}'
   reorder:
@@ -517,6 +531,11 @@ collections:
     required: false
     widget: image
     multiple: true
+  - name: diem_anh
+    label: Ảnh bìa – vùng hiển thị (kéo chọn)
+    hint: Ở trang sửa mới (/admin) kéo khung sáng trên ảnh để chọn vùng hiện trên thẻ & đầu trang. Có giá trị thì thay cho ô «phần muốn thấy» bên dưới (trừ khi chọn «Hiện đủ ảnh»). Để trống = dùng ô bên dưới.
+    required: false
+    widget: diem_anh
   - name: can_anh
     label: Ảnh bìa – phần muốn thấy
     hint: Chọn phần của ảnh đầu tiên được đưa vào khung (thẻ đối tác + ảnh lớn đầu trang). Ảnh gốc không bị cắt
