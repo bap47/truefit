@@ -205,13 +205,29 @@
   if (location.hash === '#bao-gia-form') open();
   document.querySelectorAll('form.tf-qform').forEach(function (form) {
     var msg = form.querySelector('.tf-qform__msg'), send = form.querySelector('.tf-qform__send');
+    /* Chọn "Cả hai" thì hiện thêm dòng sản phẩm quà tặng */
+    function laCaHai() { var r = form.querySelector('input[name="Nhu cầu"]:checked'); return !!r && r.value === 'Cả hai'; }
+    function capNhat() {
+      var hai = laCaHai();
+      form.querySelectorAll('[data-ca-hai]').forEach(function (l) { l.hidden = !hai; l.querySelector('input').disabled = !hai; });
+      form.querySelectorAll('[data-nhan]').forEach(function (s) { s.textContent = hai ? s.dataset.nhanHai : s.dataset.nhan; });
+    }
+    form.addEventListener('change', function (e) { if (e.target.name === 'Nhu cầu') capNhat(); });
+    capNhat();
     form.addEventListener('submit', function (e) {
       if (!window.fetch) return;
       e.preventDefault();
       var tr = form.querySelector('[data-trang]'); if (tr) tr.value = location.href;
       send.disabled = true; msg.className = 'tf-qform__msg'; msg.textContent = 'Đang gửi…';
-      var fd = new FormData(form), isW3 = /web3forms/.test(form.dataset.ajax), body = fd, hd = { 'Accept': 'application/json' };
-      function xong() { msg.className = 'tf-qform__msg is-ok'; msg.textContent = '✓ Đã gửi! TrueFit sẽ liên hệ bạn sớm nhất.'; form.reset(); send.disabled = false; }
+      var fd = new FormData(form);
+      if (laCaHai()) {
+        var ghep = function (a, b) { return [a ? 'Đồng phục: ' + a : '', b ? 'Quà tặng: ' + b : ''].filter(Boolean).join(' · '); };
+        fd.set('Sản phẩm', ghep(fd.get('Sản phẩm'), fd.get('Sản phẩm 2')));
+        fd.set('Số lượng', ghep(fd.get('Số lượng'), fd.get('Số lượng 2')));
+        fd.delete('Sản phẩm 2'); fd.delete('Số lượng 2');
+      }
+      var isW3 = /web3forms/.test(form.dataset.ajax), body = fd, hd = { 'Accept': 'application/json' };
+      function xong() { msg.className = 'tf-qform__msg is-ok'; msg.textContent = '✓ Đã gửi! TrueFit sẽ liên hệ bạn sớm nhất.'; form.reset(); capNhat(); send.disabled = false; }
       function loi() { msg.className = 'tf-qform__msg is-err'; msg.textContent = 'Chưa gửi được. Bạn nhắn Zalo hoặc gọi hotline giúp TrueFit nhé.'; send.disabled = false; }
       function guiMail() {
         if (isW3) { var o = {}; fd.forEach(function (v, k) { o[k] = v; }); body = JSON.stringify(o); hd['Content-Type'] = 'application/json'; }
