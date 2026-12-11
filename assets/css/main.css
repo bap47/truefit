@@ -451,6 +451,7 @@ body.tf-lock { overflow: hidden; }
 .tf-qform h2 { font-size: var(--fs-lg); font-weight: 700; margin: 0 0 1.25rem; padding-right: 2rem; }
 .tf-qform__grid { display: grid; grid-template-columns: 1fr 1fr; gap: .9rem; }
 .tf-qform__grid .is-full { grid-column: 1 / -1; }
+.tf-qform label[hidden] { display: none; }
 .tf-qform label { display: grid; gap: .35rem; font-size: var(--fs-sm); font-weight: 500; }
 .tf-qform input:not([type=radio]), .tf-qform textarea { font: inherit; font-weight: 400; padding: .75rem 1rem; border: 1.5px solid var(--line); border-radius: 12px; background: #fff; width: 100%; transition: border-color .2s; }
 .tf-qform input:focus, .tf-qform textarea:focus { outline: none; border-color: var(--orange); }
