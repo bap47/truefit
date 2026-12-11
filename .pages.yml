@@ -92,6 +92,10 @@ content:
       options:
         multiple: true
       description: 'Kích thước theo ô «Tỉ lệ khung ảnh» ngay trên: 4:3 → 1200×900, 1:1 → 900×900 (JPG/WebP, dưới 500KB). Chọn được nhiều ảnh, kéo ⋮⋮ để đổi thứ tự. Ảnh đầu tiên là ảnh chính trên thẻ và đầu trang. Bấm ảnh trên web để xem to.'
+    - name: diem_anh
+      label: Ảnh bìa – vùng hiển thị (kéo chọn)
+      type: string
+      description: 'Ở trang sửa mới (/admin) kéo khung sáng trên ảnh để chọn vùng hiện trên thẻ & đầu trang. Có giá trị thì thay cho ô «phần muốn thấy» bên dưới (trừ khi chọn «Hiện đủ ảnh»). Để trống = dùng ô bên dưới.'
     - name: can_anh
       label: Ảnh bìa – phần muốn thấy
       type: select
@@ -210,6 +214,10 @@ content:
       options:
         multiple: true
       description: 'Kích thước theo ô «Tỉ lệ khung ảnh» ngay trên: 4:3 → 1200×900, 1:1 → 900×900 (JPG/WebP, dưới 500KB). Chọn được nhiều ảnh, kéo ⋮⋮ để đổi thứ tự. Ảnh đầu tiên là ảnh chính trên thẻ và đầu trang. Bấm ảnh trên web để xem to.'
+    - name: diem_anh
+      label: Ảnh bìa – vùng hiển thị (kéo chọn)
+      type: string
+      description: 'Ở trang sửa mới (/admin) kéo khung sáng trên ảnh để chọn vùng hiện trên thẻ & đầu trang. Có giá trị thì thay cho ô «phần muốn thấy» bên dưới (trừ khi chọn «Hiện đủ ảnh»). Để trống = dùng ô bên dưới.'
     - name: can_anh
       label: Ảnh bìa – phần muốn thấy
       type: select
@@ -375,6 +383,10 @@ content:
       options:
         multiple: true
       description: 'Kích thước theo ô «Tỉ lệ khung ảnh» ngay trên: 4:3 → 1200×900, 1:1 → 900×900 (JPG/WebP, dưới 500KB). Chọn được nhiều ảnh, kéo ⋮⋮ để đổi thứ tự. Ảnh đầu tiên là ảnh bìa trên thẻ và ảnh lớn đầu trang. Để trống sẽ lấy hình sản phẩm.'
+    - name: diem_anh
+      label: Ảnh bìa – vùng hiển thị (kéo chọn)
+      type: string
+      description: 'Ở trang sửa mới (/admin) kéo khung sáng trên ảnh để chọn vùng hiện trên thẻ & đầu trang. Có giá trị thì thay cho ô «phần muốn thấy» bên dưới (trừ khi chọn «Hiện đủ ảnh»). Để trống = dùng ô bên dưới.'
     - name: can_anh
       label: Ảnh bìa – phần muốn thấy
       type: select
@@ -520,6 +532,10 @@ content:
       options:
         multiple: true
       description: 'Kích thước theo ô «Tỉ lệ khung ảnh» ngay trên: 4:3 → 1200×900, 1:1 → 900×900 (JPG/WebP, dưới 500KB). Chọn được nhiều ảnh, kéo ⋮⋮ để đổi thứ tự. Ảnh đầu tiên là ảnh bìa trên thẻ và ảnh lớn đầu trang. Để trống sẽ lấy hình sản phẩm.'
+    - name: diem_anh
+      label: Ảnh bìa – vùng hiển thị (kéo chọn)
+      type: string
+      description: 'Ở trang sửa mới (/admin) kéo khung sáng trên ảnh để chọn vùng hiện trên thẻ & đầu trang. Có giá trị thì thay cho ô «phần muốn thấy» bên dưới (trừ khi chọn «Hiện đủ ảnh»). Để trống = dùng ô bên dưới.'
     - name: can_anh
       label: Ảnh bìa – phần muốn thấy
       type: select
