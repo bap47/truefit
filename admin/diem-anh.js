@@ -1,6 +1,6 @@
 /* Ô «Ảnh bìa – vùng hiển thị (kéo chọn)» cho trang sửa /admin (Sveltia CMS).
    Kéo khung sáng trên ảnh để chọn phần hiện trên thẻ & ảnh lớn đầu trang.
-   Lưu dạng "X% Y%" (object-position) vào trường diem_anh. */
+   Lưu dạng "X% Y%" hoặc "X% Y% Z" (Z = mức phóng to) vào trường diem_anh. */
 (function () {
   if (!window.CMS || !window.createClass || !window.h) return;
   var h = window.h;
@@ -14,9 +14,10 @@
     } catch (e) { return; }
   }
   function docXY(v) {
-    var m = String(v || '').match(/(-?[\d.]+)%\s+(-?[\d.]+)%/);
-    return m ? [+m[1], +m[2]] : [50, 50];
+    var m = String(v || '').match(/(-?[\d.]+)%\s+(-?[\d.]+)%(?:\s+([\d.]+))?/);
+    return m ? [+m[1], +m[2], m[3] ? +m[3] : 0] : [50, 50, 0];
   }
+  function ghi(x, y, z) { return x + '% ' + y + '%' + (z && z !== 1 ? ' ' + (Math.round(z * 100) / 100) : ''); }
   function kep(n) { return Math.max(0, Math.min(100, Math.round(n))); }
 
   var DiemAnh = window.createClass({
@@ -40,7 +41,7 @@
     },
     soDo: function () {   // kích thước khung sáng (tỉ lệ so với ảnh)
       var A = lay(this.props.entry, 'ti_le') === '1-1' ? 1 : 4 / 3;
-      var z = parseFloat(lay(this.props.entry, 'phong_to')) || 1;
+      var z = docXY(this.props.value)[2] || parseFloat(lay(this.props.entry, 'phong_to')) || 1;
       var iw = this.state.iw, ih = this.state.ih;
       if (!iw || !ih) return null;
       var s = Math.max(A / iw, 1 / ih);
@@ -49,7 +50,7 @@
     datTu: function (cx, cy, sd) {   // cx, cy: tâm khung theo tỉ lệ 0..1 trên ảnh
       var x = sd.fw >= 1 ? 50 : ((cx - sd.fw / 2) / (1 - sd.fw)) * 100;
       var y = sd.fh >= 1 ? 50 : ((cy - sd.fh / 2) / (1 - sd.fh)) * 100;
-      this.props.onChange(kep(x) + '% ' + kep(y) + '%');
+      this.props.onChange(ghi(kep(x), kep(y), sd.z));
     },
     batDau: function (ev) {
       var sd = this.soDo(), box = this.khung; if (!sd || !box) return;
@@ -107,13 +108,22 @@
             h('img', { src: src, alt: '', draggable: false, style: { width: '100%', height: '100%', objectFit: 'cover', objectPosition: pos,
               transformOrigin: pos, transform: 'scale(' + sd.z + ')' } })));
       }
+      var zHien = sd ? sd.z : 1;
+      var thanh = h('label', { style: { display: 'flex', alignItems: 'center', gap: '8px', marginTop: '10px', fontSize: '13px', color: '#333' } },
+        h('span', null, 'Phóng to'),
+        h('input', { type: 'range', min: 1, max: 3, step: 0.05, value: zHien, style: { flex: '1', maxWidth: '260px' },
+          onChange: function (e) { self.props.onChange(ghi(kep(xy[0]), kep(xy[1]), parseFloat(e.target.value))); } }),
+        h('b', null, Math.round(zHien * 100) + '%'));
+      var goiY = sd && sd.fw >= 1 && sd.fh >= 1
+        ? h('div', { style: { fontSize: '12px', color: '#a15c00', marginTop: '6px' } }, 'Ảnh đang vừa khít khung nên chưa có gì để kéo. Kéo thanh «Phóng to» để thu nhỏ khung, rồi kéo khung tới phần muốn hiện.')
+        : null;
       var duoi = h('div', { style: { marginTop: '10px', display: 'flex', gap: '10px', alignItems: 'center', fontSize: '13px', color: '#555', flexWrap: 'wrap' } },
-        h('span', null, coGiaTri ? 'Đã chọn vùng: ' + this.props.value : 'Chưa chọn – đang dùng ô «phần muốn thấy». Kéo khung sáng hoặc bấm vào ảnh để chọn.'),
+        h('span', null, coGiaTri ? 'Đã chọn vùng: ' + this.props.value.replace(/ ([\d.]+)$/, ' · phóng $1×') : 'Chưa chọn – đang dùng ô «phần muốn thấy». Kéo khung sáng hoặc bấm vào ảnh để chọn.'),
         coGiaTri ? h('button', { type: 'button', onClick: function () { self.props.onChange(''); },
           style: { padding: '4px 10px', border: '1px solid #ccc', borderRadius: '6px', background: '#fff', cursor: 'pointer' } }, 'Bỏ chọn') : null);
 
       return h('div', o,
-        h('div', { style: { display: 'flex', gap: '16px', alignItems: 'flex-start', flexWrap: 'wrap' } }, trai, xem), duoi);
+        h('div', { style: { display: 'flex', gap: '16px', alignItems: 'flex-start', flexWrap: 'wrap' } }, trai, xem), thanh, goiY, duoi);
     }
   });
 
