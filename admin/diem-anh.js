@@ -1,0 +1,121 @@
+/* Ô «Ảnh bìa – vùng hiển thị (kéo chọn)» cho trang sửa /admin (Sveltia CMS).
+   Kéo khung sáng trên ảnh để chọn phần hiện trên thẻ & ảnh lớn đầu trang.
+   Lưu dạng "X% Y%" (object-position) vào trường diem_anh. */
+(function () {
+  if (!window.CMS || !window.createClass || !window.h) return;
+  var h = window.h;
+
+  function lay(entry, k) {
+    try {
+      if (!entry) return;
+      var v = entry.getIn ? entry.getIn(['data', k]) : (entry.data || {})[k];
+      if (v && v.toJS) v = v.toJS();
+      return v;
+    } catch (e) { return; }
+  }
+  function docXY(v) {
+    var m = String(v || '').match(/(-?[\d.]+)%\s+(-?[\d.]+)%/);
+    return m ? [+m[1], +m[2]] : [50, 50];
+  }
+  function kep(n) { return Math.max(0, Math.min(100, Math.round(n))); }
+
+  var DiemAnh = window.createClass({
+    getInitialState: function () { return { iw: 0, ih: 0, loi: false, src: this.tinhSrc() }; },
+    componentDidUpdate: function () {
+      var src = this.tinhSrc();
+      if (src !== this.state.src) this.setState({ src: src, iw: 0, ih: 0, loi: false });
+    },
+    tinhSrc: function () {
+      var d = this.duongAnh();
+      return d ? (/^(https?:|blob:|data:)/.test(d) ? d : encodeURI(d)) : '';
+    },
+    componentWillUnmount: function () { this.boKeo(); },
+
+    duongAnh: function () {
+      var e = this.props.entry, p = lay(e, 'anh_bia');
+      if (!p) { var ds = lay(e, 'thu_vien'); p = Array.isArray(ds) ? ds[0] : ds; }
+      if (!p) p = lay(e, 'anh');
+      if (p && typeof p === 'object') p = p.muc || p.src || '';
+      return p ? String(p) : '';
+    },
+    soDo: function () {   // kích thước khung sáng (tỉ lệ so với ảnh)
+      var A = lay(this.props.entry, 'ti_le') === '1-1' ? 1 : 4 / 3;
+      var z = parseFloat(lay(this.props.entry, 'phong_to')) || 1;
+      var iw = this.state.iw, ih = this.state.ih;
+      if (!iw || !ih) return null;
+      var s = Math.max(A / iw, 1 / ih);
+      return { A: A, z: z, fw: Math.min(1, A / (iw * s) / z), fh: Math.min(1, 1 / (ih * s) / z) };
+    },
+    datTu: function (cx, cy, sd) {   // cx, cy: tâm khung theo tỉ lệ 0..1 trên ảnh
+      var x = sd.fw >= 1 ? 50 : ((cx - sd.fw / 2) / (1 - sd.fw)) * 100;
+      var y = sd.fh >= 1 ? 50 : ((cy - sd.fh / 2) / (1 - sd.fh)) * 100;
+      this.props.onChange(kep(x) + '% ' + kep(y) + '%');
+    },
+    batDau: function (ev) {
+      var sd = this.soDo(), box = this.khung; if (!sd || !box) return;
+      ev.preventDefault();
+      var r = box.getBoundingClientRect(), self = this;
+      var xy = docXY(this.props.value);
+      var l = (xy[0] / 100) * (1 - sd.fw), t = (xy[1] / 100) * (1 - sd.fh);
+      var px = (ev.clientX - r.left) / r.width, py = (ev.clientY - r.top) / r.height;
+      var trong = px >= l && px <= l + sd.fw && py >= t && py <= t + sd.fh;
+      // bấm ngoài khung -> nhảy khung tới chỗ bấm; bấm trong khung -> kéo giữ nguyên độ lệch
+      var dx = trong ? px - (l + sd.fw / 2) : 0, dy = trong ? py - (t + sd.fh / 2) : 0;
+      if (!trong) this.datTu(px, py, sd);
+      this.diChuyen = function (e) {
+        self.datTu((e.clientX - r.left) / r.width - dx, (e.clientY - r.top) / r.height - dy, sd);
+      };
+      this.tha = function () { self.boKeo(); };
+      window.addEventListener('pointermove', this.diChuyen);
+      window.addEventListener('pointerup', this.tha);
+    },
+    boKeo: function () {
+      if (this.diChuyen) window.removeEventListener('pointermove', this.diChuyen);
+      if (this.tha) window.removeEventListener('pointerup', this.tha);
+      this.diChuyen = this.tha = null;
+    },
+
+    render: function () {
+      var self = this, src = this.state.src;
+      var o = { id: this.props.forID, className: this.props.classNameWrapper,
+                style: { display: 'block', padding: '12px', border: '1px solid #ddd', borderRadius: '10px', background: '#fafafa' } };
+      if (!src) return h('div', o, 'Chưa có ảnh. Thêm ảnh ở ô «Hình ảnh» trước, rồi quay lại đây kéo chọn vùng.');
+      if (this.state.loi) return h('div', o, 'Ảnh mới tải lên chưa xem được ở đây. Bấm Lưu trước, đợi 1–2 phút rồi mở lại mục này để kéo chọn.');
+
+      var sd = this.soDo(), xy = docXY(this.props.value), coGiaTri = !!this.props.value;
+      var anh = h('img', { key: src, src: src, draggable: false, alt: '',
+        onLoad: function (e) { self.setState({ iw: e.target.naturalWidth, ih: e.target.naturalHeight }); },
+        onError: function () { self.setState({ loi: true }); },
+        style: { display: 'block', maxWidth: '100%', maxHeight: '340px', userSelect: 'none', pointerEvents: 'none' } });
+
+      var lop = [anh];
+      if (sd) {
+        var l = (xy[0] / 100) * (1 - sd.fw) * 100, t = (xy[1] / 100) * (1 - sd.fh) * 100;
+        lop.push(h('div', { key: 'k', style: {
+          position: 'absolute', left: l + '%', top: t + '%', width: sd.fw * 100 + '%', height: sd.fh * 100 + '%',
+          boxShadow: '0 0 0 9999px rgba(0,0,0,.55)', outline: '2px solid #fff', cursor: 'move', borderRadius: '2px' } }));
+      }
+      var trai = h('div', { ref: function (n) { self.khung = n; }, onPointerDown: this.batDau,
+        style: { position: 'relative', display: 'inline-block', overflow: 'hidden', cursor: 'crosshair', touchAction: 'none', borderRadius: '6px', lineHeight: 0 } }, lop);
+
+      var xem = null;
+      if (sd) {
+        var pos = xy[0] + '% ' + xy[1] + '%';
+        xem = h('div', { style: { flex: '0 0 200px' } },
+          h('div', { style: { fontSize: '12px', color: '#666', marginBottom: '6px' } }, 'Trên web sẽ hiện như này:'),
+          h('div', { style: { width: '200px', aspectRatio: sd.A === 1 ? '1 / 1' : '4 / 3', overflow: 'hidden', borderRadius: '8px', background: '#eee' } },
+            h('img', { src: src, alt: '', draggable: false, style: { width: '100%', height: '100%', objectFit: 'cover', objectPosition: pos,
+              transformOrigin: pos, transform: 'scale(' + sd.z + ')' } })));
+      }
+      var duoi = h('div', { style: { marginTop: '10px', display: 'flex', gap: '10px', alignItems: 'center', fontSize: '13px', color: '#555', flexWrap: 'wrap' } },
+        h('span', null, coGiaTri ? 'Đã chọn vùng: ' + this.props.value : 'Chưa chọn – đang dùng ô «phần muốn thấy». Kéo khung sáng hoặc bấm vào ảnh để chọn.'),
+        coGiaTri ? h('button', { type: 'button', onClick: function () { self.props.onChange(''); },
+          style: { padding: '4px 10px', border: '1px solid #ccc', borderRadius: '6px', background: '#fff', cursor: 'pointer' } }, 'Bỏ chọn') : null);
+
+      return h('div', o,
+        h('div', { style: { display: 'flex', gap: '16px', alignItems: 'flex-start', flexWrap: 'wrap' } }, trai, xem), duoi);
+    }
+  });
+
+  window.CMS.registerWidget('diem_anh', DiemAnh);
+})();
