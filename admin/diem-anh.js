@@ -1,6 +1,6 @@
 /* Ô «Ảnh bìa – vùng hiển thị (kéo chọn)» cho trang sửa /admin (Sveltia CMS).
    Kéo khung sáng trên ảnh để chọn phần hiện trên thẻ & ảnh lớn đầu trang.
-   Lưu dạng "X% Y%" hoặc "X% Y% Z" (Z = mức phóng to) vào trường diem_anh. */
+   Lưu dạng "X% Y%" hoặc "X% Y% Z" (Z = mức phóng to) vào trường diem_anh; "du" = hiện đủ ảnh, không cắt. */
 (function () {
   if (!window.CMS || !window.createClass || !window.h) return;
   var h = window.h;
@@ -118,7 +118,8 @@
       if (!src) return h('div', o, 'Chưa có ảnh. Thêm ảnh ở ô «Hình ảnh» trước, rồi bấm «Chọn vùng hiện».');
       if (this.state.loi) return h('div', o, 'Ảnh mới tải lên chưa xem được ở đây. Bấm Lưu trước, đợi 1–2 phút rồi mở lại mục này để chọn vùng.');
 
-      var sd = this.soDo(), xy = docXY(this.props.value), coGiaTri = !!this.props.value;
+      var du = this.props.value === 'du' || (!this.props.value && lay(this.props.entry, 'can_anh') === 'du');
+      var sd = this.soDo(), xy = docXY(du ? '' : this.props.value), coGiaTri = !!this.props.value && !du;
       var A = sd ? sd.A : (lay(this.props.entry, 'ti_le') === '1-1' ? 1 : 4 / 3), z = sd ? sd.z : 1;
       var pos = xy[0] + '% ' + xy[1] + '%';
       var nutKieu = { padding: '6px 14px', border: '1px solid #ccc', borderRadius: '8px', background: '#fff', cursor: 'pointer', fontSize: '13px' };
@@ -128,16 +129,21 @@
           h('img', { src: src, alt: '', draggable: false,
             onLoad: function (e) { if (!self.state.iw) self.setState({ iw: e.target.naturalWidth, ih: e.target.naturalHeight }); },
             onError: function () { self.setState({ loi: true }); },
-            style: { width: '100%', height: '100%', objectFit: 'cover', objectPosition: pos, transformOrigin: pos, transform: 'scale(' + z + ')' } }));
+            style: du ? { width: '100%', height: '100%', objectFit: 'contain', background: '#fff' }
+              : { width: '100%', height: '100%', objectFit: 'cover', objectPosition: pos, transformOrigin: pos, transform: 'scale(' + z + ')' } }));
       }
-      var trangThai = coGiaTri ? 'Đã chọn vùng: ' + this.props.value.replace(/ ([\d.]+)$/, ' · phóng $1×') : 'Chưa chọn – đang dùng ô «phần muốn thấy» bên dưới.';
+      var trangThai = du ? 'Đang hiện đủ ảnh, không cắt.' : coGiaTri ? 'Đã chọn vùng' + (z !== 1 ? ' · phóng ' + Math.round(z * 100) + '%' : '') : 'Đang hiện giữa ảnh (mặc định).';
+      var oDu = h('label', { style: { display: 'flex', alignItems: 'center', gap: '6px', fontSize: '13px', color: '#333', cursor: 'pointer' } },
+        h('input', { type: 'checkbox', checked: du, onChange: function (e) { self.props.onChange(e.target.checked ? 'du' : ''); } }),
+        'Hiện đủ ảnh, không cắt');
 
       // Ô gọn trong form
       var gon = h('div', { style: { display: 'flex', gap: '14px', alignItems: 'center', flexWrap: 'wrap' } },
         oXem(150),
         h('div', { style: { display: 'flex', flexDirection: 'column', gap: '8px', fontSize: '13px', color: '#555' } },
           h('span', null, trangThai),
-          h('div', { style: { display: 'flex', gap: '8px' } },
+          oDu,
+          du ? null : h('div', { style: { display: 'flex', gap: '8px' } },
             h('button', { type: 'button', onClick: function () { self.setState({ mo: true }); },
               style: Object.assign({}, nutKieu, { background: '#ef7d22', color: '#fff', border: '0', fontWeight: 600 }) }, '✥ Chọn vùng hiện'),
             coGiaTri ? h('button', { type: 'button', onClick: function () { self.props.onChange(''); }, style: nutKieu }, 'Bỏ chọn') : null)));
