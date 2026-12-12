@@ -280,7 +280,14 @@
     function go(i) {
       cur = (i + btns.length) % btns.length; var b = btns[cur];
       main.style.opacity = '0';
-      setTimeout(function () { main.src = b.dataset.src; main.classList.toggle('is-khac', cur !== 0); main.style.opacity = '1'; }, 180);
+      setTimeout(function () {
+        main.src = b.dataset.src; main.classList.remove('is-khac');
+        // khung riêng của từng ảnh (vùng kéo chọn ở /admin) – lấy từ ảnh nhỏ tương ứng
+        var ti = b.querySelector('img'), k = ti && ti.getAttribute('data-khung');
+        if (k !== null && k !== undefined) { main.setAttribute('data-khung', k); main.style.setProperty('--pos', ti.style.getPropertyValue('--pos') || '50% 50%'); main.style.setProperty('--z', ti.style.getPropertyValue('--z') || '1'); }
+        else { main.removeAttribute('data-khung'); main.style.removeProperty('--pos'); main.style.removeProperty('--z'); }
+        main.style.opacity = '1';
+      }, 180);
       btns.forEach(function (x) { x.classList.toggle('is-on', x === b); });
     }
     function play() { clearInterval(t); if (!reduce) t = setInterval(function () { go(cur + 1); }, ms); }
