@@ -84,18 +84,18 @@
         })[0];
         var muc = nhom ? nhom.querySelectorAll('[class*="item-list"] .filled') : [];
         [].forEach.call(muc, function (m, k) {
-          var nut = m.querySelector(':scope > .tf-vung');
+          var nut = m.querySelector('.tf-vung');
           if (k > 0) { if (nut) nut.remove(); return; }
           if (nut) return;
-          if (getComputedStyle(m).position === 'static') m.style.position = 'relative';
           nut = document.createElement('button');
           nut.type = 'button'; nut.className = 'tf-vung';
           nut.textContent = '✥ Chọn vùng hiện';
           nut.title = 'Kéo chọn phần ảnh hiện trên thẻ và ảnh lớn đầu trang';
-          nut.style.cssText = 'position:absolute;left:84px;bottom:8px;z-index:3;padding:4px 10px;font:600 12px/1.4 inherit;color:#fff;background:#ef7d22;border:0;border-radius:999px;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.25)';
+          nut.style.cssText = 'margin-left:6px;padding:3px 10px;font:600 12px/1.4 inherit;color:#fff;background:#ef7d22;border:0;border-radius:6px;cursor:pointer';
           nut.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); self.setState({ mo: true }); });
           nut.addEventListener('pointerdown', function (e) { e.stopPropagation(); });
-          m.appendChild(nut);
+          var goBo = [].filter.call(m.querySelectorAll('button'), function (b) { return b.textContent.trim() === 'Gỡ bỏ'; })[0];
+          if (goBo) goBo.after(nut); else m.appendChild(nut);
         });
       };
       this.quan = new MutationObserver(function () { self.gan(); });
