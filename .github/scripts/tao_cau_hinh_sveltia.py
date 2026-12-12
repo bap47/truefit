@@ -87,7 +87,11 @@ def doi_truong(f):
         else: out['widget'] = 'object'
     else:
         return None
-    if f['name'] == 'diem_anh': out['widget'] = 'diem_anh'   # ô kéo chọn vùng ảnh (admin/diem-anh.js)
+    if f['name'] == 'diem_anh':   # ô kéo chọn vùng ảnh (admin/diem-anh.js) – thay cho 2 ô «phần muốn thấy» & «phóng to»
+        out['widget'] = 'diem_anh'
+        out['hint'] = 'Bấm «Chọn vùng hiện» (hoặc nút cam cạnh ảnh đầu tiên) để kéo chọn phần ảnh hiện trên thẻ & ảnh lớn đầu trang. Tick «Hiện đủ ảnh» nếu không muốn cắt.'
+    if f['name'] in ('can_anh', 'phong_to'):   # đã có ô kéo chọn -> ẩn ở trang sửa mới, giữ nguyên dữ liệu cũ
+        return {'name': f['name'], 'label': f.get('label') or f['name'], 'widget': 'hidden'}
     if lst and t not in ('object', 'string'):
         out = {'name': out['name'], 'label': out['label'], 'widget': 'list', 'required': out['required'], 'field': dict(out, name='muc', label=out['label'])}
     return out
