@@ -460,22 +460,10 @@ content:
     - name: tom_tat
       label: Tóm tắt 1 dòng
       type: text
-    - name: cc_khach_hang
-      label: 'Câu chuyện ① Khách hàng'
-      type: text
-      description: Họ là ai, làm lĩnh vực gì. Bỏ trống mục nào thì mục đó không hiện.
-    - name: cc_bai_toan
-      label: 'Câu chuyện ② Bài toán'
-      type: text
-      description: Khách cần gì, khó ở đâu (số lượng, thời gian, chất liệu…)
-    - name: cc_giai_phap
-      label: 'Câu chuyện ③ Giải pháp'
-      type: text
-      description: TrueFit đã tư vấn, thiết kế, sản xuất thế nào
-    - name: cc_ket_qua
-      label: 'Câu chuyện ④ Kết quả'
-      type: text
-      description: 'Giao bao nhiêu, đúng hạn, phản hồi của khách. Mẹo: xuống dòng 2 lần để tách đoạn, bọc **chữ** để in đậm'
+    - name: body
+      label: Bài viết mô tả dự án
+      type: rich-text
+      description: 'Viết như một bài blog – hiện ở tab «Mô tả dự án» trên trang khách. Gợi ý bố cục (dùng Tiêu đề 3): Khách hàng · Bài toán · Giải pháp · Kết quả. Chèn ảnh, in đậm, danh sách thoải mái. Để trống thì không hiện tab này.'
     - name: an
       label: Ẩn khỏi web
       type: boolean
@@ -610,22 +598,10 @@ content:
     - name: tom_tat
       label: Tóm tắt 1 dòng
       type: text
-    - name: cc_khach_hang
-      label: 'Câu chuyện ① Khách hàng'
-      type: text
-      description: Họ là ai, làm lĩnh vực gì. Bỏ trống mục nào thì mục đó không hiện.
-    - name: cc_bai_toan
-      label: 'Câu chuyện ② Bài toán'
-      type: text
-      description: Khách cần gì, khó ở đâu (số lượng, thời gian, chất liệu…)
-    - name: cc_giai_phap
-      label: 'Câu chuyện ③ Giải pháp'
-      type: text
-      description: TrueFit đã tư vấn, thiết kế, sản xuất thế nào
-    - name: cc_ket_qua
-      label: 'Câu chuyện ④ Kết quả'
-      type: text
-      description: 'Giao bao nhiêu, đúng hạn, phản hồi của khách. Mẹo: xuống dòng 2 lần để tách đoạn, bọc **chữ** để in đậm'
+    - name: body
+      label: Bài viết mô tả dự án
+      type: rich-text
+      description: 'Viết như một bài blog – hiện ở tab «Mô tả dự án» trên trang khách. Gợi ý bố cục (dùng Tiêu đề 3): Khách hàng · Bài toán · Giải pháp · Kết quả. Chèn ảnh, in đậm, danh sách thoải mái. Để trống thì không hiện tab này.'
     - name: an
       label: Ẩn khỏi web
       type: boolean
