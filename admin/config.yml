@@ -53,52 +53,16 @@ collections:
     widget: image
     multiple: true
   - name: diem_anh
-    label: Ảnh bìa – vùng hiển thị (kéo chọn)
-    hint: Ở trang sửa mới (/admin) kéo khung sáng trên ảnh để chọn vùng hiện trên thẻ & đầu trang. Có giá trị thì thay cho ô «phần muốn thấy» bên dưới (trừ khi chọn «Hiện đủ ảnh»). Để trống = dùng ô bên dưới.
+    label: Vùng hiển thị từng ảnh (kéo chọn)
+    hint: 'Mỗi ảnh chọn vùng hiện riêng trong khung 4:3 / 1:1: bấm vào ảnh ở đây hoặc nút cam «Chọn vùng hiện» cạnh từng ảnh ở trên. Tick «Hiện đủ ảnh» nếu không muốn cắt.'
     required: false
     widget: diem_anh
   - name: can_anh
     label: Ảnh bìa – phần muốn thấy
-    hint: Chọn phần của ảnh đầu tiên được đưa vào khung (thẻ sản phẩm + ảnh lớn đầu trang). Ảnh gốc không bị cắt
-    required: false
-    default: giua
-    widget: select
-    options:
-    - label: Giữa ảnh (mặc định)
-      value: giua
-    - label: Phía trên
-      value: tren
-    - label: Phía dưới
-      value: duoi
-    - label: Bên trái
-      value: trai
-    - label: Bên phải
-      value: phai
-    - label: Góc trên trái
-      value: tren-trai
-    - label: Góc trên phải
-      value: tren-phai
-    - label: Góc dưới trái
-      value: duoi-trai
-    - label: Góc dưới phải
-      value: duoi-phai
-    - label: Hiện đủ ảnh, không cắt
-      value: du
+    widget: hidden
   - name: phong_to
     label: Ảnh bìa – phóng to
-    hint: Phóng to vào đúng phần đã chọn ở ô trên
-    required: false
-    default: '1'
-    widget: select
-    options:
-    - label: Không phóng (100%)
-      value: '1'
-    - label: Phóng 125%
-      value: '1.25'
-    - label: Phóng 150%
-      value: '1.5'
-    - label: Phóng 200%
-      value: '2'
+    widget: hidden
   - name: mo_ta
     label: Mô tả ngắn (hiện khi tìm Google / gửi link)
     required: false
@@ -198,52 +162,16 @@ collections:
     widget: image
     multiple: true
   - name: diem_anh
-    label: Ảnh bìa – vùng hiển thị (kéo chọn)
-    hint: Ở trang sửa mới (/admin) kéo khung sáng trên ảnh để chọn vùng hiện trên thẻ & đầu trang. Có giá trị thì thay cho ô «phần muốn thấy» bên dưới (trừ khi chọn «Hiện đủ ảnh»). Để trống = dùng ô bên dưới.
+    label: Vùng hiển thị từng ảnh (kéo chọn)
+    hint: 'Mỗi ảnh chọn vùng hiện riêng trong khung 4:3 / 1:1: bấm vào ảnh ở đây hoặc nút cam «Chọn vùng hiện» cạnh từng ảnh ở trên. Tick «Hiện đủ ảnh» nếu không muốn cắt.'
     required: false
     widget: diem_anh
   - name: can_anh
     label: Ảnh bìa – phần muốn thấy
-    hint: Chọn phần của ảnh đầu tiên được đưa vào khung (thẻ sản phẩm + ảnh lớn đầu trang). Ảnh gốc không bị cắt
-    required: false
-    default: giua
-    widget: select
-    options:
-    - label: Giữa ảnh (mặc định)
-      value: giua
-    - label: Phía trên
-      value: tren
-    - label: Phía dưới
-      value: duoi
-    - label: Bên trái
-      value: trai
-    - label: Bên phải
-      value: phai
-    - label: Góc trên trái
-      value: tren-trai
-    - label: Góc trên phải
-      value: tren-phai
-    - label: Góc dưới trái
-      value: duoi-trai
-    - label: Góc dưới phải
-      value: duoi-phai
-    - label: Hiện đủ ảnh, không cắt
-      value: du
+    widget: hidden
   - name: phong_to
     label: Ảnh bìa – phóng to
-    hint: Phóng to vào đúng phần đã chọn ở ô trên
-    required: false
-    default: '1'
-    widget: select
-    options:
-    - label: Không phóng (100%)
-      value: '1'
-    - label: Phóng 125%
-      value: '1.25'
-    - label: Phóng 150%
-      value: '1.5'
-    - label: Phóng 200%
-      value: '2'
+    widget: hidden
   - name: mo_ta
     label: Mô tả ngắn (hiện khi tìm Google / gửi link)
     required: false
@@ -349,52 +277,16 @@ collections:
     widget: image
     multiple: true
   - name: diem_anh
-    label: Ảnh bìa – vùng hiển thị (kéo chọn)
-    hint: Ở trang sửa mới (/admin) kéo khung sáng trên ảnh để chọn vùng hiện trên thẻ & đầu trang. Có giá trị thì thay cho ô «phần muốn thấy» bên dưới (trừ khi chọn «Hiện đủ ảnh»). Để trống = dùng ô bên dưới.
+    label: Vùng hiển thị từng ảnh (kéo chọn)
+    hint: 'Mỗi ảnh chọn vùng hiện riêng trong khung 4:3 / 1:1: bấm vào ảnh ở đây hoặc nút cam «Chọn vùng hiện» cạnh từng ảnh ở trên. Tick «Hiện đủ ảnh» nếu không muốn cắt.'
     required: false
     widget: diem_anh
   - name: can_anh
     label: Ảnh bìa – phần muốn thấy
-    hint: Chọn phần của ảnh đầu tiên được đưa vào khung (thẻ đối tác + ảnh lớn đầu trang). Ảnh gốc không bị cắt
-    required: false
-    default: giua
-    widget: select
-    options:
-    - label: Giữa ảnh (mặc định)
-      value: giua
-    - label: Phía trên
-      value: tren
-    - label: Phía dưới
-      value: duoi
-    - label: Bên trái
-      value: trai
-    - label: Bên phải
-      value: phai
-    - label: Góc trên trái
-      value: tren-trai
-    - label: Góc trên phải
-      value: tren-phai
-    - label: Góc dưới trái
-      value: duoi-trai
-    - label: Góc dưới phải
-      value: duoi-phai
-    - label: Hiện đủ ảnh, không cắt
-      value: du
+    widget: hidden
   - name: phong_to
     label: Ảnh bìa – phóng to
-    hint: Phóng to vào đúng phần đã chọn ở ô trên
-    required: false
-    default: '1'
-    widget: select
-    options:
-    - label: Không phóng (100%)
-      value: '1'
-    - label: Phóng 125%
-      value: '1.25'
-    - label: Phóng 150%
-      value: '1.5'
-    - label: Phóng 200%
-      value: '2'
+    widget: hidden
   - name: san_pham
     label: Sản phẩm đã làm
     hint: Chọn sản phẩm đã làm cho khách này (chọn nhiều được). Hiện ở tag thẻ và dòng «Sản phẩm» trong thông tin dự án
@@ -517,52 +409,16 @@ collections:
     widget: image
     multiple: true
   - name: diem_anh
-    label: Ảnh bìa – vùng hiển thị (kéo chọn)
-    hint: Ở trang sửa mới (/admin) kéo khung sáng trên ảnh để chọn vùng hiện trên thẻ & đầu trang. Có giá trị thì thay cho ô «phần muốn thấy» bên dưới (trừ khi chọn «Hiện đủ ảnh»). Để trống = dùng ô bên dưới.
+    label: Vùng hiển thị từng ảnh (kéo chọn)
+    hint: 'Mỗi ảnh chọn vùng hiện riêng trong khung 4:3 / 1:1: bấm vào ảnh ở đây hoặc nút cam «Chọn vùng hiện» cạnh từng ảnh ở trên. Tick «Hiện đủ ảnh» nếu không muốn cắt.'
     required: false
     widget: diem_anh
   - name: can_anh
     label: Ảnh bìa – phần muốn thấy
-    hint: Chọn phần của ảnh đầu tiên được đưa vào khung (thẻ đối tác + ảnh lớn đầu trang). Ảnh gốc không bị cắt
-    required: false
-    default: giua
-    widget: select
-    options:
-    - label: Giữa ảnh (mặc định)
-      value: giua
-    - label: Phía trên
-      value: tren
-    - label: Phía dưới
-      value: duoi
-    - label: Bên trái
-      value: trai
-    - label: Bên phải
-      value: phai
-    - label: Góc trên trái
-      value: tren-trai
-    - label: Góc trên phải
-      value: tren-phai
-    - label: Góc dưới trái
-      value: duoi-trai
-    - label: Góc dưới phải
-      value: duoi-phai
-    - label: Hiện đủ ảnh, không cắt
-      value: du
+    widget: hidden
   - name: phong_to
     label: Ảnh bìa – phóng to
-    hint: Phóng to vào đúng phần đã chọn ở ô trên
-    required: false
-    default: '1'
-    widget: select
-    options:
-    - label: Không phóng (100%)
-      value: '1'
-    - label: Phóng 125%
-      value: '1.25'
-    - label: Phóng 150%
-      value: '1.5'
-    - label: Phóng 200%
-      value: '2'
+    widget: hidden
   - name: san_pham
     label: Sản phẩm đã làm
     hint: Chọn sản phẩm đã làm cho khách này (chọn nhiều được). Hiện ở tag thẻ và dòng «Sản phẩm» trong thông tin dự án
