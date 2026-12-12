@@ -433,26 +433,11 @@ collections:
     label: Tóm tắt 1 dòng
     required: false
     widget: text
-  - name: cc_khach_hang
-    label: Câu chuyện ① Khách hàng
-    hint: Họ là ai, làm lĩnh vực gì. Bỏ trống mục nào thì mục đó không hiện.
+  - name: body
+    label: Bài viết mô tả dự án
+    hint: 'Viết như một bài blog – hiện ở tab «Mô tả dự án» trên trang khách. Gợi ý bố cục (dùng Tiêu đề 3): Khách hàng · Bài toán · Giải pháp · Kết quả. Chèn ảnh, in đậm, danh sách thoải mái. Để trống thì không hiện tab này.'
     required: false
-    widget: text
-  - name: cc_bai_toan
-    label: Câu chuyện ② Bài toán
-    hint: Khách cần gì, khó ở đâu (số lượng, thời gian, chất liệu…)
-    required: false
-    widget: text
-  - name: cc_giai_phap
-    label: Câu chuyện ③ Giải pháp
-    hint: TrueFit đã tư vấn, thiết kế, sản xuất thế nào
-    required: false
-    widget: text
-  - name: cc_ket_qua
-    label: Câu chuyện ④ Kết quả
-    hint: 'Giao bao nhiêu, đúng hạn, phản hồi của khách. Mẹo: xuống dòng 2 lần để tách đoạn, bọc **chữ** để in đậm'
-    required: false
-    widget: text
+    widget: markdown
   - name: an
     label: Ẩn khỏi web
     required: false
@@ -616,26 +601,11 @@ collections:
     label: Tóm tắt 1 dòng
     required: false
     widget: text
-  - name: cc_khach_hang
-    label: Câu chuyện ① Khách hàng
-    hint: Họ là ai, làm lĩnh vực gì. Bỏ trống mục nào thì mục đó không hiện.
+  - name: body
+    label: Bài viết mô tả dự án
+    hint: 'Viết như một bài blog – hiện ở tab «Mô tả dự án» trên trang khách. Gợi ý bố cục (dùng Tiêu đề 3): Khách hàng · Bài toán · Giải pháp · Kết quả. Chèn ảnh, in đậm, danh sách thoải mái. Để trống thì không hiện tab này.'
     required: false
-    widget: text
-  - name: cc_bai_toan
-    label: Câu chuyện ② Bài toán
-    hint: Khách cần gì, khó ở đâu (số lượng, thời gian, chất liệu…)
-    required: false
-    widget: text
-  - name: cc_giai_phap
-    label: Câu chuyện ③ Giải pháp
-    hint: TrueFit đã tư vấn, thiết kế, sản xuất thế nào
-    required: false
-    widget: text
-  - name: cc_ket_qua
-    label: Câu chuyện ④ Kết quả
-    hint: 'Giao bao nhiêu, đúng hạn, phản hồi của khách. Mẹo: xuống dòng 2 lần để tách đoạn, bọc **chữ** để in đậm'
-    required: false
-    widget: text
+    widget: markdown
   - name: an
     label: Ẩn khỏi web
     required: false
