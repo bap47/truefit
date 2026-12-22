@@ -19,6 +19,8 @@ kenh:
   - ten: Gmail
     link: mailto:truefit.hello@gmail.com
     icon: /assets/uploads/Mail.png
+  - ten: LinkedIn
+    link: https://www.linkedin.com/company/truefituniform
   - ten: Facebook
     link: https://www.facebook.com/truefituniform
     icon: /assets/uploads/Group 5.png
@@ -26,5 +28,3 @@ kenh:
     link: https://www.instagram.com/truefituniform
   - ten: TikTok
     link: https://www.tiktok.com/@truefituniform
-  - ten: LinkedIn
-    link: https://www.linkedin.com/company/truefituniform
