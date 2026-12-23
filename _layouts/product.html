@@ -10,6 +10,7 @@ layout: default
     <div class="tf-pd__info">
       <a class="tf-eyebrow rise" href="{{ '/san-pham/' | append: page.danh_muc | append: '/' | relative_url }}">{{ ten_dm }}</a>
       <h1 class="rise" style="--d:.08s">{{ page.title }}</h1>
+      {% if page.mo_ta and page.mo_ta != "" %}<p class="tf-pd__lead rise" style="--d:.12s">{{ page.mo_ta }}</p>{% endif %}
       {% include pd-buy.html p=page %}
     </div>
   </div>
