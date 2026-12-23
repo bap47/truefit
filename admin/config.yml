@@ -1,4 +1,4 @@
-# TỰ TẠO từ .pages.yml bởi .github/scripts/tao_cau_hinh_sveltia.py – đừng sửa tay file này.
+# TỰ TẠO từ .github/cms-nguon.yml bởi .github/scripts/tao_cau_hinh_sveltia.py – đừng sửa tay file này.
 backend:
   name: github
   repo: bap47/truefit
