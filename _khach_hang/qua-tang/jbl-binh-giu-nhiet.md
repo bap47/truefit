@@ -1,10 +1,10 @@
 ---
 title: JBL
-logo: /assets/uploads/Logo2.png
+logo: /assets/uploads/logo-jbl.png
 thu_vien:
-  - /assets/uploads/Logo 37.png
-  - /assets/uploads/Logo 36.png
-  - /assets/uploads/Logo 35-1.png
+  - /assets/uploads/kh-jbl-binh-giu-nhiet-1.png
+  - /assets/uploads/kh-jbl-binh-giu-nhiet-2.png
+  - /assets/uploads/kh-jbl-binh-giu-nhiet-3.png
 can_anh: giua
 san_pham:
   - Bình giữ nhiệt

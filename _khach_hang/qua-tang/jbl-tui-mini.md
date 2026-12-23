@@ -1,12 +1,12 @@
 ---
 title: JBL
-logo: /assets/uploads/Logo2.png
+logo: /assets/uploads/logo-jbl.png
 thu_vien:
-  - /assets/uploads/Logo 106.png
-  - /assets/uploads/Logo 110.png
-  - /assets/uploads/Logo 111.png
-  - /assets/uploads/Logo 112.png
-  - /assets/uploads/Logo 113.png
+  - /assets/uploads/kh-jbl-tui-mini-1.png
+  - /assets/uploads/kh-jbl-tui-mini-2.png
+  - /assets/uploads/kh-jbl-tui-mini-3.png
+  - /assets/uploads/kh-jbl-tui-mini-4.png
+  - /assets/uploads/kh-jbl-tui-mini-5.png
 can_anh: giua
 phong_to: "1"
 ti_le: 4-3

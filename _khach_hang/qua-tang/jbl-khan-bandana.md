@@ -1,11 +1,11 @@
 ---
 title: JBL
-logo: /assets/uploads/Logo2.png
+logo: /assets/uploads/logo-jbl.png
 thu_vien:
-  - /assets/uploads/Logo 30.png
-  - /assets/uploads/Logo 31.png
-  - /assets/uploads/Logo 32.png
-  - /assets/uploads/Logo 33.png
+  - /assets/uploads/kh-jbl-khan-bandana-1.png
+  - /assets/uploads/kh-jbl-khan-bandana-2.png
+  - /assets/uploads/kh-jbl-khan-bandana-3.png
+  - /assets/uploads/kh-jbl-khan-bandana-4.png
 can_anh: giua
 san_pham:
   - Khăn bandana

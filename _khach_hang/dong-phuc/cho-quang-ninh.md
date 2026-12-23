@@ -1,12 +1,12 @@
 ---
 title: Chợ Quảng Ninh
-logo: /assets/uploads/Gemini_Generated_Image_2wg4v12wg4v12wg4.jpg
+logo: /assets/uploads/logo-cho-quang-ninh.jpg
 ti_le: 4-3
 thu_vien:
-  - /assets/uploads/Logo 97.png
-  - /assets/uploads/Logo 94-1.png
-  - /assets/uploads/Logo 95.png
-  - /assets/uploads/Logo 96.png
+  - /assets/uploads/kh-cho-quang-ninh-1.png
+  - /assets/uploads/kh-cho-quang-ninh-2.png
+  - /assets/uploads/kh-cho-quang-ninh-3.png
+  - /assets/uploads/kh-cho-quang-ninh-4.png
 can_anh: giua
 phong_to: "1"
 san_pham:

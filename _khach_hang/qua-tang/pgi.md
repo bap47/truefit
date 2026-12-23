@@ -1,10 +1,10 @@
 ---
 title: PGI
-logo: /assets/uploads/Logo2-1-1.png
+logo: /assets/uploads/logo-pgi.png
 thu_vien:
-  - /assets/uploads/Logo 19.png
-  - /assets/uploads/Logo 20.png
-  - /assets/uploads/Logo 22.png
+  - /assets/uploads/kh-pgi-1.png
+  - /assets/uploads/kh-pgi-2.png
+  - /assets/uploads/kh-pgi-3.png
 can_anh: giua
 phong_to: "1"
 san_pham:

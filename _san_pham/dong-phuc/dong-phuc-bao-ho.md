@@ -1,8 +1,8 @@
 ---
 title: Đồ bảo hộ
 thu_vien:
-  - /assets/uploads/Logo 48.jpg
-  - /assets/uploads/Logo 49.jpg
+  - /assets/uploads/sp-dong-phuc-bao-ho-1.jpg
+  - /assets/uploads/sp-dong-phuc-bao-ho-2.jpg
 can_anh: giua
 phong_to: "1"
 mo_ta: In hoặc thêu logo theo yêu cầu. Liên hệ TrueFit để được tư vấn chất liệu

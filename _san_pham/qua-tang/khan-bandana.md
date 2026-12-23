@@ -1,7 +1,7 @@
 ---
 title: Khăn bandana
 thu_vien:
-  - /assets/uploads/Logo 40-1.png
+  - /assets/uploads/sp-khan-bandana-1.png
 can_anh: giua
 phong_to: "1"
 mo_ta: Khăn bandana in logo thương hiệu, phù hợp làm quà sự kiện, teambuilding.

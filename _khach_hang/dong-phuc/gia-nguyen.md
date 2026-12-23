@@ -1,10 +1,10 @@
 ---
 title: Gia Nguyễn
-logo: /assets/uploads/Logo 6.png
+logo: /assets/uploads/logo-gia-nguyen.png
 thu_vien:
-  - /assets/uploads/Logo 54.png
-  - /assets/uploads/Logo 55.png
-  - /assets/uploads/Logo 56-1.png
+  - /assets/uploads/kh-gia-nguyen-1.png
+  - /assets/uploads/kh-gia-nguyen-2.png
+  - /assets/uploads/kh-gia-nguyen-3.png
 can_anh: giua
 phong_to: "1"
 san_pham:

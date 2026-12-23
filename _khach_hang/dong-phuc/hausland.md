@@ -1,11 +1,11 @@
 ---
 title: Công ty TNHH Đầu tư Bất động sản Hausland
-logo: /assets/uploads/Logo 7.png
+logo: /assets/uploads/logo-hausland.png
 thu_vien:
-  - /assets/uploads/Logo 57.png
-  - /assets/uploads/Logo 60.png
-  - /assets/uploads/Logo 58.png
-  - /assets/uploads/Logo 59.png
+  - /assets/uploads/kh-hausland-1.png
+  - /assets/uploads/kh-hausland-2.png
+  - /assets/uploads/kh-hausland-3.png
+  - /assets/uploads/kh-hausland-4.png
 can_anh: giua
 san_pham:
   - Áo thun cổ tròn

@@ -1,11 +1,11 @@
 ---
 title: JBL
-logo: /assets/uploads/Logo2.png
+logo: /assets/uploads/logo-jbl.png
 ti_le: 4-3
 thu_vien:
-  - /assets/uploads/IMG_9883.JPG
-  - /assets/uploads/IMG_9877.JPG
-  - /assets/uploads/IMG_9884-1.JPG
+  - /assets/uploads/kh-jbl-khan-bandana-2-1.jpg
+  - /assets/uploads/kh-jbl-khan-bandana-2-2.jpg
+  - /assets/uploads/kh-jbl-khan-bandana-2-3.jpg
 can_anh: giua
 phong_to: "1"
 san_pham:

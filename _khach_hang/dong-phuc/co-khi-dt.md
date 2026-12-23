@@ -1,11 +1,11 @@
 ---
 title: Công ty TNHH Cơ khí Thương Mại D&T
-logo: /assets/uploads/Logo 13.png
+logo: /assets/uploads/logo-co-khi-dt.png
 thu_vien:
-  - /assets/uploads/Logo 61.png
-  - /assets/uploads/Logo 62.png
-  - /assets/uploads/Logo 63.png
-  - /assets/uploads/Logo 64.png
+  - /assets/uploads/kh-co-khi-dt-1.png
+  - /assets/uploads/kh-co-khi-dt-2.png
+  - /assets/uploads/kh-co-khi-dt-3.png
+  - /assets/uploads/kh-co-khi-dt-4.png
 can_anh: giua
 san_pham:
   - Áo thun cổ trụ

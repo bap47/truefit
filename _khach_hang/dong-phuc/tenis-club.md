@@ -1,10 +1,10 @@
 ---
 title: Tenis Club
 thu_vien:
-  - /assets/uploads/Logo 74.png
-  - /assets/uploads/Logo 65.png
-  - /assets/uploads/Logo 67.png
-  - /assets/uploads/Logo 68.png
+  - /assets/uploads/kh-tenis-club-1.png
+  - /assets/uploads/kh-tenis-club-2.png
+  - /assets/uploads/kh-tenis-club-3.png
+  - /assets/uploads/kh-tenis-club-4.png
 can_anh: giua
 san_pham:
   - Áo thun cổ trụ

@@ -1,12 +1,12 @@
 ---
 title: JBL
-logo: /assets/uploads/Logo2.png
+logo: /assets/uploads/logo-jbl.png
 ti_le: 4-3
 thu_vien:
-  - /assets/uploads/Logo 102.png
-  - /assets/uploads/Logo 103.png
-  - /assets/uploads/Logo 104.png
-  - /assets/uploads/IMG_9874.JPG
+  - /assets/uploads/kh-jbl-pin-canh-buom-1.png
+  - /assets/uploads/kh-jbl-pin-canh-buom-2.png
+  - /assets/uploads/kh-jbl-pin-canh-buom-3.png
+  - /assets/uploads/kh-jbl-pin-canh-buom-4.jpg
 can_anh: giua
 phong_to: "1"
 san_pham:

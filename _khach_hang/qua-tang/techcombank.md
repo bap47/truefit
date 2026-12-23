@@ -1,11 +1,11 @@
 ---
 title: Techcombank
-logo: /assets/uploads/logo.jpg
+logo: /assets/uploads/logo-techcombank.jpg
 thu_vien:
-  - /assets/uploads/Logo 98.png
-  - /assets/uploads/Logo 99.png
-  - /assets/uploads/Logo 100.png
-  - /assets/uploads/Logo 101.png
+  - /assets/uploads/kh-techcombank-1.png
+  - /assets/uploads/kh-techcombank-2.png
+  - /assets/uploads/kh-techcombank-3.png
+  - /assets/uploads/kh-techcombank-4.png
 can_anh: giua
 phong_to: "1"
 san_pham:

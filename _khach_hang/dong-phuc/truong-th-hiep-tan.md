@@ -1,9 +1,9 @@
 ---
 title: Trường TH Hiệp Tân
-logo: /assets/uploads/Logo 10.png
+logo: /assets/uploads/logo-truong-th-hiep-tan.png
 thu_vien:
-  - /assets/uploads/Logo 76.png
-  - /assets/uploads/Screenshot 2026-10-19 at 18.06.39.png
+  - /assets/uploads/kh-truong-th-hiep-tan-1.png
+  - /assets/uploads/kh-truong-th-hiep-tan-2.png
 can_anh: giua
 phong_to: "1"
 san_pham:

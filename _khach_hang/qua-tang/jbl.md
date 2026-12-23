@@ -1,11 +1,11 @@
 ---
 title: JBL
-logo: /assets/uploads/Logo2.png
+logo: /assets/uploads/logo-jbl.png
 thu_vien:
-  - /assets/uploads/Logo 38.png
-  - /assets/uploads/Logo 41.jpg
-  - /assets/uploads/IMG_4914.jpg
-  - /assets/uploads/IMG_4913.jpg
+  - /assets/uploads/kh-jbl-1.png
+  - /assets/uploads/kh-jbl-2.jpg
+  - /assets/uploads/kh-jbl-3.jpg
+  - /assets/uploads/kh-jbl-4.jpg
 can_anh: giua
 san_pham:
   - Mini bag

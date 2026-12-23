@@ -1,12 +1,12 @@
 ---
 title: JBL
-logo: /assets/uploads/Logo2.png
+logo: /assets/uploads/logo-jbl.png
 ti_le: 4-3
 thu_vien:
-  - /assets/uploads/IMG_9880-1.JPG
-  - /assets/uploads/IMG_9879-1.JPG
-  - /assets/uploads/IMG_9875-1.JPG
-  - /assets/uploads/IMG_9882.JPG
+  - /assets/uploads/kh-jbl-quat-1.jpg
+  - /assets/uploads/kh-jbl-quat-2.jpg
+  - /assets/uploads/kh-jbl-quat-3.jpg
+  - /assets/uploads/kh-jbl-quat-4.jpg
 can_anh: giua
 phong_to: "1"
 da_may: 2.000 quạt

@@ -1,11 +1,11 @@
 ---
 title: JBL
-logo: /assets/uploads/Logo2.png
+logo: /assets/uploads/logo-jbl.png
 thu_vien:
-  - /assets/uploads/Logo 26.png
-  - /assets/uploads/Logo 28.png
-  - /assets/uploads/Logo 27.png
-  - /assets/uploads/Logo 29.png
+  - /assets/uploads/kh-jbl-so-tay-1.png
+  - /assets/uploads/kh-jbl-so-tay-2.png
+  - /assets/uploads/kh-jbl-so-tay-3.png
+  - /assets/uploads/kh-jbl-so-tay-4.png
 can_anh: giua
 san_pham:
   - Notebook

@@ -1,10 +1,10 @@
 ---
 title: Quà đáp lễ tốt nghiệp
-logo: /assets/uploads/Logo 14.png
+logo: /assets/uploads/logo-qua-dap-le-tot-nghiep.png
 thu_vien:
-  - /assets/uploads/Logo 23.png
-  - /assets/uploads/Logo 24.png
-  - /assets/uploads/Logo 25.png
+  - /assets/uploads/kh-qua-dap-le-tot-nghiep-1.png
+  - /assets/uploads/kh-qua-dap-le-tot-nghiep-2.png
+  - /assets/uploads/kh-qua-dap-le-tot-nghiep-3.png
 san_pham:
   - Lót ly gốm
 da_may: 50 lót ly gốm

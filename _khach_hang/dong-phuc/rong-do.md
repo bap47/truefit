@@ -1,11 +1,11 @@
 ---
 title: Công ty TNHH TMDV Rồng Đỏ
-logo: /assets/uploads/Logo 12.png
+logo: /assets/uploads/logo-rong-do.png
 thu_vien:
-  - /assets/uploads/Logo 75.png
-  - /assets/uploads/Logo 69.png
-  - /assets/uploads/Logo 71.png
-  - /assets/uploads/Logo 70.png
+  - /assets/uploads/kh-rong-do-1.png
+  - /assets/uploads/kh-rong-do-2.png
+  - /assets/uploads/kh-rong-do-3.png
+  - /assets/uploads/kh-rong-do-4.png
 can_anh: giua
 san_pham:
   - Áo bảo hộ

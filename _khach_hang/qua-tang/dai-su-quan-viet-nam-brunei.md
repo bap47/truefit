@@ -1,11 +1,11 @@
 ---
 title: Đại sứ quán Việt Nam tại Brunei
-logo: /assets/uploads/Logo1.png
+logo: /assets/uploads/logo-dai-su-quan-viet-nam-brunei.png
 thu_vien:
-  - /assets/uploads/Logo 17.png
-  - /assets/uploads/Logo 16.png
-  - /assets/uploads/Logo 18.png
-  - /assets/uploads/Logo 15.png
+  - /assets/uploads/kh-dai-su-quan-viet-nam-brunei-1.png
+  - /assets/uploads/kh-dai-su-quan-viet-nam-brunei-2.png
+  - /assets/uploads/kh-dai-su-quan-viet-nam-brunei-3.png
+  - /assets/uploads/kh-dai-su-quan-viet-nam-brunei-4.png
 san_pham:
   - Pouch
 da_may: 100 túi

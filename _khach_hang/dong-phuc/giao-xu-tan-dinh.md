@@ -1,8 +1,8 @@
 ---
 title: Giáo xứ Tân Định
-logo: /assets/uploads/Logo 9.png
+logo: /assets/uploads/logo-giao-xu-tan-dinh.png
 thu_vien:
-  - /assets/uploads/Logo 84.png
+  - /assets/uploads/kh-giao-xu-tan-dinh-1.png
 can_anh: giua
 san_pham:
   - Áo thun cổ trụ

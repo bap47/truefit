@@ -1,11 +1,11 @@
 ---
 title: Công ty TNHH Cao Phát
-logo: /assets/uploads/Logo 5.png
+logo: /assets/uploads/logo-cao-phat.png
 thu_vien:
-  - /assets/uploads/IMG_4922.png
-  - /assets/uploads/Logo 49.png
-  - /assets/uploads/Logo 47.png
-  - /assets/uploads/Logo 48.png
+  - /assets/uploads/kh-cao-phat-1.png
+  - /assets/uploads/kh-cao-phat-2.png
+  - /assets/uploads/kh-cao-phat-3.png
+  - /assets/uploads/kh-cao-phat-4.png
 can_anh: giua
 phong_to: "1"
 san_pham:

@@ -1,11 +1,11 @@
 ---
 title: JBL
-logo: /assets/uploads/Logo2.png
+logo: /assets/uploads/logo-jbl.png
 thu_vien:
-  - /assets/uploads/Logo 42.png
-  - /assets/uploads/Logo 43.png
-  - /assets/uploads/Logo 45.png
-  - /assets/uploads/Logo 44.jpg
+  - /assets/uploads/kh-jbl-combo-pouch-tote-1.png
+  - /assets/uploads/kh-jbl-combo-pouch-tote-2.png
+  - /assets/uploads/kh-jbl-combo-pouch-tote-3.png
+  - /assets/uploads/kh-jbl-combo-pouch-tote-4.jpg
 can_anh: giua
 san_pham:
   - Pouch

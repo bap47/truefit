@@ -1,7 +1,7 @@
 ---
 title: Vớ
 thu_vien:
-  - /assets/uploads/Logo 34.png
+  - /assets/uploads/sp-vo-1.png
 can_anh: giua
 phong_to: "1"
 mo_ta: Dệt logo, hoạ tiết theo nhận diện thương hiệu. Liên hệ TrueFit để được tư

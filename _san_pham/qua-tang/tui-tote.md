@@ -1,7 +1,7 @@
 ---
 title: Túi tote
 thu_vien:
-  - /assets/uploads/Logo 22-1.png
+  - /assets/uploads/sp-tui-tote-1.png
 can_anh: giua
 phong_to: "1"
 mo_ta: In hoặc thêu logo theo yêu cầu. Liên hệ TrueFit để được tư vấn chất liệu

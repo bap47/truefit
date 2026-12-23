@@ -1,7 +1,7 @@
 ---
 title: Áo bảo hộ
 thu_vien:
-  - /assets/uploads/Logo 18-2.png
+  - /assets/uploads/sp-ao-bao-ho-1.png
 can_anh: giua
 phong_to: "1"
 mo_ta: In hoặc thêu logo theo yêu cầu. Liên hệ TrueFit để được tư vấn chất liệu

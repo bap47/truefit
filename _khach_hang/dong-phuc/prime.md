@@ -1,13 +1,13 @@
 ---
 thu_tu: 13
 title: Prime
-logo: /assets/uploads/images.jpeg
+logo: /assets/uploads/logo-prime.jpg
 ti_le: 4-3
 thu_vien:
-  - /assets/uploads/Logo 114.jpg
-  - /assets/uploads/Logo 115.jpg
-  - /assets/uploads/Logo 116.png
-  - /assets/uploads/Logo 117.png
+  - /assets/uploads/kh-prime-1.jpg
+  - /assets/uploads/kh-prime-2.jpg
+  - /assets/uploads/kh-prime-3.png
+  - /assets/uploads/kh-prime-4.png
 diem_anh: ''
 can_anh: giua
 phong_to: '1'

@@ -1,9 +1,9 @@
 ---
 title: Kè Café
-logo: /assets/uploads/Logo 8.png
+logo: /assets/uploads/logo-ke-cafe.png
 thu_vien:
-  - /assets/uploads/Logo 88.png
-  - /assets/uploads/Logo 89.png
+  - /assets/uploads/kh-ke-cafe-1.png
+  - /assets/uploads/kh-ke-cafe-2.png
 can_anh: giua
 phong_to: "1"
 san_pham:

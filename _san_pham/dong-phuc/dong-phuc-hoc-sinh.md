@@ -1,11 +1,11 @@
 ---
 title: Đồng phục học sinh
 thu_vien:
-  - /assets/uploads/Logo 43-1.png
-  - /assets/uploads/Logo 44.png
-  - /assets/uploads/Logo 45-1.png
-  - /assets/uploads/Logo 41.png
-  - /assets/uploads/Logo 42-1.png
+  - /assets/uploads/sp-dong-phuc-hoc-sinh-1.png
+  - /assets/uploads/sp-dong-phuc-hoc-sinh-2.png
+  - /assets/uploads/sp-dong-phuc-hoc-sinh-3.png
+  - /assets/uploads/sp-dong-phuc-hoc-sinh-4.png
+  - /assets/uploads/sp-dong-phuc-hoc-sinh-5.png
 can_anh: giua
 phong_to: "1"
 mo_ta: "May đồng phục học sinh theo mẫu của trường: áo sơ mi, quần tây, váy, váy

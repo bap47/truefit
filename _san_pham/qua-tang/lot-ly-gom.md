@@ -1,8 +1,8 @@
 ---
 title: Lót ly gốm
 thu_vien:
-  - /assets/uploads/Logo 36-1.png
-  - /assets/uploads/Logo 37-1.png
+  - /assets/uploads/sp-lot-ly-gom-1.png
+  - /assets/uploads/sp-lot-ly-gom-2.png
 can_anh: giua
 phong_to: "1"
 mo_ta: Lót ly gốm in logo, làm quà tặng, quà đáp lễ ý nghĩa. Liên hệ TrueFit để
