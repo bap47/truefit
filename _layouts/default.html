@@ -7,9 +7,10 @@
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-6VDKKS40JT"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-6VDKKS40JT');</script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  {% if page.title %}{% assign tf_title = page.title | replace: " | ", " " | remove: "|" | append: " | " | append: site.title %}{% else %}{% assign tf_title = site.title | append: " – Giải pháp đồng phục và quà tặng doanh nghiệp" %}{% endif %}
+  {% assign seo0 = site.data.seo %}{% if page.url == "/" and seo0.tieu_de_trang_chu and seo0.tieu_de_trang_chu != "" %}{% assign tf_title = seo0.tieu_de_trang_chu %}{% elsif page.title %}{% assign tf_title = page.title | replace: " | ", " " | remove: "|" | append: " | " | append: site.title %}{% else %}{% assign tf_title = site.title | append: " – Giải pháp đồng phục và quà tặng doanh nghiệp" %}{% endif %}
   <title>{{ tf_title }}</title>
-  <meta name="description" content="{{ page.mo_ta | default: page.excerpt | default: site.description | strip_html | strip_newlines | truncate: 160 }}">
+  {% if page.url == "/" and seo0.mo_ta_trang_chu and seo0.mo_ta_trang_chu != "" %}{% assign tf_desc = seo0.mo_ta_trang_chu %}{% else %}{% assign tf_desc = page.mo_ta | default: page.excerpt | default: site.description %}{% endif %}
+  <meta name="description" content="{{ tf_desc | strip_html | strip_newlines | escape | truncate: 160 }}">
   <meta property="og:title" content="{{ tf_title }}">
   {% assign seo = site.data.seo %}
   <meta property="og:description" content="{{ page.mo_ta | default: seo.mo_ta_chia_se | default: site.description | strip_html | truncate: 160 }}">
