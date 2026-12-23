@@ -1121,17 +1121,24 @@ content:
         type: image
         description: Chỉ dùng cho kênh khác ngoài 6 kênh trên
   - name: seo
-    label: Favicon & ảnh khi gửi link
+    label: SEO trang chủ & chia sẻ link
     type: file
     path: _data/seo.yml
     fields:
+    - name: tieu_de_trang_chu
+      label: Tiêu đề trang chủ (hiện trên Google)
+      type: string
+      description: 'Khoảng 50–60 ký tự. Để trống thì dùng: TrueFit – Giải pháp đồng phục và quà tặng doanh nghiệp'
+    - name: mo_ta_trang_chu
+      label: Mô tả trang chủ (hiện trên Google)
+      type: text
+      description: 'Khoảng 140–160 ký tự: TrueFit làm gì, cho ai, điểm mạnh. Để trống thì dùng mô tả chung của web'
     - name: favicon
       label: Favicon (icon trên tab trình duyệt)
       type: image
       description: Ảnh vuông, nền trong suốt, PNG 512×512
     - name: anh_chia_se
-      label: Ảnh bìa khi gửi link (Zalo
-      Facebook…): null
+      label: 'Ảnh bìa khi gửi link (Zalo, Facebook…)'
       type: image
       description: Ảnh ngang 1200×630, JPG/PNG dưới 1MB
     - name: mo_ta_chia_se
