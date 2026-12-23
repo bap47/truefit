@@ -4,7 +4,7 @@
 1. Tạo tài khoản tại github.com.
 2. Bấm **New repository** → đặt tên `truefit` → Public → Create.
 3. Bấm **uploading an existing file** → kéo **toàn bộ nội dung bên trong** thư mục này vào (không kéo cái thư mục ngoài cùng) → **Commit changes**.
-   - Lưu ý: file `.pages.yml` bắt đầu bằng dấu chấm có thể bị ẩn trên máy. Mac: bấm Cmd+Shift+. để hiện. Windows: View → Hidden items.
+   - Lưu ý: thư mục `.github` bắt đầu bằng dấu chấm có thể bị ẩn trên máy. Mac: bấm Cmd+Shift+. để hiện. Windows: View → Hidden items.
 4. Vào **Settings → Pages** → Source: *Deploy from a branch* → Branch: `main` / `(root)` → Save.
 5. Chờ 1–2 phút, web chạy ở `https://<tentaikhoan>.github.io/truefit/`.
    - Trong lúc chưa gắn tên miền: mở `_config.yml`, sửa `baseurl: ""` thành `baseurl: "/truefit"` để ảnh và link chạy đúng.
@@ -14,8 +14,12 @@
 2. Đổi lại `baseurl: ""` trong `_config.yml`.
 3. Người quản lý tên miền vào DNS, thêm 4 bản ghi **A** cho `@`: 185.199.108.153 · 185.199.109.153 · 185.199.110.153 · 185.199.111.153, và 1 bản ghi **CNAME** `www` → `<tentaikhoan>.github.io`.
 
-## C. Sửa nội dung (app.pagescms.org → repo `truefit`)
-Menu CMS chia 3 nhóm:
+## C. Sửa nội dung (truefituniform.shop/admin – Sveltia CMS)
+Đăng nhập bằng tài khoản GitHub có quyền sửa repo `truefit`. Lưu xong khoảng 30 giây web tự cập nhật.
+
+Các ô nhập trong /admin được tạo tự động từ file `.github/cms-nguon.yml` – muốn thêm/bớt ô thì sửa file đó (đừng sửa tay `admin/config.yml`).
+
+Menu trang sửa chia 3 nhóm:
 
 **⚙️ Cài đặt chung – sửa 1 chỗ, cả web cập nhật**
 | Muốn đổi | Sửa ở | Tự cập nhật ở |
