@@ -1,4 +1,4 @@
-# Cấu hình Pages CMS (https://app.pagescms.org)
+# File nguồn cấu hình trang sửa /admin (Sveltia CMS). Workflow tự tạo admin/config.yml từ file này.
 media:
   input: assets/uploads
   output: /assets/uploads
