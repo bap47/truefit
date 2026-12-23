@@ -7,6 +7,7 @@ on:
       - '_khach_hang/**'
       - '_data/sap_xep_*.yml'
       - '.github/cms-nguon.yml'
+      - '.github/mo-ta-moi.yml'
   workflow_dispatch:
 permissions:
   contents: write
@@ -21,6 +22,7 @@ jobs:
         with:
           fetch-depth: 0
       - run: python3 -c 'import yaml' || python3 -m pip install --break-system-packages pyyaml
+      - run: python3 .github/scripts/cap_nhat_mo_ta.py
       - run: python3 .github/scripts/dong_bo_sap_xep.py
         env:
           TRUOC: ${{ github.event.before }}
