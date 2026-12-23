@@ -2,6 +2,12 @@
 # Nhận diện đổi tên: file bị xoá trong lần đẩy này mà nội dung (blob) vẫn còn trong repo dưới tên khác.
 import os, subprocess
 
+# Đổi tên hàng loạt theo danh sách .github/doi-ten-anh.txt (nếu có), rồi dừng
+if os.path.exists('.github/doi-ten-anh.txt'):
+    import runpy
+    runpy.run_path('.github/scripts/doi_ten_anh.py')
+    raise SystemExit(0)
+
 def git(*a):
     return subprocess.run(['git', *a], capture_output=True, text=True, check=True).stdout
 
