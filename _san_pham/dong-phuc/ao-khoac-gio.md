@@ -4,8 +4,7 @@ thu_vien:
   - /assets/uploads/sp-ao-khoac-gio-1.png
 can_anh: giua
 phong_to: "1"
-mo_ta: In hoặc thêu logo theo yêu cầu. Liên hệ TrueFit để được tư vấn chất liệu
-  và báo giá.
+mo_ta: "Áo khoác gió đồng phục vải dù, in hoặc thêu logo doanh nghiệp, đặt từ 50 áo. Hợp cho nhân viên làm việc ngoài trời, sự kiện, đội nhóm. Nhận báo giá nhanh."
 dat_tu: 50 áo
 chat_lieu: Vải dù
 ban_chay: false

@@ -5,8 +5,7 @@ thu_vien:
   - /assets/uploads/sp-dong-phuc-cong-so-2.png
 can_anh: giua
 phong_to: "1"
-mo_ta: In hoặc thêu logo theo yêu cầu. Liên hệ TrueFit để được tư vấn chất liệu
-  và báo giá.
+mo_ta: "Đồng phục công sở cho nhân viên văn phòng, in hoặc thêu logo theo nhận diện doanh nghiệp, đặt từ 100 áo. TrueFit tư vấn kiểu dáng, chất liệu, báo giá."
 gom:
   - Áo sơ mi
   - Quần tây

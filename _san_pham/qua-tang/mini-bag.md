@@ -4,8 +4,7 @@ thu_vien:
   - /assets/uploads/sp-mini-bag-1.png
 can_anh: giua
 phong_to: "1"
-mo_ta: In hoặc thêu logo theo yêu cầu. Liên hệ TrueFit để được tư vấn chất liệu
-  và báo giá.
+mo_ta: "Mini bag in logo nhỏ gọn làm quà tặng sự kiện, merchandise thương hiệu và quà khách hàng. TrueFit tư vấn chất liệu, màu sắc, cách in và báo giá theo số lượng."
 ban_chay: false
 an: false
 ngay_tao: 2026-10-01T08:14
