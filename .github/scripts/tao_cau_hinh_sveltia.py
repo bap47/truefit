@@ -1,10 +1,10 @@
-# Tạo admin/config.yml (Sveltia CMS) từ .pages.yml (Pages CMS) – để 2 CMS luôn có cùng các ô nhập liệu.
-# Chạy tự động bằng workflow khi .pages.yml hoặc sản phẩm/đối tác thay đổi. Không sửa tay admin/config.yml.
+# Tạo admin/config.yml (Sveltia CMS) từ .github/cms-nguon.yml (file nguồn cấu hình) – để 2 CMS luôn có cùng các ô nhập liệu.
+# Chạy tự động bằng workflow khi .github/cms-nguon.yml hoặc sản phẩm/đối tác thay đổi. Không sửa tay admin/config.yml.
 import glob, os, re, yaml
 
 GOC = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 os.chdir(GOC)
-cms = yaml.safe_load(open('.pages.yml', encoding='utf-8'))
+cms = yaml.safe_load(open('.github/cms-nguon.yml', encoding='utf-8'))
 
 # các bộ sưu tập (để làm danh sách chọn cho ô tham chiếu lưu đường dẫn file)
 bst = {}
@@ -173,7 +173,7 @@ cfg = {
     'slug': {'encoding': 'ascii', 'clean_accents': True, 'sanitize_replacement': '-'},
     'collections': collections,
 }
-hdr = '# TỰ TẠO từ .pages.yml bởi .github/scripts/tao_cau_hinh_sveltia.py – đừng sửa tay file này.\n'
+hdr = '# TỰ TẠO từ .github/cms-nguon.yml bởi .github/scripts/tao_cau_hinh_sveltia.py – đừng sửa tay file này.\n'
 moi = hdr + yaml.safe_dump(cfg, allow_unicode=True, sort_keys=False, width=1000)
 p = 'admin/config.yml'
 os.makedirs('admin', exist_ok=True)
