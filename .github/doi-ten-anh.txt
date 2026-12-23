@@ -1,0 +1,19 @@
+# Đổi tên ảnh chưa dùng theo nội dung ảnh
+chua-dung-img-9875.jpg => kh-jbl-quat-5.jpg
+chua-dung-img-9879.jpg => kh-jbl-quat-6.jpg
+chua-dung-img-9880.jpg => kh-jbl-quat-7.jpg
+chua-dung-img-9884.jpg => kh-jbl-5.jpg
+chua-dung-logo-105.png => sp-ao-polo-2.png
+chua-dung-logo-114.png => kh-prime-5.png
+chua-dung-logo-115.png => kh-prime-6.png
+chua-dung-logo-18-1.png => sp-ao-bao-ho-2.png
+chua-dung-logo-35.png => kh-jbl-binh-giu-nhiet-4.png
+chua-dung-logo-38-1.png => sp-binh-giu-nhiet-2.png
+chua-dung-logo-40.png => sp-khan-bandana-2.png
+chua-dung-logo-56.png => kh-gia-nguyen-4.png
+chua-dung-logo-66.png => kh-tenis-club-5.png
+chua-dung-logo-72.png => kh-rong-do-5.png
+chua-dung-logo-73.png => kh-co-khi-dt-5.png
+chua-dung-logo-92.png => kh-xu-ly-moi-truong-viet-nam-5.png
+chua-dung-logo-93.png => kh-pgi-4.png
+chua-dung-logo-94.png => kh-cho-quang-ninh-5.png
