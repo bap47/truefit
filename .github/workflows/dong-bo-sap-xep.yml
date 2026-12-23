@@ -6,7 +6,7 @@ on:
       - '_san_pham/**'
       - '_khach_hang/**'
       - '_data/sap_xep_*.yml'
-      - '.pages.yml'
+      - '.github/cms-nguon.yml'
   workflow_dispatch:
 permissions:
   contents: write
