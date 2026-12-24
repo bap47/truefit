@@ -16,12 +16,38 @@ layout: default
   </div>
 
   <div class="wrap tf-pd__body">
-    <section id="dat-hang" class="tf-pd__block">
-      <h2>Quy trình đặt hàng</h2>
-      {% include pd-steps.html slug=qslug %}
-    </section>
+    {% assign mt_ct = page.mo_ta_chi_tiet | strip %}{% assign mt_dc = page.danh_cho | strip %}{% assign co_mt = false %}{% if page.diem_noi_bat and page.diem_noi_bat.size > 0 %}{% assign co_mt = true %}{% endif %}{% if mt_ct != "" %}{% assign co_mt = true %}{% endif %}{% if mt_dc != "" %}{% assign co_mt = true %}{% endif %}
+    <div class="tf-tabs reveal" data-tabs>
+      <div class="tf-tabs__nav" role="tablist">
+        {% if co_mt %}<button type="button" role="tab" aria-selected="true" aria-controls="mo-ta" data-tab="mo-ta">Mô tả sản phẩm</button>{% endif %}
+        <button type="button" role="tab" aria-selected="{% if co_mt %}false{% else %}true{% endif %}" aria-controls="dat-hang" data-tab="dat-hang">Quy trình đặt hàng</button>
+      </div>
+      {% if co_mt %}
+      <section id="mo-ta" class="tf-tabs__panel" role="tabpanel">
+        {% if page.diem_noi_bat and page.diem_noi_bat.size > 0 %}<div class="tf-feat">{% for d in page.diem_noi_bat %}<div class="tf-feat__item"><span class="tf-feat__so">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span><h3>{{ d.tieu_de }}</h3>{% if d.noi_dung and d.noi_dung != "" %}<p>{{ d.noi_dung }}</p>{% endif %}</div>{% endfor %}</div>{% endif %}
+        {% if mt_dc != "" %}<div class="tf-feat__why"><h3>TrueFit làm sản phẩm này để</h3><p>{{ page.danh_cho }}</p></div>{% endif %}
+        {% if mt_ct != "" %}<div class="tf-prose">{{ page.mo_ta_chi_tiet | markdownify }}</div>{% endif %}
+      </section>
+      {% endif %}
+      <section id="dat-hang" class="tf-tabs__panel" role="tabpanel">
+        {% include pd-steps.html slug=qslug %}
+      </section>
+    </div>
   </div>
 </section>
+
+{% assign du_an = site.khach_hang | where_exp: "c", "c.san_pham contains page.title" | where_exp: "c", "c.an != true" %}
+{% if du_an.size > 0 %}
+<section class="tf-section" id="du-an">
+  <div class="wrap">
+    <h2 class="tf-title reveal">Dự án <span>đã làm</span></h2>
+    <div class="tf-stories__grid">
+      {% for c in du_an limit: 6 %}{% include case-card.html c=c %}{% endfor %}
+    </div>
+    {% if du_an.size > 6 %}<p class="tf-pd__more" style="text-align:center"><a href="{{ '/khach-hang/#' | append: qslug | relative_url }}">Xem tất cả {{ du_an.size }} dự án →</a></p>{% endif %}
+  </div>
+</section>
+{% endif %}
 
 {% include xep.html loai="sp" %}{% assign cung = xep | where: "danh_muc", page.danh_muc %}
 <section class="tf-section tf-section--cream">
