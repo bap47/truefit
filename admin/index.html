@@ -49,12 +49,16 @@ permalink: /admin/
     section.field[aria-label*="Điểm nổi bật"]::before { content: "3 · Tab «Mô tả sản phẩm»"; }
     section.field[aria-label*="Bài viết mô tả dự án"]::before { content: "3 · Tab «Mô tả dự án»"; }
     section.field[aria-label*="Ẩn khỏi web"]::before { content: "4 · Cài đặt"; }
+    section.field p.hint{white-space:pre-line;line-height:1.55}
+    /* Danh sách dạng bảng: đưa ô «chọn tất cả» xuống cùng hàng tiêu đề cột */
+    body:has([role=grid] .grid-head) .sui.toolbar.secondary .wrapper:has(> .checkbox){position:relative;z-index:3;transform:translate(4px,54px)}
   </style>
 </head>
 <body>
   <!-- Sveltia CMS – trang sửa nội dung của web. Cấu hình: admin/config.yml (tự tạo từ .github/cms-nguon.yml) -->
   <script src="https://unpkg.com/@sveltia/cms/dist/sveltia-cms.js"></script>
   <script src="/admin/diem-anh.js?v=6"></script>
-  <script src="/admin/xem-truoc.js?v=3"></script>
+  <script src="/admin/xem-truoc.js?v=4"></script>
+  <script src="/admin/an-nhanh.js?v=1"></script>
 </body>
 </html>
