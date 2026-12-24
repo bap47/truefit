@@ -25,7 +25,7 @@ layout: default
       {% if co_mt %}
       <section id="mo-ta" class="tf-tabs__panel" role="tabpanel">
         {% if page.diem_noi_bat and page.diem_noi_bat.size > 0 %}<div class="tf-feat">{% for d in page.diem_noi_bat %}<div class="tf-feat__item"><span class="tf-feat__so">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span><h3>{{ d.tieu_de }}</h3>{% if d.noi_dung and d.noi_dung != "" %}<p>{{ d.noi_dung }}</p>{% endif %}</div>{% endfor %}</div>{% endif %}
-        {% if mt_dc != "" %}<div class="tf-feat__why"><h3>TrueFit làm sản phẩm này để</h3><p>{{ page.danh_cho }}</p></div>{% endif %}
+        {% if mt_dc != "" %}<div class="tf-feat__why"><h3>Phù hợp với</h3><p>{{ page.danh_cho }}</p></div>{% endif %}
         {% if mt_ct != "" %}<div class="tf-prose">{{ page.mo_ta_chi_tiet | markdownify }}</div>{% endif %}
       </section>
       {% endif %}
