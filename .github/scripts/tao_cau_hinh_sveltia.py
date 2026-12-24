@@ -110,7 +110,7 @@ def doi_bst(it):
     if 'tieu_de_bai' in ten and 'title' in ten: o['summary'] = '{{tieu_de_bai}} – {{title}}'
     if it['name'] in ('sp_dong_phuc', 'sp_qua_tang', 'kh_dong_phuc', 'kh_qua_tang'):
         o['reorder'] = {'key': 'thu_tu'}            # kéo thả thứ tự ngay trong danh sách
-        o['description'] = 'Kéo thả để đổi thứ tự (nút sắp xếp trên danh sách). Bật «Ẩn khỏi web» trong từng mục để ẩn.'
+        o['description'] = 'Kéo thả để đổi thứ tự (nút sắp xếp trên danh sách). Bấm công tắc ở cột «Ẩn khỏi web» để ẩn/hiện ngay, không cần mở từng mục.'
         o['table_columns'] = ['title'] + (['san_pham'] if it['name'].startswith('kh_') and 'san_pham' in ten else []) + (['tieu_de_bai'] if 'tieu_de_bai' in ten and it['name'] != 'kh_dong_phuc' else []) + ['an']
         # nhìn tổng quát: chia nhóm Đang hiện / Đang ẩn + bộ lọc
         o['view_groups'] = {'groups': [{'name': 'trang_thai', 'label': 'Đang ẩn khỏi web', 'field': 'an', 'eq': True}], 'default': 'trang_thai'}
