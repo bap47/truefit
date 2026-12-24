@@ -12,6 +12,7 @@
   function api(duong, tuyChon) {
     tuyChon = tuyChon || {};
     tuyChon.headers = Object.assign({ Authorization: 'Bearer ' + token(), Accept: 'application/vnd.github+json' }, tuyChon.headers || {});
+    tuyChon.cache = 'no-store';
     return fetch('https://api.github.com/repos/' + REPO + duong, tuyChon).then(function (r) {
       if (!r.ok) throw new Error('GitHub trả lỗi ' + r.status);
       return r.json();
@@ -64,9 +65,8 @@
     });
   }
 
-  function veNut(o, muc) {
-    var an = !!muc.an;
-    if (o.dataset.anNhanh === String(an)) return;
+  function veNut(o, muc, an) {
+    if (o.dataset.anNhanh === String(an) && o.querySelector('.an-nhanh')) return;
     o.dataset.anNhanh = String(an);
     o.textContent = '';
     var nut = document.createElement('button');
@@ -90,7 +90,9 @@
         var o = r.querySelectorAll('[role=gridcell]'); if (!o.length || !o[iAn]) return;
         var ttl = o[iTen] ? o[iTen].textContent.trim() : '', tdb = iTdb > -1 && o[iTdb] ? o[iTdb].textContent.trim() : '';
         var muc = m[khoa(ttl, tdb)] || m[khoa(ttl, '')]; if (!muc) return;
-        veNut(o[iAn], muc);
+        // Trạng thái lấy đúng theo danh sách của CMS (ô gốc có dấu check = đang ẩn), để công tắc luôn khớp với nhóm
+        var cell = o[iAn], an = cell.querySelector('.an-nhanh') ? cell.dataset.anNhanh === 'true' : /check/.test(cell.textContent);
+        veNut(cell, muc, an);
       });
     }).catch(function () {});
   }
