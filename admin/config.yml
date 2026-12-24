@@ -87,6 +87,32 @@ collections:
     hint: Để trống thì dùng bảng size chung (⚙️ Cài đặt chung › Thông tin chung)
     required: false
     widget: image
+  - name: diem_noi_bat
+    label: Điểm nổi bật (tối đa 4 ô, hiện 01–04)
+    hint: 'Mỗi ô 1 ý: tiêu đề ngắn + 1–2 câu. VD: «Vải cá sấu thoáng mát» – «Mặt vải mắt chim thấm hút mồ hôi, ít nhăn sau khi giặt.» Để trống thì không hiện.'
+    required: false
+    fields:
+    - name: tieu_de
+      label: Tiêu đề ngắn
+      required: false
+      widget: string
+    - name: noi_dung
+      label: Giải thích 1–2 câu
+      required: false
+      widget: text
+    widget: list
+    max: 4
+    summary: '{{tieu_de}}'
+  - name: danh_cho
+    label: TrueFit làm sản phẩm này để…
+    hint: '2–4 câu: sản phẩm dành cho ai, dùng vào dịp nào, giúp khách hàng điều gì. Để trống thì không hiện.'
+    required: false
+    widget: text
+  - name: mo_ta_chi_tiet
+    label: Bài mô tả sản phẩm
+    hint: 'Hiện ở tab «Mô tả sản phẩm». Gợi ý dùng Tiêu đề 3 cho từng ý: Chất liệu · Cách in, thêu logo · Kiểu dáng & màu sắc · Dùng cho dịp nào · Bảo quản. Để trống thì không hiện.'
+    required: false
+    widget: markdown
   - name: an
     label: Ẩn khỏi web
     required: false
@@ -196,6 +222,32 @@ collections:
     hint: Để trống thì dùng bảng size chung (⚙️ Cài đặt chung › Thông tin chung)
     required: false
     widget: image
+  - name: diem_noi_bat
+    label: Điểm nổi bật (tối đa 4 ô, hiện 01–04)
+    hint: 'Mỗi ô 1 ý: tiêu đề ngắn + 1–2 câu. VD: «Vải cá sấu thoáng mát» – «Mặt vải mắt chim thấm hút mồ hôi, ít nhăn sau khi giặt.» Để trống thì không hiện.'
+    required: false
+    fields:
+    - name: tieu_de
+      label: Tiêu đề ngắn
+      required: false
+      widget: string
+    - name: noi_dung
+      label: Giải thích 1–2 câu
+      required: false
+      widget: text
+    widget: list
+    max: 4
+    summary: '{{tieu_de}}'
+  - name: danh_cho
+    label: TrueFit làm sản phẩm này để…
+    hint: '2–4 câu: sản phẩm dành cho ai, dùng vào dịp nào, giúp khách hàng điều gì. Để trống thì không hiện.'
+    required: false
+    widget: text
+  - name: mo_ta_chi_tiet
+    label: Bài mô tả sản phẩm
+    hint: 'Hiện ở tab «Mô tả sản phẩm». Gợi ý dùng Tiêu đề 3 cho từng ý: Chất liệu · Cách in, thêu logo · Kiểu dáng & màu sắc · Dùng cho dịp nào · Bảo quản. Để trống thì không hiện.'
+    required: false
+    widget: markdown
   - name: an
     label: Ẩn khỏi web
     required: false
@@ -327,7 +379,7 @@ collections:
     widget: text
   - name: body
     label: Bài viết mô tả dự án
-    hint: 'Viết như một bài blog – hiện ở tab «Mô tả dự án» trên trang khách. Gợi ý bố cục (dùng Tiêu đề 3): Khách hàng · Bài toán · Giải pháp · Kết quả. Chèn ảnh, in đậm, danh sách thoải mái. Để trống thì không hiện tab này.'
+    hint: 'Viết như một bài blog – hiện ở tab «Mô tả dự án» trên trang khách. Bố cục gợi ý (dùng Tiêu đề 3): Khách hàng là ai · Yêu cầu của khách · TrueFit đã làm gì (thiết kế, chất liệu, cách in/thêu, đóng gói, QC) · Kết quả & phản hồi của khách. Chèn ảnh, in đậm, danh sách thoải mái. Để trống thì không hiện tab này.'
     required: false
     widget: markdown
   - name: an
@@ -459,7 +511,7 @@ collections:
     widget: text
   - name: body
     label: Bài viết mô tả dự án
-    hint: 'Viết như một bài blog – hiện ở tab «Mô tả dự án» trên trang khách. Gợi ý bố cục (dùng Tiêu đề 3): Khách hàng · Bài toán · Giải pháp · Kết quả. Chèn ảnh, in đậm, danh sách thoải mái. Để trống thì không hiện tab này.'
+    hint: 'Viết như một bài blog – hiện ở tab «Mô tả dự án» trên trang khách. Bố cục gợi ý (dùng Tiêu đề 3): Khách hàng là ai · Yêu cầu của khách · TrueFit đã làm gì (thiết kế, chất liệu, cách in/thêu, đóng gói, QC) · Kết quả & phản hồi của khách. Chèn ảnh, in đậm, danh sách thoải mái. Để trống thì không hiện tab này.'
     required: false
     widget: markdown
   - name: an
