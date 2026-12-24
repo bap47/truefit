@@ -74,24 +74,25 @@ content:
       label: Tên sản phẩm
       type: string
       required: true
-      description: 'Muốn tự chọn chỗ xuống dòng thì gõ dấu | tại đó (VD: Đại sứ quán Việt Nam | tại Brunei)'
-    - name: ti_le
-      label: Tỉ lệ khung ảnh
-      type: select
-      default: 4-3
-      options:
-        values:
-        - value: 4-3
-          label: Ngang 4:3 (ảnh 1200×900)
-        - value: 1-1
-          label: Vuông 1:1 (ảnh 900×900)
-      description: Khung ảnh trên thẻ và ảnh lớn đầu trang của riêng mục này
+      description: 'Gõ dấu | ở chỗ muốn xuống dòng (không bắt buộc)'
     - name: thu_vien
       label: Hình ảnh sản phẩm
       type: image
       options:
         multiple: true
-      description: 'Kích thước theo ô «Tỉ lệ khung ảnh» ngay trên: 4:3 → 1200×900, 1:1 → 900×900 (JPG/WebP, dưới 500KB). Chọn được nhiều ảnh, kéo ⋮⋮ để đổi thứ tự. Ảnh đầu tiên là ảnh chính trên thẻ và đầu trang. Bấm ảnh trên web để xem to.'
+      description: 'Ảnh đầu tiên là ảnh bìa. Kéo ⋮⋮ để đổi thứ tự, bấm nút cam «Chọn vùng hiện» để chọn phần ảnh hiện trong khung. Ảnh 1200×900 (khung 4:3) hoặc 900×900 (1:1), dưới 500KB.'
+    - name: ti_le
+      label: Khung ảnh
+      required: true
+      type: select
+      default: 4-3
+      options:
+        values:
+        - value: 4-3
+          label: Ngang 4:3
+        - value: 1-1
+          label: Vuông 1:1
+      description: Khung cho ảnh bìa trên thẻ và ảnh lớn đầu trang
     - name: diem_anh
       label: Vùng hiển thị từng ảnh (kéo chọn)
       type: text
@@ -139,8 +140,9 @@ content:
           label: Phóng 200%
       description: Phóng to vào đúng phần đã chọn ở ô trên
     - name: mo_ta
-      label: Mô tả ngắn (hiện khi tìm Google / gửi link)
+      label: Mô tả ngắn
       type: text
+      description: Hiện dưới tên sản phẩm, trên Google và khi gửi link. Khoảng 150 ký tự.
     - name: dat_tu
       label: Đặt từ
       type: string
@@ -183,6 +185,9 @@ content:
       label: Ẩn khỏi web
       type: boolean
       default: false
+    - name: body
+      label: Ghi chú nội bộ (không hiện trên web)
+      type: rich-text
     - name: thu_tu
       label: Thứ tự (tự động)
       type: number
@@ -194,9 +199,6 @@ content:
       options:
         time: true
         format: yyyy-MM-dd'T'HH:mm
-    - name: body
-      label: Ghi chú nội bộ (không hiện trên web)
-      type: rich-text
   - name: sp_qua_tang
     label: 🎁 Quà tặng
     type: collection
@@ -217,24 +219,25 @@ content:
       label: Tên sản phẩm
       type: string
       required: true
-      description: 'Muốn tự chọn chỗ xuống dòng thì gõ dấu | tại đó (VD: Đại sứ quán Việt Nam | tại Brunei)'
-    - name: ti_le
-      label: Tỉ lệ khung ảnh
-      type: select
-      default: 4-3
-      options:
-        values:
-        - value: 4-3
-          label: Ngang 4:3 (ảnh 1200×900)
-        - value: 1-1
-          label: Vuông 1:1 (ảnh 900×900)
-      description: Khung ảnh trên thẻ và ảnh lớn đầu trang của riêng mục này
+      description: 'Gõ dấu | ở chỗ muốn xuống dòng (không bắt buộc)'
     - name: thu_vien
       label: Hình ảnh sản phẩm
       type: image
       options:
         multiple: true
-      description: 'Kích thước theo ô «Tỉ lệ khung ảnh» ngay trên: 4:3 → 1200×900, 1:1 → 900×900 (JPG/WebP, dưới 500KB). Chọn được nhiều ảnh, kéo ⋮⋮ để đổi thứ tự. Ảnh đầu tiên là ảnh chính trên thẻ và đầu trang. Bấm ảnh trên web để xem to.'
+      description: 'Ảnh đầu tiên là ảnh bìa. Kéo ⋮⋮ để đổi thứ tự, bấm nút cam «Chọn vùng hiện» để chọn phần ảnh hiện trong khung. Ảnh 1200×900 (khung 4:3) hoặc 900×900 (1:1), dưới 500KB.'
+    - name: ti_le
+      label: Khung ảnh
+      required: true
+      type: select
+      default: 4-3
+      options:
+        values:
+        - value: 4-3
+          label: Ngang 4:3
+        - value: 1-1
+          label: Vuông 1:1
+      description: Khung cho ảnh bìa trên thẻ và ảnh lớn đầu trang
     - name: diem_anh
       label: Vùng hiển thị từng ảnh (kéo chọn)
       type: text
@@ -282,8 +285,9 @@ content:
           label: Phóng 200%
       description: Phóng to vào đúng phần đã chọn ở ô trên
     - name: mo_ta
-      label: Mô tả ngắn (hiện khi tìm Google / gửi link)
+      label: Mô tả ngắn
       type: text
+      description: Hiện dưới tên sản phẩm, trên Google và khi gửi link. Khoảng 150 ký tự.
     - name: dat_tu
       label: Đặt từ
       type: string
@@ -326,6 +330,9 @@ content:
       label: Ẩn khỏi web
       type: boolean
       default: false
+    - name: body
+      label: Ghi chú nội bộ (không hiện trên web)
+      type: rich-text
     - name: thu_tu
       label: Thứ tự (tự động)
       type: number
@@ -337,9 +344,6 @@ content:
       options:
         time: true
         format: yyyy-MM-dd'T'HH:mm
-    - name: body
-      label: Ghi chú nội bộ (không hiện trên web)
-      type: rich-text
 - name: g_doi_tac
   label: 🤝 Đối tác
   type: group
@@ -403,28 +407,29 @@ content:
       label: Tên khách hàng
       type: string
       required: true
-      description: 'Muốn tự chọn chỗ xuống dòng thì gõ dấu | tại đó (VD: Đại sứ quán Việt Nam | tại Brunei)'
+      description: 'Gõ dấu | ở chỗ muốn xuống dòng (không bắt buộc)'
     - name: logo
       label: Logo
       type: image
       description: PNG nền trong, khoảng 600×400. Không bắt buộc – để trống thì đối tác không hiện ở dải logo trang chủ.
-    - name: ti_le
-      label: Tỉ lệ khung ảnh
-      type: select
-      default: 4-3
-      options:
-        values:
-        - value: 4-3
-          label: Ngang 4:3 (ảnh 1200×900)
-        - value: 1-1
-          label: Vuông 1:1 (ảnh 900×900)
-      description: Khung ảnh trên thẻ và ảnh lớn đầu trang của riêng mục này
     - name: thu_vien
       label: Hình ảnh dự án
       type: image
       options:
         multiple: true
-      description: 'Kích thước theo ô «Tỉ lệ khung ảnh» ngay trên: 4:3 → 1200×900, 1:1 → 900×900 (JPG/WebP, dưới 500KB). Chọn được nhiều ảnh, kéo ⋮⋮ để đổi thứ tự. Ảnh đầu tiên là ảnh bìa trên thẻ và ảnh lớn đầu trang. Để trống sẽ lấy hình sản phẩm.'
+      description: 'Ảnh đầu tiên là ảnh bìa. Kéo ⋮⋮ để đổi thứ tự, bấm nút cam «Chọn vùng hiện» để chọn phần ảnh hiện trong khung. Ảnh 1200×900 (khung 4:3) hoặc 900×900 (1:1), dưới 500KB.'
+    - name: ti_le
+      label: Khung ảnh
+      required: true
+      type: select
+      default: 4-3
+      options:
+        values:
+        - value: 4-3
+          label: Ngang 4:3
+        - value: 1-1
+          label: Vuông 1:1
+      description: Khung cho ảnh bìa trên thẻ và ảnh lớn đầu trang
     - name: diem_anh
       label: Vùng hiển thị từng ảnh (kéo chọn)
       type: text
@@ -540,28 +545,29 @@ content:
       label: Tên khách hàng
       type: string
       required: true
-      description: 'Muốn tự chọn chỗ xuống dòng thì gõ dấu | tại đó (VD: Đại sứ quán Việt Nam | tại Brunei)'
+      description: 'Gõ dấu | ở chỗ muốn xuống dòng (không bắt buộc)'
     - name: logo
       label: Logo
       type: image
       description: PNG nền trong, khoảng 600×400. Không bắt buộc – để trống thì đối tác không hiện ở dải logo trang chủ.
-    - name: ti_le
-      label: Tỉ lệ khung ảnh
-      type: select
-      default: 4-3
-      options:
-        values:
-        - value: 4-3
-          label: Ngang 4:3 (ảnh 1200×900)
-        - value: 1-1
-          label: Vuông 1:1 (ảnh 900×900)
-      description: Khung ảnh trên thẻ và ảnh lớn đầu trang của riêng mục này
     - name: thu_vien
       label: Hình ảnh dự án
       type: image
       options:
         multiple: true
-      description: 'Kích thước theo ô «Tỉ lệ khung ảnh» ngay trên: 4:3 → 1200×900, 1:1 → 900×900 (JPG/WebP, dưới 500KB). Chọn được nhiều ảnh, kéo ⋮⋮ để đổi thứ tự. Ảnh đầu tiên là ảnh bìa trên thẻ và ảnh lớn đầu trang. Để trống sẽ lấy hình sản phẩm.'
+      description: 'Ảnh đầu tiên là ảnh bìa. Kéo ⋮⋮ để đổi thứ tự, bấm nút cam «Chọn vùng hiện» để chọn phần ảnh hiện trong khung. Ảnh 1200×900 (khung 4:3) hoặc 900×900 (1:1), dưới 500KB.'
+    - name: ti_le
+      label: Khung ảnh
+      required: true
+      type: select
+      default: 4-3
+      options:
+        values:
+        - value: 4-3
+          label: Ngang 4:3
+        - value: 1-1
+          label: Vuông 1:1
+      description: Khung cho ảnh bìa trên thẻ và ảnh lớn đầu trang
     - name: diem_anh
       label: Vùng hiển thị từng ảnh (kéo chọn)
       type: text
