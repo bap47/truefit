@@ -51,9 +51,15 @@ permalink: /admin/
     section.field[aria-label*="Ẩn khỏi web"]::before { content: "4 · Cài đặt"; }
     section.field p.hint{white-space:pre-line;line-height:1.55}
     /* Danh sách dạng bảng: ô «chọn tất cả», Sắp xếp, Lọc, Nhóm, kiểu xem nằm chung 1 hàng với tiêu đề cột */
-    .main-inner-main:has(.grid-head)>.sui.toolbar.secondary{position:relative;z-index:4;height:56px!important;min-height:56px;margin-bottom:-56px;background:transparent!important;pointer-events:none;padding-top:0;padding-bottom:0;align-items:center}
-    .main-inner-main:has(.grid-head)>.sui.toolbar.secondary *{pointer-events:auto}
-    .main-inner-main:has(.grid-head)>.sui.toolbar.secondary .wrapper:has(> .checkbox){transform:translateX(4px)}
+    body.xep-chung .main-inner-main:has(.grid-head)>.sui.toolbar.secondary{position:relative;z-index:4;height:56px!important;min-height:56px;margin-bottom:-56px;background:transparent!important;pointer-events:none;padding-top:0;padding-bottom:0;align-items:center}
+    body.xep-chung .main-inner-main:has(.grid-head)>.sui.toolbar.secondary *{pointer-events:auto}
+    body.xep-chung .main-inner-main:has(.grid-head)>.sui.toolbar.secondary .wrapper:has(> .checkbox){transform:translateX(4px)}
+    /* Bảng nhiều cột: Sắp xếp… ở hàng riêng, ô chọn tất cả vẫn nằm cùng hàng tiêu đề cột */
+    body:not(.xep-chung) .main-inner-main:has(.grid-head)>.sui.toolbar.secondary .wrapper:has(> .checkbox){position:relative;z-index:3;transform:translate(4px,54px)}
+    /* Các cột cách đều nhau 28px, cột cuối (nút mở) chiếm phần còn lại */
+    .sui.grid .grid-col-header.column,.sui.grid .grid-cell.column{padding-inline-end:28px!important}
+    .sui.grid .grid-col-header.column{white-space:nowrap!important}
+    .sui.grid .grid-col-header.status,.sui.grid .grid-cell.status{width:100%}
   </style>
 </head>
 <body>
@@ -61,6 +67,6 @@ permalink: /admin/
   <script src="https://unpkg.com/@sveltia/cms/dist/sveltia-cms.js"></script>
   <script src="/admin/diem-anh.js?v=6"></script>
   <script src="/admin/xem-truoc.js?v=4"></script>
-  <script src="/admin/an-nhanh.js?v=2"></script>
+  <script src="/admin/an-nhanh.js?v=3"></script>
 </body>
 </html>
