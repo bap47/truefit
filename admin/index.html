@@ -10,6 +10,25 @@ permalink: /admin/
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
   <title>TrueFit – Quản lý nội dung</title>
+  <style>
+    /* Form sửa gọn hơn: ẩn ô «Vùng hiển thị từng ảnh» (đã có nút cam «Chọn vùng hiện» cạnh từng ảnh), giữ cửa sổ kéo chọn */
+    section.field[aria-label*="Vùng hiển thị"] { visibility: hidden; height: 0; min-height: 0; padding: 0 !important; margin: 0 !important; border: 0 !important; overflow: hidden; }
+    section.field[aria-label*="Vùng hiển thị"] div[style*="position: fixed"] { visibility: visible; }
+    /* Tiêu đề nhóm: chia form theo thứ tự trên trang web */
+    section.field[aria-label*="Tên sản phẩm"]::before, section.field[aria-label*="Tên khách hàng"]::before,
+    section.field[aria-label*="Mô tả ngắn"]::before, section.field[aria-label*="Sản phẩm đã làm"]::before,
+    section.field[aria-label*="Điểm nổi bật"]::before, section.field[aria-label*="Bài viết mô tả dự án"]::before,
+    section.field[aria-label*="Ẩn khỏi web"]::before {
+      display: block; margin: 0 0 14px; padding: 8px 12px; border-radius: 8px; background: #fff1e6; color: #b4540d;
+      font-size: 13px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase;
+    }
+    section.field[aria-label*="Tên sản phẩm"]::before, section.field[aria-label*="Tên khách hàng"]::before { content: "1 · Tên & ảnh"; }
+    section.field[aria-label*="Mô tả ngắn"]::before { content: "2 · Khối bên phải ảnh (mô tả, đặt từ, ưu đãi, giá)"; }
+    section.field[aria-label*="Sản phẩm đã làm"]::before { content: "2 · Thông tin dự án"; }
+    section.field[aria-label*="Điểm nổi bật"]::before { content: "3 · Tab «Mô tả sản phẩm»"; }
+    section.field[aria-label*="Bài viết mô tả dự án"]::before { content: "3 · Tab «Mô tả dự án»"; }
+    section.field[aria-label*="Ẩn khỏi web"]::before { content: "4 · Cài đặt"; }
+  </style>
 </head>
 <body>
   <!-- Sveltia CMS – trang sửa nội dung của web. Cấu hình: admin/config.yml (tự tạo từ .github/cms-nguon.yml) -->
