@@ -50,8 +50,10 @@ permalink: /admin/
     section.field[aria-label*="Bài viết mô tả dự án"]::before { content: "3 · Tab «Mô tả dự án»"; }
     section.field[aria-label*="Ẩn khỏi web"]::before { content: "4 · Cài đặt"; }
     section.field p.hint{white-space:pre-line;line-height:1.55}
-    /* Danh sách dạng bảng: đưa ô «chọn tất cả» xuống cùng hàng tiêu đề cột */
-    body:has([role=grid] .grid-head) .sui.toolbar.secondary .wrapper:has(> .checkbox){position:relative;z-index:3;transform:translate(4px,54px)}
+    /* Danh sách dạng bảng: ô «chọn tất cả», Sắp xếp, Lọc, Nhóm, kiểu xem nằm chung 1 hàng với tiêu đề cột */
+    .main-inner-main:has(.grid-head)>.sui.toolbar.secondary{position:relative;z-index:4;height:56px!important;min-height:56px;margin-bottom:-56px;background:transparent!important;pointer-events:none;padding-top:0;padding-bottom:0;align-items:center}
+    .main-inner-main:has(.grid-head)>.sui.toolbar.secondary *{pointer-events:auto}
+    .main-inner-main:has(.grid-head)>.sui.toolbar.secondary .wrapper:has(> .checkbox){transform:translateX(4px)}
   </style>
 </head>
 <body>
