@@ -32,26 +32,26 @@ collections:
   fields:
   - name: title
     label: Tên sản phẩm
-    hint: 'Muốn tự chọn chỗ xuống dòng thì gõ dấu | tại đó (VD: Đại sứ quán Việt Nam | tại Brunei)'
+    hint: Gõ dấu | ở chỗ muốn xuống dòng (không bắt buộc)
     required: true
     widget: string
-  - name: ti_le
-    label: Tỉ lệ khung ảnh
-    hint: Khung ảnh trên thẻ và ảnh lớn đầu trang của riêng mục này
-    required: false
-    default: 4-3
-    widget: select
-    options:
-    - label: Ngang 4:3 (ảnh 1200×900)
-      value: 4-3
-    - label: Vuông 1:1 (ảnh 900×900)
-      value: 1-1
   - name: thu_vien
     label: Hình ảnh sản phẩm
-    hint: 'Kích thước theo ô «Tỉ lệ khung ảnh» ngay trên: 4:3 → 1200×900, 1:1 → 900×900 (JPG/WebP, dưới 500KB). Chọn được nhiều ảnh, kéo ⋮⋮ để đổi thứ tự. Ảnh đầu tiên là ảnh chính trên thẻ và đầu trang. Bấm ảnh trên web để xem to.'
+    hint: Ảnh đầu tiên là ảnh bìa. Kéo ⋮⋮ để đổi thứ tự, bấm nút cam «Chọn vùng hiện» để chọn phần ảnh hiện trong khung. Ảnh 1200×900 (khung 4:3) hoặc 900×900 (1:1), dưới 500KB.
     required: false
     widget: image
     multiple: true
+  - name: ti_le
+    label: Khung ảnh
+    hint: Khung cho ảnh bìa trên thẻ và ảnh lớn đầu trang
+    required: true
+    default: 4-3
+    widget: select
+    options:
+    - label: Ngang 4:3
+      value: 4-3
+    - label: Vuông 1:1
+      value: 1-1
   - name: diem_anh
     label: Vùng hiển thị từng ảnh (kéo chọn)
     hint: 'Mỗi ảnh chọn vùng hiện riêng trong khung 4:3 / 1:1: bấm vào ảnh ở đây hoặc nút cam «Chọn vùng hiện» cạnh từng ảnh ở trên. Tick «Hiện đủ ảnh» nếu không muốn cắt.'
@@ -64,7 +64,8 @@ collections:
     label: Ảnh bìa – phóng to
     widget: hidden
   - name: mo_ta
-    label: Mô tả ngắn (hiện khi tìm Google / gửi link)
+    label: Mô tả ngắn
+    hint: Hiện dưới tên sản phẩm, trên Google và khi gửi link. Khoảng 150 ký tự.
     required: false
     widget: text
   - name: dat_tu
@@ -118,6 +119,10 @@ collections:
     required: false
     default: false
     widget: boolean
+  - name: body
+    label: Ghi chú nội bộ (không hiện trên web)
+    required: false
+    widget: markdown
   - name: ngay_tao
     label: Ngày thêm (tự động – mục mới tự xếp sau cùng)
     required: false
@@ -125,10 +130,6 @@ collections:
     widget: datetime
     format: YYYY-MM-DDTHH:mm
     default: '{{now}}'
-  - name: body
-    label: Ghi chú nội bộ (không hiện trên web)
-    required: false
-    widget: markdown
   table_columns:
   - title
   - an
@@ -167,26 +168,26 @@ collections:
   fields:
   - name: title
     label: Tên sản phẩm
-    hint: 'Muốn tự chọn chỗ xuống dòng thì gõ dấu | tại đó (VD: Đại sứ quán Việt Nam | tại Brunei)'
+    hint: Gõ dấu | ở chỗ muốn xuống dòng (không bắt buộc)
     required: true
     widget: string
-  - name: ti_le
-    label: Tỉ lệ khung ảnh
-    hint: Khung ảnh trên thẻ và ảnh lớn đầu trang của riêng mục này
-    required: false
-    default: 4-3
-    widget: select
-    options:
-    - label: Ngang 4:3 (ảnh 1200×900)
-      value: 4-3
-    - label: Vuông 1:1 (ảnh 900×900)
-      value: 1-1
   - name: thu_vien
     label: Hình ảnh sản phẩm
-    hint: 'Kích thước theo ô «Tỉ lệ khung ảnh» ngay trên: 4:3 → 1200×900, 1:1 → 900×900 (JPG/WebP, dưới 500KB). Chọn được nhiều ảnh, kéo ⋮⋮ để đổi thứ tự. Ảnh đầu tiên là ảnh chính trên thẻ và đầu trang. Bấm ảnh trên web để xem to.'
+    hint: Ảnh đầu tiên là ảnh bìa. Kéo ⋮⋮ để đổi thứ tự, bấm nút cam «Chọn vùng hiện» để chọn phần ảnh hiện trong khung. Ảnh 1200×900 (khung 4:3) hoặc 900×900 (1:1), dưới 500KB.
     required: false
     widget: image
     multiple: true
+  - name: ti_le
+    label: Khung ảnh
+    hint: Khung cho ảnh bìa trên thẻ và ảnh lớn đầu trang
+    required: true
+    default: 4-3
+    widget: select
+    options:
+    - label: Ngang 4:3
+      value: 4-3
+    - label: Vuông 1:1
+      value: 1-1
   - name: diem_anh
     label: Vùng hiển thị từng ảnh (kéo chọn)
     hint: 'Mỗi ảnh chọn vùng hiện riêng trong khung 4:3 / 1:1: bấm vào ảnh ở đây hoặc nút cam «Chọn vùng hiện» cạnh từng ảnh ở trên. Tick «Hiện đủ ảnh» nếu không muốn cắt.'
@@ -199,7 +200,8 @@ collections:
     label: Ảnh bìa – phóng to
     widget: hidden
   - name: mo_ta
-    label: Mô tả ngắn (hiện khi tìm Google / gửi link)
+    label: Mô tả ngắn
+    hint: Hiện dưới tên sản phẩm, trên Google và khi gửi link. Khoảng 150 ký tự.
     required: false
     widget: text
   - name: dat_tu
@@ -253,6 +255,10 @@ collections:
     required: false
     default: false
     widget: boolean
+  - name: body
+    label: Ghi chú nội bộ (không hiện trên web)
+    required: false
+    widget: markdown
   - name: ngay_tao
     label: Ngày thêm (tự động – mục mới tự xếp sau cùng)
     required: false
@@ -260,10 +266,6 @@ collections:
     widget: datetime
     format: YYYY-MM-DDTHH:mm
     default: '{{now}}'
-  - name: body
-    label: Ghi chú nội bộ (không hiện trên web)
-    required: false
-    widget: markdown
   table_columns:
   - title
   - an
@@ -303,7 +305,7 @@ collections:
   fields:
   - name: title
     label: Tên khách hàng
-    hint: 'Muốn tự chọn chỗ xuống dòng thì gõ dấu | tại đó (VD: Đại sứ quán Việt Nam | tại Brunei)'
+    hint: Gõ dấu | ở chỗ muốn xuống dòng (không bắt buộc)
     required: true
     widget: string
   - name: logo
@@ -311,23 +313,23 @@ collections:
     hint: PNG nền trong, khoảng 600×400. Không bắt buộc – để trống thì đối tác không hiện ở dải logo trang chủ.
     required: false
     widget: image
-  - name: ti_le
-    label: Tỉ lệ khung ảnh
-    hint: Khung ảnh trên thẻ và ảnh lớn đầu trang của riêng mục này
-    required: false
-    default: 4-3
-    widget: select
-    options:
-    - label: Ngang 4:3 (ảnh 1200×900)
-      value: 4-3
-    - label: Vuông 1:1 (ảnh 900×900)
-      value: 1-1
   - name: thu_vien
     label: Hình ảnh dự án
-    hint: 'Kích thước theo ô «Tỉ lệ khung ảnh» ngay trên: 4:3 → 1200×900, 1:1 → 900×900 (JPG/WebP, dưới 500KB). Chọn được nhiều ảnh, kéo ⋮⋮ để đổi thứ tự. Ảnh đầu tiên là ảnh bìa trên thẻ và ảnh lớn đầu trang. Để trống sẽ lấy hình sản phẩm.'
+    hint: Ảnh đầu tiên là ảnh bìa. Kéo ⋮⋮ để đổi thứ tự, bấm nút cam «Chọn vùng hiện» để chọn phần ảnh hiện trong khung. Ảnh 1200×900 (khung 4:3) hoặc 900×900 (1:1), dưới 500KB.
     required: false
     widget: image
     multiple: true
+  - name: ti_le
+    label: Khung ảnh
+    hint: Khung cho ảnh bìa trên thẻ và ảnh lớn đầu trang
+    required: true
+    default: 4-3
+    widget: select
+    options:
+    - label: Ngang 4:3
+      value: 4-3
+    - label: Vuông 1:1
+      value: 1-1
   - name: diem_anh
     label: Vùng hiển thị từng ảnh (kéo chọn)
     hint: 'Mỗi ảnh chọn vùng hiện riêng trong khung 4:3 / 1:1: bấm vào ảnh ở đây hoặc nút cam «Chọn vùng hiện» cạnh từng ảnh ở trên. Tick «Hiện đủ ảnh» nếu không muốn cắt.'
@@ -435,7 +437,7 @@ collections:
   fields:
   - name: title
     label: Tên khách hàng
-    hint: 'Muốn tự chọn chỗ xuống dòng thì gõ dấu | tại đó (VD: Đại sứ quán Việt Nam | tại Brunei)'
+    hint: Gõ dấu | ở chỗ muốn xuống dòng (không bắt buộc)
     required: true
     widget: string
   - name: logo
@@ -443,23 +445,23 @@ collections:
     hint: PNG nền trong, khoảng 600×400. Không bắt buộc – để trống thì đối tác không hiện ở dải logo trang chủ.
     required: false
     widget: image
-  - name: ti_le
-    label: Tỉ lệ khung ảnh
-    hint: Khung ảnh trên thẻ và ảnh lớn đầu trang của riêng mục này
-    required: false
-    default: 4-3
-    widget: select
-    options:
-    - label: Ngang 4:3 (ảnh 1200×900)
-      value: 4-3
-    - label: Vuông 1:1 (ảnh 900×900)
-      value: 1-1
   - name: thu_vien
     label: Hình ảnh dự án
-    hint: 'Kích thước theo ô «Tỉ lệ khung ảnh» ngay trên: 4:3 → 1200×900, 1:1 → 900×900 (JPG/WebP, dưới 500KB). Chọn được nhiều ảnh, kéo ⋮⋮ để đổi thứ tự. Ảnh đầu tiên là ảnh bìa trên thẻ và ảnh lớn đầu trang. Để trống sẽ lấy hình sản phẩm.'
+    hint: Ảnh đầu tiên là ảnh bìa. Kéo ⋮⋮ để đổi thứ tự, bấm nút cam «Chọn vùng hiện» để chọn phần ảnh hiện trong khung. Ảnh 1200×900 (khung 4:3) hoặc 900×900 (1:1), dưới 500KB.
     required: false
     widget: image
     multiple: true
+  - name: ti_le
+    label: Khung ảnh
+    hint: Khung cho ảnh bìa trên thẻ và ảnh lớn đầu trang
+    required: true
+    default: 4-3
+    widget: select
+    options:
+    - label: Ngang 4:3
+      value: 4-3
+    - label: Vuông 1:1
+      value: 1-1
   - name: diem_anh
     label: Vùng hiển thị từng ảnh (kéo chọn)
     hint: 'Mỗi ảnh chọn vùng hiện riêng trong khung 4:3 / 1:1: bấm vào ảnh ở đây hoặc nút cam «Chọn vùng hiện» cạnh từng ảnh ở trên. Tick «Hiện đủ ảnh» nếu không muốn cắt.'
