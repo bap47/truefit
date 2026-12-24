@@ -60,4 +60,4 @@ qua_tang:
   - muc: _san_pham/qua-tang/khan-tam-khan-chay-bo.md
     an: false
   - muc: _san_pham/qua-tang/pin-cai-ao.md
-    an: false
+    an: true
