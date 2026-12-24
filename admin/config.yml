@@ -155,7 +155,7 @@ collections:
   - an
   reorder:
     key: thu_tu
-  description: Kéo thả để đổi thứ tự (nút sắp xếp trên danh sách). Bật «Ẩn khỏi web» trong từng mục để ẩn.
+  description: Kéo thả để đổi thứ tự (nút sắp xếp trên danh sách). Bấm công tắc ở cột «Ẩn khỏi web» để ẩn/hiện ngay, không cần mở từng mục.
   view_groups:
     groups:
     - name: trang_thai
@@ -311,7 +311,7 @@ collections:
   - an
   reorder:
     key: thu_tu
-  description: Kéo thả để đổi thứ tự (nút sắp xếp trên danh sách). Bật «Ẩn khỏi web» trong từng mục để ẩn.
+  description: Kéo thả để đổi thứ tự (nút sắp xếp trên danh sách). Bấm công tắc ở cột «Ẩn khỏi web» để ẩn/hiện ngay, không cần mở từng mục.
   view_groups:
     groups:
     - name: trang_thai
@@ -453,7 +453,7 @@ collections:
   summary: '{{tieu_de_bai}} – {{title}}'
   reorder:
     key: thu_tu
-  description: Kéo thả để đổi thứ tự (nút sắp xếp trên danh sách). Bật «Ẩn khỏi web» trong từng mục để ẩn.
+  description: Kéo thả để đổi thứ tự (nút sắp xếp trên danh sách). Bấm công tắc ở cột «Ẩn khỏi web» để ẩn/hiện ngay, không cần mở từng mục.
   view_groups:
     groups:
     - name: trang_thai
@@ -596,7 +596,7 @@ collections:
   summary: '{{tieu_de_bai}} – {{title}}'
   reorder:
     key: thu_tu
-  description: Kéo thả để đổi thứ tự (nút sắp xếp trên danh sách). Bật «Ẩn khỏi web» trong từng mục để ẩn.
+  description: Kéo thả để đổi thứ tự (nút sắp xếp trên danh sách). Bấm công tắc ở cột «Ẩn khỏi web» để ẩn/hiện ngay, không cần mở từng mục.
   view_groups:
     groups:
     - name: trang_thai
