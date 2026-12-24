@@ -1112,6 +1112,8 @@ collections:
     label: Nội dung
     required: false
     widget: markdown
+  table_columns:
+  - title
   preview_path: chinh-sach/{{slug}}/
   icon: policy
 - name: tin_tuc
