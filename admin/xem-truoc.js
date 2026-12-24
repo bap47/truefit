@@ -48,7 +48,61 @@
     h('link', { key: 'c', rel: 'stylesheet', href: GOC + '/assets/css/main.css' }),
     h('style', { key: 's' }, 'body{background:#fff} .xt-tab{font:inherit;font-size:var(--fs-md);font-weight:700;text-transform:uppercase;background:none;border:0;padding:.25rem 0 .85rem;border-bottom:2px solid transparent;margin-bottom:-1px;color:var(--ink-soft);cursor:pointer} .xt-tab.on{color:var(--ink);border-bottom-color:var(--orange)} .xt-mo{color:#999;font-style:italic;margin:0}')
   ];
-  function nutTab(ten, on, bam) { return h('button', { key: ten, type: 'button', className: 'xt-tab' + (on ? ' on' : ''), onClick: bam }, ten); }
+  function nutTab(ten, on, bam, ma) { return h('button', { key: ten, type: 'button', 'data-tab': ma || '', className: 'xt-tab' + (on ? ' on' : ''), onClick: bam }, ten); }
+
+  /* Khung xem: «Máy tính» vẽ trang rộng 1280px rồi thu nhỏ cho vừa ô xem trước (giống hệt web trên máy tính),
+     «Điện thoại» hiện khổ 390px. Có cả đầu trang (menu) và chân trang như web thật. */
+  var CSS_TRONG = 'body{margin:0;background:#fff}.reveal,.rise{opacity:1!important;transform:none!important}.tf-top{position:relative!important}' +
+    '.xt-tab{font:inherit;font-size:var(--fs-md);font-weight:700;text-transform:uppercase;background:none;border:0;padding:.25rem 0 .85rem;border-bottom:2px solid transparent;margin-bottom:-1px;color:var(--ink-soft);cursor:pointer}.xt-tab.on{color:var(--ink);border-bottom-color:var(--orange)}.xt-mo{color:#999;font-style:italic;margin:0}';
+  var CSS_THANH = '.xt-thanh{position:sticky;top:0;z-index:5;display:flex;gap:6px;justify-content:center;padding:8px;background:#f4f5f7;border-bottom:1px solid #e3e5e8;font-family:"Be Vietnam Pro",system-ui,sans-serif}' +
+    '.xt-thanh button{font:inherit;font-size:13px;border:1px solid #d5d8dd;background:#fff;border-radius:999px;padding:5px 14px;cursor:pointer;color:#333}.xt-thanh button.on{background:#ef7d22;border-color:#ef7d22;color:#fff}' +
+    '.xt-vo{position:relative;overflow:hidden;margin:0 auto;background:#fff}.xt-vo iframe{border:0;display:block;transform-origin:0 0;position:absolute;top:0;left:0}';
+  function khung(self, noiDung) {
+    var che = self.state.che || 'pc';
+    return h('div', null,
+      h('style', { key: 'xt' }, CSS_THANH),
+      h('div', { className: 'xt-thanh' },
+        h('button', { type: 'button', className: che === 'pc' ? 'on' : '', onClick: function () { self.setState({ che: 'pc' }); } }, '🖥 Máy tính'),
+        h('button', { type: 'button', className: che === 'dt' ? 'on' : '', onClick: function () { self.setState({ che: 'dt' }); } }, '📱 Điện thoại')),
+      h('div', { ref: function (n) { self._nguon = n; }, style: { display: 'none' } }, noiDung),
+      h('div', { ref: function (n) { self._vo = n; }, className: 'xt-vo' }));
+  }
+  function veKhung(self) {
+    var vo = self._vo, nguon = self._nguon; if (!vo || !nguon) return;
+    var che = self.state.che || 'pc', rong = che === 'pc' ? 1280 : 390;
+    var fr = vo.querySelector('iframe');
+    if (!fr) {
+      fr = document.createElement('iframe'); vo.appendChild(fr);
+      var d0 = fr.contentDocument; d0.open();
+      d0.write('<!doctype html><html lang="vi"><head><meta charset="utf-8"><base href="' + GOC + '/">' +
+        '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&display=swap">' +
+        '<link rel="stylesheet" href="' + GOC + '/assets/css/main.css"><style>' + CSS_TRONG + '</style></head><body></body></html>');
+      d0.close();
+      var W = fr.contentWindow;
+      if (W.ResizeObserver) new W.ResizeObserver(function () { doCo(self); }).observe(fr.contentDocument.body);
+      fr.contentDocument.addEventListener('click', function (e) {
+        var b = e.target.closest && e.target.closest('[data-tab]');
+        if (b && b.getAttribute('data-tab')) { e.preventDefault(); self.setState({ tab: b.getAttribute('data-tab') }); return; }
+        var a = e.target.closest && e.target.closest('a'); if (a) e.preventDefault();
+      }, true);
+      window.addEventListener('resize', function () { doCo(self); });
+    }
+    fr.style.width = rong + 'px';
+    fr.contentDocument.body.innerHTML = nguon.innerHTML;
+    [].forEach.call(fr.contentDocument.images, function (im) { if (!im.complete) im.addEventListener('load', function () { doCo(self); }); });
+    doCo(self);
+  }
+  function doCo(self) {
+    var vo = self._vo; if (!vo) return; var fr = vo.querySelector('iframe'); if (!fr || !fr.contentDocument) return;
+    var che = self.state.che || 'pc', rong = che === 'pc' ? 1280 : 390;
+    var chua = (vo.parentNode && vo.parentNode.clientWidth) || rong;
+    var tl = Math.min(1, chua / rong);
+    var cao = fr.contentDocument.documentElement.scrollHeight || 800;
+    fr.style.height = cao + 'px'; fr.style.transform = 'scale(' + tl + ')';
+    vo.style.width = Math.round(rong * tl) + 'px'; vo.style.height = Math.ceil(cao * tl) + 'px';
+  }
+  function dauTrang(doc) { return html(q(doc, '.tf-top')); }
+  function chanTrang(doc) { return html(q(doc, 'footer.tf-footer')); }
   function anhChinh(props, list, title) {
     return h('div', { className: 'tf-pd__media' },
       h('div', { className: 'tf-pd__main' }, list[0] ? h('img', { src: anh(props, list[0]), alt: title }) : h('span', { className: 'tf-pd__empty' })),
@@ -87,7 +141,8 @@
   function lamSanPham(ten) {
     return window.createClass({
       getInitialState: function () { return { tab: '', doc: null }; },
-      componentDidMount: function () { var s = laySlug(this.props.entry); napTrang(this, s ? '/san-pham/' + s + '/' : '', MAU[ten], '.tf-buy__uudai'); },
+      componentDidMount: function () { var s = laySlug(this.props.entry); napTrang(this, s ? '/san-pham/' + s + '/' : '', MAU[ten], '.tf-buy__uudai'); veKhung(this); },
+      componentDidUpdate: function () { veKhung(this); },
       componentWillUnmount: function () { this._roi = true; },
       render: function () {
         var self = this, p = this.props, e = p.entry, doc = this.state.doc;
@@ -99,7 +154,7 @@
         var tab = coMoTa ? (this.state.tab || 'mo-ta') : 'dat-hang';
         var rieng = doc && laySlug(e) && doc.querySelector('#du-an');
         var cungLoai = doc ? [].slice.call(doc.querySelectorAll('section.tf-section--cream')).filter(function (s) { return /cùng/i.test(s.textContent.slice(0, 120)); })[0] : null;
-        return h('div', null, css,
+        return khung(this, h('div', null, dauTrang(doc), h('main', null,
           h('section', { className: 'tf-section tf-pd tf-pd--sp' },
             h('div', { className: 'wrap tf-pd__top' },
               anhChinh(p, thuVien, title),
@@ -115,8 +170,8 @@
             h('div', { className: 'wrap tf-pd__body' },
               h('div', { className: 'tf-tabs' },
                 h('div', { className: 'tf-tabs__nav' },
-                  coMoTa ? nutTab('Mô tả sản phẩm', tab === 'mo-ta', function () { self.setState({ tab: 'mo-ta' }); }) : null,
-                  nutTab('Quy trình đặt hàng', tab === 'dat-hang', function () { self.setState({ tab: 'dat-hang' }); })),
+                  coMoTa ? nutTab('Mô tả sản phẩm', tab === 'mo-ta', function () { self.setState({ tab: 'mo-ta' }); }, 'mo-ta') : null,
+                  nutTab('Quy trình đặt hàng', tab === 'dat-hang', function () { self.setState({ tab: 'dat-hang' }); }, 'dat-hang')),
                 tab === 'mo-ta' ? h('section', { className: 'tf-tabs__panel' },
                   diem.length ? h('div', { className: 'tf-feat' }, diem.map(function (d, i) {
                     return h('div', { className: 'tf-feat__item', key: i }, h('span', { className: 'tf-feat__so' }, (i < 9 ? '0' : '') + (i + 1)), h('h3', null, chu(d.tieu_de)), chu(d.noi_dung) ? h('p', null, chu(d.noi_dung)) : null);
@@ -129,7 +184,7 @@
           ),
           rieng ? html(q(doc, '#du-an')) : null,
           cungLoai ? html(tuyetDoi(cungLoai.cloneNode(true))) : null
-        );
+        ), chanTrang(doc)));
       }
     });
   }
@@ -139,7 +194,8 @@
     var quaTang = ten === 'kh_qua_tang';
     return window.createClass({
       getInitialState: function () { return { tab: '', doc: null }; },
-      componentDidMount: function () { var s = laySlug(this.props.entry); napTrang(this, s ? '/khach-hang/' + s + '/' : '', MAU[ten], '.tf-pd__steps'); },
+      componentDidMount: function () { var s = laySlug(this.props.entry); napTrang(this, s ? '/khach-hang/' + s + '/' : '', MAU[ten], '.tf-pd__steps'); veKhung(this); },
+      componentDidUpdate: function () { veKhung(this); },
       componentWillUnmount: function () { this._roi = true; },
       render: function () {
         var self = this, p = this.props, e = p.entry, doc = this.state.doc;
@@ -150,7 +206,7 @@
         var thuVien = ds(lay(e, 'thu_vien')), logo = chu(lay(e, 'logo'));
         var tab = bai ? (this.state.tab || 'mo-ta') : 'dat-hang';
         var rieng = doc && laySlug(e) && doc.querySelector('#doi-tac-khac');
-        return h('div', null, css,
+        return khung(this, h('div', null, dauTrang(doc), h('main', null,
           h('section', { className: 'tf-section tf-pd tf-pd--kh' },
             h('div', { className: 'wrap tf-pd__top' },
               anhChinh(p, thuVien, title),
@@ -171,15 +227,15 @@
             h('div', { className: 'wrap tf-pd__body' },
               h('div', { className: 'tf-tabs' },
                 h('div', { className: 'tf-tabs__nav' },
-                  bai ? nutTab('Mô tả dự án', tab === 'mo-ta', function () { self.setState({ tab: 'mo-ta' }); }) : null,
-                  nutTab('Quy trình đặt hàng', tab === 'dat-hang', function () { self.setState({ tab: 'dat-hang' }); })),
+                  bai ? nutTab('Mô tả dự án', tab === 'mo-ta', function () { self.setState({ tab: 'mo-ta' }); }, 'mo-ta') : null,
+                  nutTab('Quy trình đặt hàng', tab === 'dat-hang', function () { self.setState({ tab: 'dat-hang' }); }, 'dat-hang')),
                 tab === 'mo-ta' ? h('section', { className: 'tf-tabs__panel' }, h('div', { className: 'tf-prose' }, p.widgetFor('body')))
                   : h('section', { className: 'tf-tabs__panel' }, html(q(doc, '.tf-pd__steps')), html(q(doc, '.tf-pd__body .tf-pd__more')))
               )
             )
           ),
           rieng ? html(q(doc, '#doi-tac-khac')) : null
-        );
+        ), chanTrang(doc)));
       }
     });
   }
