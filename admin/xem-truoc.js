@@ -31,7 +31,7 @@
   }
 
   /* ---------- Sản phẩm ---------- */
-  var SanPham = window.createClass({
+  function lamSanPham(laQT) { return window.createClass({
     render: function () {
       var p = this.props, e = p.entry;
       var title = chu(lay(e, 'title')), moTa = chu(lay(e, 'mo_ta')), datTu = chu(lay(e, 'dat_tu'));
@@ -49,7 +49,7 @@
           h('div', { className: 'wrap tf-pd__top' },
             anhChinh(p, thuVien, title),
             h('div', { className: 'tf-pd__info' },
-              h('a', { className: 'tf-eyebrow' }, p.collection && String(p.collection.get ? p.collection.get('name') : '').indexOf('qua_tang') > -1 ? 'Quà tặng' : 'Đồng phục'),
+              h('a', { className: 'tf-eyebrow' }, laQT ? 'Quà tặng' : 'Đồng phục'),
               h('h1', null, title || 'Tên sản phẩm'),
               moTa ? h('p', { className: 'tf-pd__lead' }, moTa) : null,
               h('div', { className: 'tf-buy__uudai' }, h('p', { className: 'tf-buy__h' }, 'Ưu đãi khi đặt hàng'), h('ul', null, dong))
@@ -72,15 +72,13 @@
         )
       );
     }
-  });
+  }); }
 
   /* ---------- Dự án / đối tác ---------- */
-  var DuAn = window.createClass({
+  function lamDuAn(quaTang) { return window.createClass({
     render: function () {
       var p = this.props, e = p.entry;
-      var quaTang = p.collection && String(p.collection.get ? p.collection.get('name') : '').indexOf('qua_tang') > -1;
       var title = chu(lay(e, 'title')).replace(/\s*\|\s*/g, ' '), tdb = chu(lay(e, 'tieu_de_bai'));
-      var sp = ds(lay(e, 'san_pham')).map(function (x) { return String(x).replace(/^.*\/|\.md$/g, '').replace(/-/g, ' '); });
       var spTen = ds(lay(e, 'san_pham'));
       var h1 = quaTang ? ((tdb || spTen.join(' + ')) ? (tdb || spTen.join(' + ')) + ' - ' : '') + title : (tdb || title);
       var daMay = chu(lay(e, 'da_may')), tomTat = chu(lay(e, 'tom_tat')), bai = chu(lay(e, 'body'));
@@ -114,10 +112,12 @@
         )
       );
     }
-  });
+  }); }
 
-  ['sp_dong_phuc', 'sp_qua_tang'].forEach(function (n) { CMS.registerPreviewTemplate(n, SanPham); });
-  ['kh_dong_phuc', 'kh_qua_tang'].forEach(function (n) { CMS.registerPreviewTemplate(n, DuAn); });
+  CMS.registerPreviewTemplate('sp_dong_phuc', lamSanPham(false));
+  CMS.registerPreviewTemplate('sp_qua_tang', lamSanPham(true));
+  CMS.registerPreviewTemplate('kh_dong_phuc', lamDuAn(false));
+  CMS.registerPreviewTemplate('kh_qua_tang', lamDuAn(true));
   if (CMS.registerPreviewStyle) {
     try { CMS.registerPreviewStyle(GOC + '/assets/css/main.css'); } catch (e) {}
   }
