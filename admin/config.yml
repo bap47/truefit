@@ -104,8 +104,8 @@ collections:
     max: 4
     summary: '{{tieu_de}}'
   - name: danh_cho
-    label: TrueFit làm sản phẩm này để…
-    hint: '2–4 câu: sản phẩm dành cho ai, dùng vào dịp nào, giúp khách hàng điều gì. Để trống thì không hiện.'
+    label: Phù hợp với
+    hint: '1–3 câu: sản phẩm hợp với ai, dùng vào dịp nào. VD: Văn phòng, cửa hàng, trường học, câu lạc bộ – mặc hằng ngày hoặc cho sự kiện, teambuilding. Để trống thì không hiện.'
     required: false
     widget: text
   - name: mo_ta_chi_tiet
@@ -239,8 +239,8 @@ collections:
     max: 4
     summary: '{{tieu_de}}'
   - name: danh_cho
-    label: TrueFit làm sản phẩm này để…
-    hint: '2–4 câu: sản phẩm dành cho ai, dùng vào dịp nào, giúp khách hàng điều gì. Để trống thì không hiện.'
+    label: Phù hợp với
+    hint: '1–3 câu: sản phẩm hợp với ai, dùng vào dịp nào. VD: Văn phòng, cửa hàng, trường học, câu lạc bộ – mặc hằng ngày hoặc cho sự kiện, teambuilding. Để trống thì không hiện.'
     required: false
     widget: text
   - name: mo_ta_chi_tiet
