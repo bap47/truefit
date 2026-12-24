@@ -106,7 +106,8 @@
     if (!tb || !head) { document.body.classList.remove('xep-chung'); return; }
     var cot = [].slice.call(head.querySelectorAll('.grid-col-header.column')), n = cot.length; if (!n) return;
     var nut = [].filter.call(tb.querySelectorAll('button'), function (b) { return b.getAttribute('role') !== 'checkbox' && b.getBoundingClientRect().width > 0; });
-    cot.forEach(function (c) { c.style.width = ''; });
+    var kieu = document.getElementById('an-nhanh-cot') || document.head.appendChild(Object.assign(document.createElement('style'), { id: 'an-nhanh-cot' }));
+    kieu.textContent = '';
     grid.style.setProperty('width', 'max-content', 'important');
     var can = Math.max.apply(null, cot.map(function (c) { return c.getBoundingClientRect().width; }));   // cột rộng nhất cần bao nhiêu
     grid.style.removeProperty('width');
@@ -115,7 +116,7 @@
     var choChung = trai - 16 - dau, chung = nut.length > 0 && can * n <= choChung;
     document.body.classList.toggle('xep-chung', chung);
     var moi = Math.floor((chung ? choChung : phai - 64 - dau) / n);
-    cot.forEach(function (c) { c.style.width = moi + 'px'; });
+    kieu.textContent = '.main-inner-main .sui.grid .grid-row > .column{width:' + moi + 'px!important;min-width:' + moi + 'px!important}';
   }
 
   var st = document.createElement('style');
