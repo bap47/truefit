@@ -97,17 +97,25 @@
     }).catch(function () {});
   }
 
-  /* Danh sách dạng bảng: nếu các cột đủ chỗ thì Sắp xếp/Lọc/Nhóm nằm chung hàng tiêu đề cột (body.xep-chung),
-     còn bảng nhiều cột thì để Sắp xếp… ở hàng riêng phía trên, ô chọn tất cả vẫn nằm cùng hàng tiêu đề. */
+  /* Danh sách dạng bảng: các cột chia đều bề ngang (cách nhau đều). Nếu đủ chỗ thì Sắp xếp/Lọc/Nhóm nằm chung
+     hàng tiêu đề cột (body.xep-chung), không thì để ở hàng riêng phía trên; ô chọn tất cả luôn cùng hàng tiêu đề. */
   function xepHang() {
     var main = document.querySelector('.main-inner-main');
     var tb = main && main.querySelector(':scope > .sui.toolbar.secondary');
     var grid = main && main.querySelector('.sui.grid'), head = grid && grid.querySelector('.grid-head');
     if (!tb || !head) { document.body.classList.remove('xep-chung'); return; }
+    var cot = [].slice.call(head.querySelectorAll('.grid-col-header.column')), n = cot.length; if (!n) return;
     var nut = [].filter.call(tb.querySelectorAll('button'), function (b) { return b.getAttribute('role') !== 'checkbox' && b.getBoundingClientRect().width > 0; });
-    var cot = head.querySelectorAll('.column'); if (!nut.length || !cot.length) return;
-    var trai = Math.min.apply(null, nut.map(function (b) { return b.getBoundingClientRect().left; }));
-    document.body.classList.toggle('xep-chung', cot[cot.length - 1].getBoundingClientRect().right + 16 <= trai);
+    cot.forEach(function (c) { c.style.width = ''; });
+    grid.style.setProperty('width', 'max-content', 'important');
+    var can = Math.max.apply(null, cot.map(function (c) { return c.getBoundingClientRect().width; }));   // cột rộng nhất cần bao nhiêu
+    grid.style.removeProperty('width');
+    var dau = cot[0].getBoundingClientRect().left, phai = grid.getBoundingClientRect().right;
+    var trai = nut.length ? Math.min.apply(null, nut.map(function (b) { return b.getBoundingClientRect().left; })) : 0;
+    var choChung = trai - 16 - dau, chung = nut.length > 0 && can * n <= choChung;
+    document.body.classList.toggle('xep-chung', chung);
+    var moi = Math.floor((chung ? choChung : phai - 64 - dau) / n);
+    cot.forEach(function (c) { c.style.width = moi + 'px'; });
   }
 
   var st = document.createElement('style');
