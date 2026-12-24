@@ -996,6 +996,8 @@ content:
     path: _chinh_sach
     filename: '{primary}.md'
     view:
+      fields:
+      - title
       default:
         sort: thu_tu
         order: asc
