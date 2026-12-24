@@ -10,17 +10,38 @@ permalink: /admin/
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
   <title>TrueFit – Quản lý nội dung</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
-    /* Form sửa gọn hơn: ẩn ô «Vùng hiển thị từng ảnh» (đã có nút cam «Chọn vùng hiện» cạnh từng ảnh), giữ cửa sổ kéo chọn */
-    section.field[aria-label*="Vùng hiển thị"] { visibility: hidden; height: 0; min-height: 0; padding: 0 !important; margin: 0 !important; border: 0 !important; overflow: hidden; }
+    /* Giao diện /admin hiện đại hơn: chữ Be Vietnam Pro, màu cam TrueFit, ô bo tròn, mỗi ô nhập là 1 thẻ trắng */
+    :root {
+      --sui-font-family-default: 'Be Vietnam Pro', system-ui, sans-serif; --sui-font-family-body: 'Be Vietnam Pro', system-ui, sans-serif;
+      --sui-font-family-heading: 'Be Vietnam Pro', system-ui, sans-serif; --sui-control-font-family: 'Be Vietnam Pro', system-ui, sans-serif;
+      --sui-color-accent: light-dark(#ef7d22, #ff9a4a); --sui-color-on-accent: #fff; --sui-color-accent-text: light-dark(#b4540d, #ffb27a);
+      --sui-focus-ring-color: light-dark(rgba(239,125,34,.45), rgba(255,154,74,.5));
+      --sui-button-primary-background-color: light-dark(#ef7d22, #ff9a4a); --sui-button-primary-border-color: transparent; --sui-button-primary-color: #fff;
+      --sui-button-primary-background-color-hover: light-dark(#d96a12, #ff8a30); --sui-button-primary-background-color-active: light-dark(#c55f0f, #f07a20);
+      --sui-color-background: light-dark(#f5f6f8, #16181b); --sui-color-background-secondary: light-dark(#ffffff, #1d2024);
+      --sui-color-border: light-dark(#e3e6eb, #2c3036); --sui-color-border-secondary: light-dark(#eceef2, #262a2f);
+      --sui-border-radius-sm: 8px; --sui-border-radius-md: 10px; --sui-border-radius-lg: 14px; --sui-textbox-border-radius: 10px;
+      --sui-control-sm-border-radius: 8px; --sui-control-md-border-radius: 10px; --sui-control-lg-border-radius: 12px; --sui-control-md-height: 40px;
+      --sui-button-sm-border-radius: 8px; --sui-button-md-border-radius: 10px; --sui-button-lg-border-radius: 12px; --sui-button-md-height: 38px;
+    }
+    body { background: var(--sui-color-background); }
+    section.field { background: light-dark(#fff, #1d2024) !important; border: 1px solid light-dark(#eceef2, #2a2e33) !important; border-radius: 14px; margin: 12px 16px !important; padding: 18px 20px !important; box-shadow: 0 1px 2px light-dark(rgba(16,24,40,.05), transparent); }
+    input[type=text], textarea, [contenteditable=true] { border-radius: 10px !important; }
+    input:focus, textarea:focus, [contenteditable=true]:focus { outline: none !important; border-color: light-dark(#ef7d22, #ff9a4a) !important; box-shadow: 0 0 0 3px light-dark(rgba(239,125,34,.18), rgba(255,154,74,.25)) !important; }
+    /* Ẩn ô «Vùng hiển thị từng ảnh» (đã có nút cam «Chọn vùng hiện» cạnh từng ảnh), giữ cửa sổ kéo chọn */
+    section.field[aria-label*="Vùng hiển thị"] { visibility: hidden; height: 0 !important; min-height: 0; padding: 0 !important; margin: 0 !important; border: 0 !important; overflow: hidden; background: none !important; box-shadow: none !important; }
     section.field[aria-label*="Vùng hiển thị"] div[style*="position: fixed"] { visibility: visible; }
     /* Tiêu đề nhóm: chia form theo thứ tự trên trang web */
     section.field[aria-label*="Tên sản phẩm"]::before, section.field[aria-label*="Tên khách hàng"]::before,
     section.field[aria-label*="Mô tả ngắn"]::before, section.field[aria-label*="Sản phẩm đã làm"]::before,
     section.field[aria-label*="Điểm nổi bật"]::before, section.field[aria-label*="Bài viết mô tả dự án"]::before,
     section.field[aria-label*="Ẩn khỏi web"]::before {
-      display: block; margin: 0 0 14px; padding: 8px 12px; border-radius: 8px; background: #fff1e6; color: #b4540d;
-      font-size: 13px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase;
+      display: block; margin: -18px -20px 16px; padding: 10px 20px; border-radius: 14px 14px 0 0; background: light-dark(#fff1e6, #3a2616); color: light-dark(#b4540d, #ffb27a);
+      font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
     }
     section.field[aria-label*="Tên sản phẩm"]::before, section.field[aria-label*="Tên khách hàng"]::before { content: "1 · Tên & ảnh"; }
     section.field[aria-label*="Mô tả ngắn"]::before { content: "2 · Khối bên phải ảnh (mô tả, đặt từ, ưu đãi, giá)"; }
