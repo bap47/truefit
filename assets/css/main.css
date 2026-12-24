@@ -1117,3 +1117,15 @@ main#noi-dung:has(+ .tf-footer:not(.tf-footer--home)) > section:last-child { pad
 /* Tỉ lệ khung ảnh chọn trong CMS (ti_le): 1-1 = vuông 900×900, mặc định 4:3 */
 .tf-story__img[data-tile="1-1"] { aspect-ratio: 1 / 1; }
 .tf-pd__media[data-tile="1-1"] .tf-pd__main { aspect-ratio: 1 / 1 !important; flex: none !important; min-height: 0 !important; }
+
+/* Trang sản phẩm: điểm nổi bật 01–04 + «TrueFit làm sản phẩm này để» */
+.tf-feat { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-bottom: 1.75rem; }
+.tf-feat__item { background: var(--cream-soft); border-radius: var(--radius); padding: 1.25rem 1.25rem 1.1rem; }
+.tf-feat__so { display: block; font-weight: 800; font-size: var(--fs-lg); color: var(--orange); line-height: 1; margin-bottom: .6rem; }
+.tf-feat__item h3 { font-size: var(--fs-md); margin: 0 0 .4rem; }
+.tf-feat__item p { margin: 0; color: var(--ink-soft); font-size: var(--fs-sm); }
+.tf-feat__why { border-left: 3px solid var(--orange); padding: .25rem 0 .25rem 1.1rem; margin-bottom: 1.75rem; }
+.tf-feat__why h3 { font-size: var(--fs-md); margin: 0 0 .4rem; }
+.tf-feat__why p { margin: 0; color: var(--ink-soft); }
+@media (max-width: 900px) { .tf-feat { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 480px) { .tf-feat { grid-template-columns: 1fr; } }
