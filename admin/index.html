@@ -60,6 +60,8 @@ permalink: /admin/
     .sui.grid .grid-col-header.column,.sui.grid .grid-cell.column{padding-inline-end:28px!important}
     .sui.grid .grid-col-header.column{white-space:nowrap!important}
     .sui.grid .grid-col-header.status,.sui.grid .grid-cell.status{width:100%}
+    /* Bỏ nút «Chế độ xem danh sách»: giống hệt dạng bảng, chỉ thiếu cột «Ẩn khỏi web» */
+    .sui.toolbar [role=radio][aria-label="Chế độ xem danh sách"]{display:none!important}
   </style>
 </head>
 <body>
@@ -67,6 +69,6 @@ permalink: /admin/
   <script src="https://unpkg.com/@sveltia/cms/dist/sveltia-cms.js"></script>
   <script src="/admin/diem-anh.js?v=6"></script>
   <script src="/admin/xem-truoc.js?v=4"></script>
-  <script src="/admin/an-nhanh.js?v=3"></script>
+  <script src="/admin/an-nhanh.js?v=4"></script>
 </body>
 </html>
