@@ -1061,6 +1061,8 @@ collections:
       widget: text
     preview_path: /
   icon: home
+  editor:
+    preview: false
 - divider: true
 - name: quy_trinh
   label: Quy trình
@@ -1110,6 +1112,8 @@ collections:
   - title
   preview_path: quy-trinh/{{slug}}/
   icon: route
+  editor:
+    preview: false
 - name: chinh_sach
   label: Chính sách
   folder: _chinh_sach
@@ -1138,6 +1142,8 @@ collections:
   - title
   preview_path: chinh-sach/{{slug}}/
   icon: policy
+  editor:
+    preview: false
 - name: tin_tuc
   label: Tin tức
   folder: _posts
@@ -1174,6 +1180,8 @@ collections:
   - date
   thumbnail: anh
   icon: newspaper
+  editor:
+    preview: false
 - divider: true
 - name: g_cai_dat
   label: Cài đặt chung
@@ -1368,3 +1376,5 @@ collections:
       required: false
       widget: list
   icon: settings
+  editor:
+    preview: false
