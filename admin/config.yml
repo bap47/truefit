@@ -82,11 +82,13 @@ collections:
     label: Mô tả ngắn
     hint: Hiện dưới tên sản phẩm, trên Google và khi gửi link. Khoảng 150 ký tự.
     required: false
+    maxlength: 160
     widget: text
   - name: dat_tu
     label: Đặt từ
     hint: 'VD: 50 áo – để trống nếu không muốn hiện'
     required: false
+    default: 20 áo
     widget: string
   - name: uu_dai
     label: Ưu đãi riêng
@@ -147,8 +149,9 @@ collections:
     widget: markdown
   - name: an
     label: Ẩn khỏi web
+    hint: Mục mới tạo sẽ đang ẩn – soạn xong thì tắt ô này (hoặc bật công tắc ở danh sách) để hiện lên web.
     required: false
-    default: false
+    default: true
     widget: boolean
   - name: body
     label: Ghi chú nội bộ (không hiện trên web)
@@ -240,6 +243,7 @@ collections:
     label: Mô tả ngắn
     hint: Hiện dưới tên sản phẩm, trên Google và khi gửi link. Khoảng 150 ký tự.
     required: false
+    maxlength: 160
     widget: text
   - name: dat_tu
     label: Đặt từ
@@ -305,8 +309,9 @@ collections:
     widget: markdown
   - name: an
     label: Ẩn khỏi web
+    hint: Mục mới tạo sẽ đang ẩn – soạn xong thì tắt ô này (hoặc bật công tắc ở danh sách) để hiện lên web.
     required: false
-    default: false
+    default: true
     widget: boolean
   - name: body
     label: Ghi chú nội bộ (không hiện trên web)
@@ -449,8 +454,9 @@ collections:
     widget: markdown
   - name: an
     label: Ẩn khỏi web
+    hint: Mục mới tạo sẽ đang ẩn – soạn xong thì tắt ô này (hoặc bật công tắc ở danh sách) để hiện lên web.
     required: false
-    default: false
+    default: true
     widget: boolean
   - name: ngay_tao
     label: Ngày thêm (tự động – mục mới tự xếp sau cùng)
@@ -591,8 +597,9 @@ collections:
     widget: markdown
   - name: an
     label: Ẩn khỏi web
+    hint: Mục mới tạo sẽ đang ẩn – soạn xong thì tắt ô này (hoặc bật công tắc ở danh sách) để hiện lên web.
     required: false
-    default: false
+    default: true
     widget: boolean
   - name: ngay_tao
     label: Ngày thêm (tự động – mục mới tự xếp sau cùng)
