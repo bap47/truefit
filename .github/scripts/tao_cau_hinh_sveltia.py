@@ -163,12 +163,7 @@ for c in collections:
     if c.get('name') in MENU:
         c['label'], c['icon'] = MENU[c['name']]
 
-# Khung «Xem trước» chỉ để cho sản phẩm và đối tác (đã làm giống trang thật – admin/xem-truoc.js).
-# Các mục khác (trang chủ, cài đặt, quy trình…) xem trước chỉ là chữ thô, rối mắt → tắt, ô nhập liệu rộng hết màn hình.
-CO_XEM_TRUOC = {'sp_dong_phuc', 'sp_qua_tang', 'kh_dong_phuc', 'kh_qua_tang'}
-for c in collections:
-    if c.get('name') and c['name'] not in CO_XEM_TRUOC:
-        c['editor'] = {'preview': False}
+# Khung «Xem trước»: sản phẩm, đối tác dùng admin/xem-truoc.js; trang chủ, quy trình, chính sách… dùng trang thật (admin/xem-trang.js)
 
 media = cms.get('media') or {}
 cfg = {
