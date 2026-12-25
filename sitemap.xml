@@ -1,0 +1,14 @@
+---
+layout: null
+sitemap: false
+---
+<?xml version="1.0" encoding="UTF-8"?>
+{%- comment -%} Sơ đồ trang cho Google: tự bỏ qua trang đang «Ẩn khỏi web» (an: true) và trang có sitemap: false {%- endcomment %}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{%- for p in site.html_pages -%}{%- unless p.sitemap == false or p.an == true %}
+  <url><loc>{{ p.url | absolute_url | xml_escape }}</loc></url>
+{%- endunless -%}{%- endfor -%}
+{%- for c in site.collections -%}{%- if c.output -%}{%- for d in c.docs -%}{%- unless d.sitemap == false or d.an == true %}
+  <url><loc>{{ d.url | absolute_url | xml_escape }}</loc>{% if c.label == "posts" %}<lastmod>{{ d.date | date_to_xmlschema }}</lastmod>{% endif %}</url>
+{%- endunless -%}{%- endfor -%}{%- endif -%}{%- endfor %}
+</urlset>
