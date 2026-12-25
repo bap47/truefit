@@ -41,6 +41,8 @@ def doi_truong(f):
     out['required'] = bool(f.get('required'))
     if f.get('readonly'): out['readonly'] = True
     if 'default' in f: out['default'] = f['default']
+    for k in ('maxlength', 'minlength'):
+        if f.get(k): out[k] = f[k]   # Sveltia hiện bộ đếm ký tự, báo khi quá dài
     lst = f.get('list')
     if t == 'string':
         if lst: out.update(widget='list'); out.pop('default', None)
@@ -179,6 +181,8 @@ cfg = {
     'media_folder': media.get('input', 'assets/uploads'),
     'public_folder': media.get('output', '/assets/uploads'),
     'slug': {'encoding': 'ascii', 'clean_accents': True, 'sanitize_replacement': '-'},
+    # Ảnh tải lên tự thu nhỏ (cạnh dài tối đa 1600px) và nén sang WebP → web nhẹ, không cần nén tay
+    'media_libraries': {'default': {'config': {'transformations': {'raster_image': {'format': 'webp', 'quality': 85, 'width': 1600, 'height': 1600}}}}},
     'collections': collections,
 }
 hdr = '# TỰ TẠO từ .github/cms-nguon.yml bởi .github/scripts/tao_cau_hinh_sveltia.py – đừng sửa tay file này.\n'
