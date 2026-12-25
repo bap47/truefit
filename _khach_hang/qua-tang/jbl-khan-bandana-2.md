@@ -11,7 +11,7 @@ phong_to: "1"
 san_pham:
   - Khăn bandana
 da_may: 2.000 khăn bandana
-tieu_de_bai: Khăn bandana
+tieu_de_bai: Khăn bandana 2.000 cái
 an: false
 ngay_tao: 2026-12-09T18:24
 sp_lien_quan: []
