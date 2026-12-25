@@ -20,6 +20,15 @@ slug:
   encoding: ascii
   clean_accents: true
   sanitize_replacement: '-'
+media_libraries:
+  default:
+    config:
+      transformations:
+        raster_image:
+          format: webp
+          quality: 85
+          width: 1600
+          height: 1600
 collections:
 - name: sp_dong_phuc
   label: Đồng phục
