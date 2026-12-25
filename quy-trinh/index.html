@@ -1,5 +1,9 @@
 ---
 layout: default
 title: Quy trình làm việc
+mo_ta: Quy trình làm đồng phục và quà tặng doanh nghiệp tại TrueFit – tư vấn, báo giá, thiết kế miễn phí, duyệt mẫu thật, sản xuất tại xưởng và giao hàng tận nơi.
+# Trang này hiện đúng nội dung Quy trình đồng phục nên báo Google lấy trang đó làm trang chính
+canonical: /quy-trinh/dong-phuc/
+sitemap: false
 ---
 {% assign ds = site.quy_trinh | sort: "thu_tu", "last" %}{% assign q0 = ds | first %}{% assign _b = q0.content | markdownify %}{% include process-body.html q=q0 body=_b %}
