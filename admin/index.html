@@ -36,19 +36,19 @@ permalink: /admin/
     section.field[aria-label*="Vùng hiển thị"] { visibility: hidden; height: 0 !important; min-height: 0; padding: 0 !important; margin: 0 !important; border: 0 !important; overflow: hidden; background: none !important; box-shadow: none !important; }
     section.field[aria-label*="Vùng hiển thị"] div[style*="position: fixed"] { visibility: visible; }
     /* Tiêu đề nhóm: chia form theo thứ tự trên trang web */
-    section.field[aria-label*="Tên sản phẩm"]::before, section.field[aria-label*="Tên khách hàng"]::before,
-    section.field[aria-label*="Mô tả ngắn"]::before, section.field[aria-label*="Sản phẩm đã làm"]::before,
-    section.field[aria-label*="Điểm nổi bật"]::before, section.field[aria-label*="Bài viết mô tả dự án"]::before,
-    section.field[aria-label*="Ẩn khỏi web"]::before {
+    body:is([data-bst^="sp_"],[data-bst^="kh_"]) section.field[aria-label*="Tên sản phẩm"]::before, body:is([data-bst^="sp_"],[data-bst^="kh_"]) section.field[aria-label*="Tên khách hàng"]::before,
+    body:is([data-bst^="sp_"],[data-bst^="kh_"]) section.field[aria-label*="Mô tả ngắn"]::before, body:is([data-bst^="sp_"],[data-bst^="kh_"]) section.field[aria-label*="Sản phẩm đã làm"]::before,
+    body:is([data-bst^="sp_"],[data-bst^="kh_"]) section.field[aria-label*="Điểm nổi bật"]::before, body:is([data-bst^="sp_"],[data-bst^="kh_"]) section.field[aria-label*="Bài viết mô tả dự án"]::before,
+    body:is([data-bst^="sp_"],[data-bst^="kh_"]) section.field[aria-label*="Ẩn khỏi web"]::before {
       display: block; margin: -18px -20px 16px; padding: 10px 20px; border-radius: 14px 14px 0 0; background: light-dark(#fff1e6, #3a2616); color: light-dark(#b4540d, #ffb27a);
       font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
     }
-    section.field[aria-label*="Tên sản phẩm"]::before, section.field[aria-label*="Tên khách hàng"]::before { content: "1 · Tên & ảnh"; }
-    section.field[aria-label*="Mô tả ngắn"]::before { content: "2 · Khối bên phải ảnh (mô tả, đặt từ, ưu đãi, giá)"; }
-    section.field[aria-label*="Sản phẩm đã làm"]::before { content: "2 · Thông tin dự án"; }
-    section.field[aria-label*="Điểm nổi bật"]::before { content: "3 · Tab «Mô tả sản phẩm»"; }
-    section.field[aria-label*="Bài viết mô tả dự án"]::before { content: "3 · Tab «Mô tả dự án»"; }
-    section.field[aria-label*="Ẩn khỏi web"]::before { content: "4 · Cài đặt"; }
+    body:is([data-bst^="sp_"],[data-bst^="kh_"]) section.field[aria-label*="Tên sản phẩm"]::before, body:is([data-bst^="sp_"],[data-bst^="kh_"]) section.field[aria-label*="Tên khách hàng"]::before { content: "1 · Tên & ảnh"; }
+    body:is([data-bst^="sp_"],[data-bst^="kh_"]) section.field[aria-label*="Mô tả ngắn"]::before { content: "2 · Khối bên phải ảnh (mô tả, đặt từ, ưu đãi, giá)"; }
+    body:is([data-bst^="sp_"],[data-bst^="kh_"]) section.field[aria-label*="Sản phẩm đã làm"]::before { content: "2 · Thông tin dự án"; }
+    body:is([data-bst^="sp_"],[data-bst^="kh_"]) section.field[aria-label*="Điểm nổi bật"]::before { content: "3 · Tab «Mô tả sản phẩm»"; }
+    body:is([data-bst^="sp_"],[data-bst^="kh_"]) section.field[aria-label*="Bài viết mô tả dự án"]::before { content: "3 · Tab «Mô tả dự án»"; }
+    body:is([data-bst^="sp_"],[data-bst^="kh_"]) section.field[aria-label*="Ẩn khỏi web"]::before { content: "4 · Cài đặt"; }
     section.field p.hint{white-space:pre-line;line-height:1.55}
     /* Danh sách dạng bảng: ô «chọn tất cả», Sắp xếp, Lọc, Nhóm, kiểu xem nằm chung 1 hàng với tiêu đề cột */
     body.xep-chung .main-inner-main:has(.grid-head)>.sui.toolbar.secondary{position:relative;z-index:4;height:56px!important;min-height:56px;margin-bottom:-56px;background:transparent!important;pointer-events:none;padding-top:0;padding-bottom:0;align-items:center}
@@ -61,6 +61,18 @@ permalink: /admin/
     .sui.grid .grid-col-header.column{white-space:nowrap!important}
     /* Bỏ nút «Chế độ xem danh sách»: giống hệt dạng bảng, chỉ thiếu cột «Ẩn khỏi web» */
     .sui.toolbar [role=radio][aria-label="Chế độ xem danh sách"]{display:none!important}
+    /* Danh sách (slide, sản phẩm, đối tác…) khi thu gọn: 1 hàng gọn – ⋮⋮ kéo | số thứ tự | tên | nút (hiện khi rê chuột) */
+    .item-list .item:has(> .item-body > .summary){display:flex;align-items:center;gap:4px;min-height:44px;padding:0 6px}
+    .item-list .item:has(> .item-body > .summary) > .header{display:contents}
+    .item-list .item:has(> .item-body > .summary) > .header > *{width:auto!important;flex:none!important;min-width:0!important}
+    .item-list .item:has(> .item-body > .summary) > .header > .center{order:0}
+    .item-list .item:has(> .item-body > .summary) > .header > .start{order:1}
+    .item-list .item:has(> .item-body > .summary) > .item-body{order:2;flex:1!important;min-width:0;background:none!important;border:0!important}
+    .item-list .item:has(> .item-body > .summary) > .item-body > .summary{display:flex!important;justify-content:flex-start!important;text-align:left!important;width:100%;padding:0 4px!important;font-weight:500;background:none!important}
+    .item-list .item:has(> .item-body > .summary) > .header > .end{order:3;opacity:0;transition:opacity .15s}
+    .item-list .item:hover > .header > .end,.item-list .item:focus-within > .header > .end{opacity:1}
+    .item-list .item .header .position{color:#999;font-size:12px;min-width:14px}
+    .item-list .item .drag-handle{cursor:grab;color:#aaa}
   </style>
 </head>
 <body>
@@ -68,6 +80,6 @@ permalink: /admin/
   <script src="https://unpkg.com/@sveltia/cms/dist/sveltia-cms.js"></script>
   <script src="/admin/diem-anh.js?v=6"></script>
   <script src="/admin/xem-truoc.js?v=4"></script>
-  <script src="/admin/an-nhanh.js?v=5"></script>
+  <script src="/admin/an-nhanh.js?v=6"></script>
 </body>
 </html>
