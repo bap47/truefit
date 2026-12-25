@@ -903,7 +903,7 @@ collections:
       widget: list
       max: 8
       collapsed: true
-      summary: '{{dong_phuc}}'
+      summary: '{{dong_phuc}}{{qua_tang}}'
     - name: so_luong
       label: Số sản phẩm hiện (chỉ dùng khi danh sách trên để trống)
       required: false
@@ -1017,7 +1017,7 @@ collections:
       widget: list
       max: 6
       collapsed: true
-      summary: '{{dong_phuc}}'
+      summary: '{{dong_phuc}}{{qua_tang}}'
     preview_path: /
   - name: tc_9
     label: 8. Báo giá & cuối trang
