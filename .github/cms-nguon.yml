@@ -143,9 +143,11 @@ content:
       label: Mô tả ngắn
       type: text
       description: Hiện dưới tên sản phẩm, trên Google và khi gửi link. Khoảng 150 ký tự.
+      maxlength: 160
     - name: dat_tu
       label: Đặt từ
       type: string
+      default: 20 áo
       description: 'VD: 50 áo – để trống nếu không muốn hiện'
     - name: uu_dai
       label: Ưu đãi riêng
@@ -184,7 +186,8 @@ content:
     - name: an
       label: Ẩn khỏi web
       type: boolean
-      default: false
+      default: true
+      description: Mục mới tạo sẽ đang ẩn – soạn xong thì tắt ô này (hoặc bật công tắc ở danh sách) để hiện lên web.
     - name: body
       label: Ghi chú nội bộ (không hiện trên web)
       type: rich-text
@@ -288,6 +291,7 @@ content:
       label: Mô tả ngắn
       type: text
       description: Hiện dưới tên sản phẩm, trên Google và khi gửi link. Khoảng 150 ký tự.
+      maxlength: 160
     - name: dat_tu
       label: Đặt từ
       type: string
@@ -329,7 +333,8 @@ content:
     - name: an
       label: Ẩn khỏi web
       type: boolean
-      default: false
+      default: true
+      description: Mục mới tạo sẽ đang ẩn – soạn xong thì tắt ô này (hoặc bật công tắc ở danh sách) để hiện lên web.
     - name: body
       label: Ghi chú nội bộ (không hiện trên web)
       type: rich-text
@@ -514,7 +519,8 @@ content:
     - name: an
       label: Ẩn khỏi web
       type: boolean
-      default: false
+      default: true
+      description: Mục mới tạo sẽ đang ẩn – soạn xong thì tắt ô này (hoặc bật công tắc ở danh sách) để hiện lên web.
     - name: thu_tu
       label: Thứ tự (tự động)
       type: number
@@ -653,7 +659,8 @@ content:
     - name: an
       label: Ẩn khỏi web
       type: boolean
-      default: false
+      default: true
+      description: Mục mới tạo sẽ đang ẩn – soạn xong thì tắt ô này (hoặc bật công tắc ở danh sách) để hiện lên web.
     - name: thu_tu
       label: Thứ tự (tự động)
       type: number
