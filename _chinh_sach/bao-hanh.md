@@ -1,5 +1,6 @@
 ---
 title: Chính sách bảo hành
+mo_ta: Bảo hành 3 tháng cho lỗi do nhà sản xuất – lỗi may, in, thêu, hình in nứt hoặc bay màu. TrueFit sửa hoặc làm mới miễn phí, trả hàng được hoàn 100%.
 thu_tu: 3
 ---
 *Áp dụng cho sản phẩm của TrueFit, không áp dụng cho dịch vụ in gia công các sản phẩm của khách hàng.*
