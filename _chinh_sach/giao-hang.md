@@ -1,5 +1,6 @@
 ---
 title: Chính sách giao hàng
+mo_ta: TrueFit giao đồng phục, quà tặng toàn quốc – miễn phí nội thành TP.HCM, ngoại tỉnh tính phí theo đơn vị vận chuyển, giao đúng hạn trong hợp đồng.
 thu_tu: 2
 ---
 1. [Đối với đơn hàng nội thành Thành phố Hồ Chí Minh](#noi-thanh)
