@@ -119,6 +119,10 @@
     kieu.textContent = '.main-inner-main .sui.grid .grid-row > .column{width:' + moi + 'px!important;min-width:' + moi + 'px!important}';
   }
 
+  // Gắn tên bộ sưu tập đang mở vào <body data-bst="..."> để CSS chỉ áp dụng đúng chỗ (VD tiêu đề nhóm 1–4 chỉ ở sản phẩm, đối tác)
+  function ganBst() { var m = location.hash.match(/^#\/collections\/([a-z0-9_]+)/); document.body.dataset.bst = m ? m[1] : ''; }
+  ganBst(); window.addEventListener('hashchange', ganBst);
+
   var st = document.createElement('style');
   st.textContent = '.an-nhanh{display:inline-flex;align-items:center;gap:8px;border:0;background:none;padding:4px 2px;cursor:pointer;font:inherit;font-size:13px;color:light-dark(#3a7d2c,#8fd17e)}' +
     '.an-nhanh.is-an{color:light-dark(#9a3b0b,#ffb27a)}' +
