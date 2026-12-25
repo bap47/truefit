@@ -434,11 +434,6 @@ collections:
     hint: 'VD: 500 áo polo, 300 túi tote'
     required: false
     widget: string
-  - name: tieu_de_bai
-    label: Tên dự án hiện trên thẻ
-    hint: Để trống thì hiện tên khách
-    required: false
-    widget: string
   - name: tom_tat
     label: Tóm tắt 1 dòng
     required: false
@@ -469,7 +464,6 @@ collections:
   - title
   - san_pham
   - an
-  summary: '{{tieu_de_bai}} – {{title}}'
   reorder:
     key: thu_tu
   description: Kéo thả để đổi thứ tự (nút sắp xếp trên danh sách). Bấm công tắc ở cột «Ẩn khỏi web» để ẩn/hiện ngay, không cần mở từng mục.
