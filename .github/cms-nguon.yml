@@ -505,10 +505,6 @@ content:
       label: Số lượng đã làm
       type: string
       description: 'VD: 500 áo polo, 300 túi tote'
-    - name: tieu_de_bai
-      label: Tên dự án hiện trên thẻ
-      type: string
-      description: 'Để trống thì hiện tên khách'
     - name: tom_tat
       label: Tóm tắt 1 dòng
       type: text
