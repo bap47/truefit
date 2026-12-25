@@ -148,7 +148,7 @@ content:
       type: string
       description: 'VD: 50 áo – để trống nếu không muốn hiện'
     - name: uu_dai
-      label: Ưu đãi riêng (không bắt buộc)
+      label: Ưu đãi riêng
       type: string
       list: true
       description: "• Để trống thì dùng ưu đãi chung của web.\n• Chỉ điền khi sản phẩm cần câu khác. VD Notebook: Đa dạng chất liệu bìa, giấy theo ngân sách."
@@ -161,11 +161,11 @@ content:
       type: image
       description: Để trống thì dùng bảng size chung (⚙️ Cài đặt chung › Thông tin chung)
     - name: diem_noi_bat
-      label: Điểm nổi bật (tối đa 4 ô, hiện 01–04)
+      label: Điểm nổi bật
       type: object
       list:
         max: 4
-      description: "• Mỗi ô 1 ý: tiêu đề ngắn + 1–2 câu.\n• VD: «Vải cá sấu thoáng mát» – «Mặt vải mắt chim thấm hút mồ hôi, ít nhăn.»\n• Để trống thì không hiện."
+      description: "• Tối đa 4 ô, hiện số 01–04.\n• Mỗi ô 1 ý: tiêu đề ngắn + 1–2 câu.\n• VD: «Vải cá sấu thoáng mát» – «Mặt vải mắt chim thấm hút mồ hôi, ít nhăn.»\n• Để trống thì không hiện."
       fields:
       - name: tieu_de
         label: Tiêu đề ngắn
@@ -293,7 +293,7 @@ content:
       type: string
       description: 'VD: 50 áo – để trống nếu không muốn hiện'
     - name: uu_dai
-      label: Ưu đãi riêng (không bắt buộc)
+      label: Ưu đãi riêng
       type: string
       list: true
       description: "• Để trống thì dùng ưu đãi chung của web.\n• Chỉ điền khi sản phẩm cần câu khác. VD Notebook: Đa dạng chất liệu bìa, giấy theo ngân sách."
@@ -306,11 +306,11 @@ content:
       type: image
       description: Để trống thì dùng bảng size chung (⚙️ Cài đặt chung › Thông tin chung)
     - name: diem_noi_bat
-      label: Điểm nổi bật (tối đa 4 ô, hiện 01–04)
+      label: Điểm nổi bật
       type: object
       list:
         max: 4
-      description: "• Mỗi ô 1 ý: tiêu đề ngắn + 1–2 câu.\n• VD: «Vải cá sấu thoáng mát» – «Mặt vải mắt chim thấm hút mồ hôi, ít nhăn.»\n• Để trống thì không hiện."
+      description: "• Tối đa 4 ô, hiện số 01–04.\n• Mỗi ô 1 ý: tiêu đề ngắn + 1–2 câu.\n• VD: «Vải cá sấu thoáng mát» – «Mặt vải mắt chim thấm hút mồ hôi, ít nhăn.»\n• Để trống thì không hiện."
       fields:
       - name: tieu_de
         label: Tiêu đề ngắn
@@ -743,7 +743,7 @@ content:
       type: number
       default: 4
     - name: anh_khung
-      label: Khung ảnh bên trái (bỏ ảnh gì tuỳ ý)
+      label: Ảnh khung bên trái
       type: object
       list: true
       description: Ảnh tự chuyển lần lượt, lấp đầy khung (nên dùng ảnh ngang ~1400×1000). Kéo ⋮⋮ để đổi thứ tự. Để trống thì tự lấy ảnh sản phẩm
@@ -775,7 +775,8 @@ content:
         type: string
         list: true
     - name: so_lieu
-      label: Các ô số liệu (nên để 3 ô)
+      label: Các ô số liệu
+      description: Nên để 3 ô.
       type: object
       list: true
       fields:
@@ -799,7 +800,7 @@ content:
       type: string
       description: Để trống thì chỉ hiện 2 ô lớn
     - name: cua
-      label: 2 ô lớn (Đồng phục / Quà tặng)
+      label: 2 ô lớn Đồng phục / Quà tặng
       type: object
       list: true
       fields:
@@ -836,7 +837,8 @@ content:
       label: Mô tả ngắn
       type: string
     - name: chon
-      label: Sản phẩm hiện ở đây (kéo ⋮⋮ để sắp xếp – riêng với thứ tự ở trang Sản phẩm)
+      label: Sản phẩm hiện ở đây
+      description: "• Tối đa 8 sản phẩm.\n• Kéo ⋮⋮ để sắp xếp – thứ tự này riêng với trang Sản phẩm.\n• Mỗi dòng chọn 1 trong 2 ô: đồng phục HOẶC quà tặng."
       type: object
       list:
         max: 8
@@ -894,7 +896,8 @@ content:
       type: string
       description: Bọc *dấu sao* để tô cam
     - name: tieu_bieu
-      label: Đối tác tiêu biểu (tối đa 6 – kéo ⋮⋮ để sắp xếp)
+      label: Đối tác tiêu biểu
+      description: "• Tối đa 6 đối tác.\n• Kéo ⋮⋮ để sắp xếp.\n• Mỗi dòng chọn 1 trong 2 ô: đồng phục HOẶC quà tặng."
       type: object
       list:
         max: 6
