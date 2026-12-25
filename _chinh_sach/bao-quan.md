@@ -1,5 +1,6 @@
 ---
 title: Hướng dẫn bảo quản
+mo_ta: Cách giặt, phơi, ủi và cất giữ áo đồng phục để giữ form, giữ màu – giặt lần đầu sau 5 ngày, nước dưới 30°C, lộn trái, không dùng chất tẩy.
 thu_tu: 4
 ---
 *Bảo quản đúng cách giúp đồng phục giữ form, giữ màu và bền đẹp lâu hơn. Chính sách bảo hành không áp dụng cho lỗi sản phẩm do bảo quản sai hướng dẫn.*
