@@ -82,7 +82,8 @@ def doi_truong(f):
                 if lst.get('min'): out['min'] = lst['min']
                 cl = lst.get('collapsible') or {}
                 if cl.get('collapsed'): out['collapsed'] = True
-            out['summary'] = mau_sveltia('{' + out['fields'][0]['name'] + '}') if out['fields'] else ''
+            tom_tat = ((lst.get('collapsible') or {}).get('summary') if isinstance(lst, dict) else None)
+            out['summary'] = mau_sveltia(tom_tat or '{' + out['fields'][0]['name'] + '}') if out['fields'] else ''
             out.pop('default', None)
         else: out['widget'] = 'object'
     else:
