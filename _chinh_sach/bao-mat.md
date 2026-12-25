@@ -1,5 +1,6 @@
 ---
 title: Chính sách bảo mật
+mo_ta: TrueFit bảo mật thông tin người giao dịch và file logo doanh nghiệp. Mẫu thiết kế đồng phục không chia sẻ cho bên khác khi chưa có sự đồng ý của khách hàng.
 thu_tu: 5
 ---
 1. [Quyền lợi của khách hàng](#quyen-loi)
