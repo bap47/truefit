@@ -1,5 +1,6 @@
 ---
 title: Chính sách chất lượng
+mo_ta: Cam kết chất lượng của TrueFit: tư vấn chất liệu, kiểu áo, size, cho thử áo tại văn phòng, nguyên phụ liệu an toàn và nêu rõ giới hạn kỹ thuật khi in, thêu.
 thu_tu: 1
 ---
 *Chính sách Chất lượng này được thấu hiểu, duy trì và thực hiện ở mọi cấp độ.*
