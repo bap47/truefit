@@ -80,7 +80,7 @@ collections:
     required: false
     widget: string
   - name: uu_dai
-    label: Ưu đãi riêng (không bắt buộc)
+    label: Ưu đãi riêng
     hint: '• Để trống thì dùng ưu đãi chung của web.
 
       • Chỉ điền khi sản phẩm cần câu khác. VD Notebook: Đa dạng chất liệu bìa, giấy theo ngân sách.'
@@ -97,8 +97,10 @@ collections:
     required: false
     widget: image
   - name: diem_noi_bat
-    label: Điểm nổi bật (tối đa 4 ô, hiện 01–04)
-    hint: '• Mỗi ô 1 ý: tiêu đề ngắn + 1–2 câu.
+    label: Điểm nổi bật
+    hint: '• Tối đa 4 ô, hiện số 01–04.
+
+      • Mỗi ô 1 ý: tiêu đề ngắn + 1–2 câu.
 
       • VD: «Vải cá sấu thoáng mát» – «Mặt vải mắt chim thấm hút mồ hôi, ít nhăn.»
 
@@ -236,7 +238,7 @@ collections:
     required: false
     widget: string
   - name: uu_dai
-    label: Ưu đãi riêng (không bắt buộc)
+    label: Ưu đãi riêng
     hint: '• Để trống thì dùng ưu đãi chung của web.
 
       • Chỉ điền khi sản phẩm cần câu khác. VD Notebook: Đa dạng chất liệu bìa, giấy theo ngân sách.'
@@ -253,8 +255,10 @@ collections:
     required: false
     widget: image
   - name: diem_noi_bat
-    label: Điểm nổi bật (tối đa 4 ô, hiện 01–04)
-    hint: '• Mỗi ô 1 ý: tiêu đề ngắn + 1–2 câu.
+    label: Điểm nổi bật
+    hint: '• Tối đa 4 ô, hiện số 01–04.
+
+      • Mỗi ô 1 ý: tiêu đề ngắn + 1–2 câu.
 
       • VD: «Vải cá sấu thoáng mát» – «Mặt vải mắt chim thấm hút mồ hôi, ít nhăn.»
 
@@ -711,7 +715,7 @@ collections:
       widget: number
       value_type: int
     - name: anh_khung
-      label: Khung ảnh bên trái (bỏ ảnh gì tuỳ ý)
+      label: Ảnh khung bên trái
       hint: Ảnh tự chuyển lần lượt, lấp đầy khung (nên dùng ảnh ngang ~1400×1000). Kéo ⋮⋮ để đổi thứ tự. Để trống thì tự lấy ảnh sản phẩm
       required: false
       fields:
@@ -749,7 +753,8 @@ collections:
       widget: list
       summary: '{{ten}}'
     - name: so_lieu
-      label: Các ô số liệu (nên để 3 ô)
+      label: Các ô số liệu
+      hint: Nên để 3 ô.
       required: false
       fields:
       - name: nhom
@@ -778,7 +783,7 @@ collections:
       required: false
       widget: string
     - name: cua
-      label: 2 ô lớn (Đồng phục / Quà tặng)
+      label: 2 ô lớn Đồng phục / Quà tặng
       required: false
       fields:
       - name: ten
@@ -824,7 +829,12 @@ collections:
       required: false
       widget: string
     - name: chon
-      label: Sản phẩm hiện ở đây (kéo ⋮⋮ để sắp xếp – riêng với thứ tự ở trang Sản phẩm)
+      label: Sản phẩm hiện ở đây
+      hint: '• Tối đa 8 sản phẩm.
+
+        • Kéo ⋮⋮ để sắp xếp – thứ tự này riêng với trang Sản phẩm.
+
+        • Mỗi dòng chọn 1 trong 2 ô: đồng phục HOẶC quà tặng.'
       required: false
       fields:
       - name: dong_phuc
@@ -944,7 +954,12 @@ collections:
       required: false
       widget: string
     - name: tieu_bieu
-      label: Đối tác tiêu biểu (tối đa 6 – kéo ⋮⋮ để sắp xếp)
+      label: Đối tác tiêu biểu
+      hint: '• Tối đa 6 đối tác.
+
+        • Kéo ⋮⋮ để sắp xếp.
+
+        • Mỗi dòng chọn 1 trong 2 ô: đồng phục HOẶC quà tặng.'
       required: false
       fields:
       - name: dong_phuc
