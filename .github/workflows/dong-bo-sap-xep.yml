@@ -8,6 +8,7 @@ on:
       - '_data/sap_xep_*.yml'
       - '.github/cms-nguon.yml'
       - '.github/mo-ta-moi.yml'
+      - '.github/scripts/**'
   workflow_dispatch:
 permissions:
   contents: write
