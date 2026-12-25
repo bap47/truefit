@@ -1006,6 +1006,10 @@ content:
       label: Tiêu đề
       type: string
       required: true
+    - name: mo_ta
+      label: Mô tả trên Google
+      type: text
+      description: "• 1–2 câu nói rõ nội dung chính sách, dưới 160 ký tự.\n• Hiện dưới tên trang khi tìm trên Google."
     - name: thu_tu
       label: Thứ tự
       type: number
