@@ -88,7 +88,7 @@
     taiBo(ten).then(function (m) {
       [].forEach.call(grid.querySelectorAll('.grid-body [role=row]'), function (r) {
         var o = r.querySelectorAll('[role=gridcell]'); if (!o.length || !o[iAn]) return;
-        var ttl = o[iTen] ? o[iTen].textContent.trim() : '', tdb = iTdb > -1 && o[iTdb] ? o[iTdb].textContent.trim() : '';
+        var ttl = o[iTen] ? (function (c) { c = c.cloneNode(true); [].forEach.call(c.querySelectorAll('.tq-nhan'), function (n) { n.remove(); }); return c.textContent.trim(); })(o[iTen]) : '', tdb = iTdb > -1 && o[iTdb] ? o[iTdb].textContent.trim() : '';
         var muc = m[khoa(ttl, tdb)] || m[khoa(ttl, '')]; if (!muc) return;
         // Trạng thái lấy đúng theo danh sách của CMS (ô gốc có dấu check = đang ẩn), để công tắc luôn khớp với nhóm
         var cell = o[iAn], an = cell.querySelector('.an-nhanh') ? cell.dataset.anNhanh === 'true' : /check/.test(cell.textContent);
