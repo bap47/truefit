@@ -97,7 +97,7 @@
 
   /* ---------- 1. Tổng quan (trang dashboard toàn màn hình) ---------- */
   function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
-  var locThieu = 'Tất cả';
+  var locThieu = 'Tất cả', locNhom = '';
   function tenMuc(x) { return (x.tdb ? x.tdb + ' – ' : '') + String(x.title || x.slug).replace(/\s*\|\s*/g, ' '); }
   function luc2(iso) {
     var s = (Date.now() - new Date(iso).getTime()) / 1000;
@@ -125,6 +125,12 @@
         '<div class="tq-thanh"><i style="width:' + pt + '%"></i></div><small' + (pt === 100 ? ' class="ok"' : '') + '>' + ok + '/' + h.length + ' mục đủ nội dung · ' + pt + '%</small></a>';
     }).join('');
     var ptChung = tong ? Math.round(du * 100 / tong) : 100;
+    var tongViec = viec.length;
+    var nhomChip = '<div class="tq-chips tq-nhom"><span class="tq-lbl">Nhóm</span>' + [''].concat(Object.keys(BST)).map(function (k) {
+      var n = viec.filter(function (v) { return !k || v.k === k; }).length;
+      return '<button type="button" class="tq-chip' + (k === locNhom ? ' on' : '') + '" data-nhom="' + k + '">' + (k ? BST[k].ten : 'Tất cả') + ' <span>' + n + '</span></button>';
+    }).join('') + '</div>';
+    viec = viec.filter(function (v) { return !locNhom || v.k === locNhom; });
     var loai = {}; viec.forEach(function (v) { v.x.thieu.forEach(function (t) { loai[t] = (loai[t] || 0) + 1; }); });
     var chip = ['Tất cả'].concat(Object.keys(loai).sort(function (p, q) { return loai[q] - loai[p]; })).map(function (t) {
       return '<button type="button" class="tq-chip' + (t === locThieu ? ' on' : '') + '" data-loc="' + esc(t) + '">' + esc(t) + ' <span>' + (t === 'Tất cả' ? viec.length : loai[t]) + '</span></button>';
@@ -146,8 +152,8 @@
       '<header class="tq-dau"><div><h1>Tổng quan website</h1><p>Cập nhật ' + new Date().toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit' }) + ' · chỉ tính mục đang hiện trên web</p></div>' +
       '<div class="tq-nuts"><a class="tq-btn" href="/" target="_blank" rel="noopener">Xem website ↗</a><button type="button" class="tq-btn" data-lam-moi>↻ Làm mới</button><button type="button" class="tq-btn tq-chinh" data-dong>Đóng tổng quan</button></div></header>' +
       '<section class="tq-tren"><div class="tq-tong"><span>Mức đầy đủ nội dung</span><strong>' + ptChung + '%</strong><div class="tq-thanh to"><i style="width:' + ptChung + '%"></i></div>' +
-      '<small>' + du + '/' + tong + ' mục đã đủ · ' + viec.length + ' mục cần bổ sung · ' + an + ' mục đang ẩn</small></div><div class="tq-luoi">' + the + '</div></section>' +
-      '<div class="tq-hai"><section class="tq-o tq-viec"><h2>Việc cần làm <span>' + viec.length + '</span></h2><div class="tq-chips">' + chip + '</div>' + bang +
+      '<small>' + du + '/' + tong + ' mục đã đủ · ' + tongViec + ' mục cần bổ sung · ' + an + ' mục đang ẩn</small></div><div class="tq-luoi">' + the + '</div></section>' +
+      '<div class="tq-hai"><section class="tq-o tq-viec"><h2>Việc cần làm <span>' + viec.length + '</span></h2>' + nhomChip + '<div class="tq-chips"><span class="tq-lbl">Còn thiếu</span>' + chip + '</div>' + bang +
       '<p class="tq-ghi"><b>Tab mô tả</b> = Điểm nổi bật / Phù hợp với / Bài mô tả sản phẩm · <b>Bài mô tả</b> = bài viết của dự án · <b>Ít ảnh</b> = dưới 2 ảnh.</p></section>' +
       '<div class="tq-cot"><section class="tq-o"><h2>Thay đổi gần đây</h2>' + cmHtml + '</section>' +
       '<section class="tq-o"><h2>Đang ẩn khỏi web <span>' + dsAn.length + '</span></h2>' + anHtml + '</section></div></div></div>';
@@ -160,6 +166,8 @@
       nen.addEventListener('click', function (e) {
         var c = e.target.closest('[data-loc]');
         if (c) { locThieu = c.getAttribute('data-loc'); nen.innerHTML = veTrang(duLieu, duLieuCm); return; }
+        var g = e.target.closest('[data-nhom]');
+        if (g) { locNhom = g.getAttribute('data-nhom'); locThieu = 'Tất cả'; nen.innerHTML = veTrang(duLieu, duLieuCm); return; }
         if (e.target.closest('[data-lam-moi]')) { moTongQuan(true); return; }
         if (e.target.closest('[data-dong]') || e.target.closest('a[href^="#/"]')) dong();
       });
@@ -250,6 +258,7 @@
     '.tq-hai{display:grid;grid-template-columns:1fr 340px;gap:16px;align-items:start}.tq-cot{display:flex;flex-direction:column;gap:16px}' +
     '.tq-o{padding:18px 20px}.tq-o h2{margin:0 0 12px;font-size:16px}.tq-o h2 span{font-weight:500;color:#d2691e;margin-left:4px}' +
     '.tq-chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}.tq-chip{border:1px solid light-dark(#dcdfe4,#3a3b40);background:none;border-radius:999px;padding:5px 11px;font:inherit;font-size:12px;color:inherit;cursor:pointer}' +
+    '.tq-lbl{align-self:center;font-size:12px;color:light-dark(#888,#999);min-width:62px}.tq-nhom{margin-bottom:6px}' +
     '.tq-chip span{color:light-dark(#888,#999)}.tq-chip.on{background:#ef7d22;border-color:#ef7d22;color:#fff}.tq-chip.on span{color:#fff}' +
     '.tq-bang{width:100%;border-collapse:collapse;font-size:14px}.tq-bang th{text-align:left;font-size:12px;font-weight:500;color:light-dark(#888,#999);padding:6px 8px;border-bottom:1px solid light-dark(#eee,#333)}' +
     '.tq-bang td{padding:9px 8px;border-bottom:1px solid light-dark(#f0f0f0,#2c2d31);vertical-align:middle}.tq-bang td:nth-child(2){font-size:12px;color:light-dark(#777,#aaa);white-space:nowrap}' +
