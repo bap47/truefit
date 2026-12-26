@@ -282,6 +282,7 @@
       main.style.opacity = '0';
       setTimeout(function () {
         main.src = b.dataset.src; main.classList.remove('is-khac');
+        var ia = b.querySelector('img'); if (ia && ia.alt) main.alt = ia.alt;
         // khung riêng của từng ảnh (vùng kéo chọn ở /admin) – lấy từ ảnh nhỏ tương ứng
         var ti = b.querySelector('img'), k = ti && ti.getAttribute('data-khung');
         if (k !== null && k !== undefined) { main.setAttribute('data-khung', k); main.style.setProperty('--pos', ti.style.getPropertyValue('--pos') || '50% 50%'); main.style.setProperty('--z', ti.style.getPropertyValue('--z') || '1'); }
