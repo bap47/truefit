@@ -17,7 +17,7 @@ san_pham:
   - Khăn bandana
 sp_lien_quan: []
 da_may: 2.000 khăn bandana
-tieu_de_bai: Khăn bandana 2.000 cái
+tieu_de_bai: Khăn bandana - JBL
 tom_tat: ''
 an: false
 ngay_tao: 2026-12-09T18:24
