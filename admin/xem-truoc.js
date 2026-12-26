@@ -46,7 +46,7 @@
   function q(doc, s) { var n = doc && doc.querySelector(s); return n ? tuyetDoi(n.cloneNode(true)) : ''; }
   var css = [
     h('link', { key: 'f', rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&display=swap' }),
-    h('link', { key: 'c', rel: 'stylesheet', href: GOC + '/assets/css/main.css'+Q+'v=' + VER }),
+    h('link', { key: 'c', rel: 'stylesheet', href: GOC + '/assets/css/main.css?v=' + VER }),
     h('style', { key: 's' }, 'body{background:#fff} .xt-tab{font:inherit;font-size:var(--fs-md);font-weight:700;text-transform:uppercase;background:none;border:0;padding:.25rem 0 .85rem;border-bottom:2px solid transparent;margin-bottom:-1px;color:var(--ink-soft);cursor:pointer} .xt-tab.on{color:var(--ink);border-bottom-color:var(--orange)} .xt-mo{color:#999;font-style:italic;margin:0}')
   ];
   function nutTab(ten, on, bam, ma) { return h('button', { key: ten, type: 'button', 'data-tab': ma || '', className: 'xt-tab' + (on ? ' on' : ''), onClick: bam }, ten); }
@@ -77,7 +77,7 @@
       var d0 = fr.contentDocument; d0.open();
       d0.write('<!doctype html><html lang="vi"><head><meta charset="utf-8"><base href="' + GOC + '/">' +
         '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&display=swap">' +
-        '<link rel="stylesheet" href="' + GOC + '/assets/css/main.css'+Q+'v=' + VER + '"><style>' + CSS_TRONG + '</style></head><body></body></html>');
+        '<link rel="stylesheet" href="' + GOC + '/assets/css/main.css?v=' + VER + '"><style>' + CSS_TRONG + '</style></head><body></body></html>');
       d0.close();
       var W = fr.contentWindow;
       if (W.ResizeObserver) new W.ResizeObserver(function () { doCo(self); }).observe(fr.contentDocument.body);
