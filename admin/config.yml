@@ -385,7 +385,7 @@ collections:
     multiple: true
   - name: ti_le
     label: Khung ảnh
-    hint: Khung cho ảnh bìa trên thẻ và ảnh lớn đầu trang
+    hint: Khung cho ảnh lớn trong trang chi tiết dự án. Thẻ ở trang Đối tác luôn là khung ngang.
     required: true
     default: 4-3
     widget: select
@@ -522,7 +522,7 @@ collections:
     multiple: true
   - name: ti_le
     label: Khung ảnh
-    hint: Khung cho ảnh bìa trên thẻ và ảnh lớn đầu trang
+    hint: Khung cho ảnh lớn trong trang chi tiết dự án. Thẻ ở trang Đối tác luôn là khung ngang.
     required: true
     default: 4-3
     widget: select
