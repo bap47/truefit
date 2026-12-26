@@ -4,7 +4,11 @@ qua_tang:
     an: false
   - muc: _khach_hang/qua-tang/jbl.md
     an: false
+  - muc: _khach_hang/qua-tang/jbl-tui-mini.md
+    an: false
   - muc: _khach_hang/qua-tang/pgi.md
+    an: false
+  - muc: _khach_hang/qua-tang/jbl-tui-da-nang.md
     an: false
   - muc: _khach_hang/qua-tang/dai-su-quan-viet-nam-brunei.md
     an: false
@@ -18,15 +22,11 @@ qua_tang:
     an: false
   - muc: _khach_hang/qua-tang/jbl-pin-canh-buom.md
     an: false
-  - muc: _khach_hang/qua-tang/jbl-tui-mini.md
-    an: false
   - muc: _khach_hang/qua-tang/jbl-quat.md
     an: false
   - muc: _khach_hang/qua-tang/techcombank.md
     an: false
   - muc: _khach_hang/qua-tang/jbl-khan-bandana-2.md
-    an: false
-  - muc: _khach_hang/qua-tang/jbl-tui-da-nang.md
     an: false
 dong_phuc:
   - muc: _khach_hang/dong-phuc/cao-phat.md
