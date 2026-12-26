@@ -144,7 +144,7 @@
     }).join('') + '</ul>' : '<p class="tq-mo">Chưa tải được lịch sử thay đổi.</p>';
     return '<div class="tq-trang">' +
       '<header class="tq-dau"><div><h1>Tổng quan website</h1><p>Cập nhật ' + new Date().toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit' }) + ' · chỉ tính mục đang hiện trên web</p></div>' +
-      '<div class="tq-nuts"><a class="tq-btn" href="/" target="_blank" rel="noopener">Xem website ↗</a><button type="button" class="tq-btn" data-lam-moi>↻ Làm mới</button><button type="button" class="tq-btn tq-chinh" data-dong>Vào trang quản lý</button></div></header>' +
+      '<div class="tq-nuts"><a class="tq-btn" href="/" target="_blank" rel="noopener">Xem website ↗</a><button type="button" class="tq-btn" data-lam-moi>↻ Làm mới</button><button type="button" class="tq-btn tq-chinh" data-dong>Đóng tổng quan</button></div></header>' +
       '<section class="tq-tren"><div class="tq-tong"><span>Mức đầy đủ nội dung</span><strong>' + ptChung + '%</strong><div class="tq-thanh to"><i style="width:' + ptChung + '%"></i></div>' +
       '<small>' + du + '/' + tong + ' mục đã đủ · ' + viec.length + ' mục cần bổ sung · ' + an + ' mục đang ẩn</small></div><div class="tq-luoi">' + the + '</div></section>' +
       '<div class="tq-hai"><section class="tq-o tq-viec"><h2>Việc cần làm <span>' + viec.length + '</span></h2><div class="tq-chips">' + chip + '</div>' + bang +
@@ -165,11 +165,25 @@
       });
     }
     if (!nen.innerHTML || epTai) nen.innerHTML = '<div class="tq-trang"><header class="tq-dau"><div><h1>Tổng quan website</h1><p>Đang tải…</p></div></header></div>';
-    nen.hidden = false; document.body.classList.add('tq-dang-mo');
+    nen.hidden = false; document.body.classList.add('tq-dang-mo'); viTri();
     Promise.all([tai(true), taiThayDoi()]).then(function (r) { duLieuCm = r[1]; nen.innerHTML = veTrang(r[0], r[1]); })
       .catch(function () { var p = nen.querySelector('.tq-dau p'); if (p) p.textContent = 'Chưa tải được dữ liệu. Chị tải lại trang /admin rồi thử lại nhé.'; });
     try { localStorage.setItem('tq-ngay', new Date().toDateString()); } catch (e) {}
   }
+  // Hiện trong khung nội dung bên phải, giữ nguyên thanh bên và thanh trên của admin
+  function viTri() {
+    var nen = document.getElementById('tq-nen'); if (!nen || nen.hidden) return;
+    var nav = document.querySelector('nav.primary-sidebar'), pane = nav && nav.closest('.resizable-pane'), g = pane && pane.parentElement;
+    if (!g || !pane.offsetWidth) { nen.style.cssText = ''; return; }
+    var a = pane.getBoundingClientRect(), b = g.getBoundingClientRect();
+    nen.style.left = Math.round(a.right + 4) + 'px'; nen.style.top = Math.round(b.top) + 'px';
+    nen.style.width = Math.max(0, Math.round(b.right - a.right - 4)) + 'px'; nen.style.height = Math.round(b.height) + 'px';
+  }
+  window.addEventListener('resize', viTri);
+  document.addEventListener('click', function (e) {
+    var n = document.getElementById('tq-nen'); if (!n || n.hidden) return;
+    if (e.target.closest('nav.primary-sidebar [role=treeitem], nav.primary-sidebar a')) dong();
+  }, true);
   function dong() { var n = document.getElementById('tq-nen'); if (n) n.hidden = true; document.body.classList.remove('tq-dang-mo'); }
   function ganMenu() {
     if (document.getElementById('tq-menu')) return;
@@ -220,7 +234,7 @@
     '#tq-nen,#tq-nut,.tq-nc{font-family:"Be Vietnam Pro",system-ui,sans-serif}.tq-hop a,.tq-hop a *{text-decoration:none!important}' +
     '#tq-nut{position:fixed;left:12px;bottom:14px;z-index:50;display:flex;align-items:center;gap:6px;padding:9px 14px;border:0;border-radius:999px;background:#ef7d22;color:#fff;font:inherit;font-size:13px;font-weight:600;box-shadow:0 4px 14px rgba(239,125,34,.35);cursor:pointer}' +
     '#tq-nut:hover{filter:brightness(1.05)}body.tq-sua #tq-nut{display:none}' +
-    '#tq-nen{position:fixed;inset:0;z-index:100;background:light-dark(#f4f5f7,#141517);overflow:auto;color:light-dark(#1d1d1f,#eee)}#tq-nen[hidden]{display:none}body.tq-dang-mo #tq-nut{display:none}' +
+    '#tq-nen{position:fixed;inset:0;z-index:100;border-top-left-radius:12px;background:light-dark(#f4f5f7,#141517);overflow:auto;color:light-dark(#1d1d1f,#eee)}#tq-nen[hidden]{display:none}body.tq-dang-mo #tq-nut{display:none}' +
     '.tq-trang{max-width:1240px;margin:0 auto;padding:28px 28px 48px}.tq-trang a,.tq-trang a *{text-decoration:none!important}' +
     '.tq-dau{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:22px}.tq-dau h1{margin:0;font-size:26px}.tq-dau p{margin:4px 0 0;font-size:13px;color:light-dark(#777,#aaa)}' +
     '.tq-nuts{display:flex;gap:8px;flex-wrap:wrap}.tq-btn{display:inline-flex;align-items:center;padding:9px 16px;border-radius:999px;border:1px solid light-dark(#dcdfe4,#3a3b40);background:light-dark(#fff,#1e1f22);color:inherit;font:inherit;font-size:13px;font-weight:600;cursor:pointer}' +
@@ -244,11 +258,12 @@
     '.tq-ds li span:last-child{flex:none;font-size:12px;color:light-dark(#888,#999)}.tq-ds a{color:inherit}.tq-ds a:hover{color:#ef7d22}.tq-cm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}' +
     '.tq-ghi{font-size:12px;color:light-dark(#777,#aaa);margin:12px 0 0}' +
     '#tq-menu{display:flex;align-items:center;gap:10px;width:calc(100% - 8px);margin:2px 4px 8px;padding:9px 10px;border:0;border-radius:8px;background:light-dark(#fff1e6,#3a2616);color:light-dark(#b4560f,#ffb27a);font:inherit;font-size:13px;font-weight:600;cursor:pointer;text-align:left}' +
-    '#tq-menu:hover{filter:brightness(.96)}body:has(#tq-menu) #tq-nut{display:none}';
+    '#tq-menu:hover{filter:brightness(.96)}body.tq-dang-mo #tq-menu{background:#ef7d22;color:#fff}body.tq-dang-mo nav.primary-sidebar [role=treeitem][aria-selected=true]{background:none!important}'+
+    'body:has(#tq-menu) #tq-nut{display:none}';
   document.head.appendChild(st);
 
   var hen;
-  function chay() { document.body.classList.toggle('tq-sua', /\/entries\//.test(location.hash)); ganNut(); ganMenu(); ganNhan(); ganNangCao(); }
+  function chay() { document.body.classList.toggle('tq-sua', /\/entries\//.test(location.hash)); ganNut(); ganMenu(); ganNhan(); ganNangCao(); viTri(); }
   new MutationObserver(function () { if (!hen) hen = setTimeout(function () { hen = null; chay(); }, 300); }).observe(document.documentElement, { childList: true, subtree: true });
   window.addEventListener('hashchange', function () { setTimeout(chay, 400); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') dong(); });
