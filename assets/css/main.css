@@ -1117,6 +1117,7 @@ main#noi-dung:has(+ .tf-footer:not(.tf-footer--home)) > section:last-child { pad
 /* Tỉ lệ khung ảnh chọn trong CMS (ti_le): 1-1 = vuông 900×900, mặc định 4:3 */
 .tf-story__img[data-tile="1-1"] { aspect-ratio: 1 / 1; }
 .tf-pd__media[data-tile="1-1"] .tf-pd__main { aspect-ratio: 1 / 1 !important; flex: none !important; min-height: 0 !important; }
+.tf-pd__media[data-tile="4-3"] .tf-pd__main { aspect-ratio: 4 / 3 !important; flex: none !important; min-height: 0 !important; }
 
 /* Trang sản phẩm: điểm nổi bật 01–04 + «TrueFit làm sản phẩm này để» */
 .tf-feat { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-bottom: 1.75rem; }
