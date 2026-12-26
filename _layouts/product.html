@@ -6,7 +6,8 @@ layout: default
 {% assign ten_dm = "Đồng phục" %}{% assign qslug = "dong-phuc" %}{% if page.danh_muc == "merchandise" %}{% assign ten_dm = "Quà tặng" %}{% assign qslug = "qua-tang" %}{% endif %}
 <section class="tf-section tf-pd tf-pd--sp" data-recent-t="{{ page.title }}" data-recent-u="{{ page.url | relative_url }}" data-recent-i="{{ anh_sp | prepend: site.baseurl }}">
   <div class="wrap tf-pd__top">
-    {% include pd-gallery.html anh=anh_sp ds=ds_them alt=page.title pos=page.can_anh zoom=page.phong_to %}
+    {% capture _alt %}{{ page.title | replace: " | ", " " | remove: "|" }} – {{ ten_dm }} in logo TrueFit{% endcapture %}
+    {% include pd-gallery.html anh=anh_sp ds=ds_them alt=_alt pos=page.can_anh zoom=page.phong_to %}
     <div class="tf-pd__info">
       <a class="tf-eyebrow rise" href="{{ '/san-pham/' | append: page.danh_muc | append: '/' | relative_url }}">{{ ten_dm }}</a>
       <h1 class="rise" style="--d:.08s">{{ page.title }}</h1>
