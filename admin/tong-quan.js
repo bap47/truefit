@@ -1,7 +1,7 @@
 /* /admin (Sveltia CMS) – tiện ích cho TrueFit:
    1. «Tổng quan»: số sản phẩm / dự án đang hiện – đang ẩn, danh sách mục còn thiếu nội dung, bấm để sửa ngay.
    2. Cột «Thiếu gì» trong danh sách sản phẩm, đối tác (các nhãn cam ở cuối mỗi dòng).
-   3. Ô nâng cao (Khung ảnh, Giá từ, Bảng size, Ghi chú nội bộ, Ngày thêm…) gom lại, bấm mới hiện.
+   3. Ô nâng cao (Giá từ, Bảng size, Ghi chú nội bộ, Ngày thêm…) gom lại, bấm mới hiện.
    Chỉ đọc dữ liệu từ GitHub bằng tài khoản đang đăng nhập, không sửa gì. */
 (function () {
   var REPO = { owner: 'bap47', name: 'truefit' }, NHANH = 'main';
@@ -131,7 +131,7 @@
   }
 
   /* ---------- 3. ô nâng cao ---------- */
-  var NANG_CAO = ['Khung ảnh', 'Giá từ', 'Bảng size riêng', 'Ghi chú nội bộ', 'Ngày thêm', 'Sản phẩm liên quan'];
+  var NANG_CAO = ['Giá từ', 'Bảng size riêng', 'Ghi chú nội bộ', 'Ngày thêm', 'Sản phẩm liên quan'];
   function moNangCao() { try { return localStorage.getItem('tq-nang-cao') === '1'; } catch (e) { return false; } }
   function ganNangCao() {
     var ten = boSuuTap(); document.body.classList.toggle('tq-mo-nc', moNangCao());
