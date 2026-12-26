@@ -3,9 +3,9 @@ thu_tu: 14
 title: JBL
 logo: /assets/uploads/logo-jbl.png
 thu_vien:
-  - /assets/uploads/kh-jbl-tui-da-nang-1.webp
-  - /assets/uploads/kh-jbl-tui-da-nang-2.webp
   - /assets/uploads/kh-jbl-tui-da-nang-3.webp
+  - /assets/uploads/kh-jbl-tui-da-nang-2.webp
+  - /assets/uploads/kh-jbl-tui-da-nang-1.webp
   - /assets/uploads/kh-jbl-tui-da-nang-4.webp
   - /assets/uploads/kh-jbl-tui-da-nang-5.webp
   - /assets/uploads/kh-jbl-tui-da-nang-6.webp
