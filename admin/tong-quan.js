@@ -171,6 +171,13 @@
     try { localStorage.setItem('tq-ngay', new Date().toDateString()); } catch (e) {}
   }
   function dong() { var n = document.getElementById('tq-nen'); if (n) n.hidden = true; document.body.classList.remove('tq-dang-mo'); }
+  function ganMenu() {
+    if (document.getElementById('tq-menu')) return;
+    var tree = document.querySelector('[role=tree]'); if (!tree || !tree.parentNode) return;
+    var b = document.createElement('button'); b.id = 'tq-menu'; b.type = 'button';
+    b.innerHTML = '<span>📊</span><span>Tổng quan website</span>';
+    b.addEventListener('click', function () { moTongQuan(); }); tree.parentNode.insertBefore(b, tree);
+  }
   function ganNut() {
     if (document.getElementById('tq-nut')) return;
     var b = document.createElement('button'); b.id = 'tq-nut'; b.type = 'button'; b.innerHTML = '<span>📊</span> Tổng quan';
@@ -235,11 +242,13 @@
     '.tq-bang a{color:inherit}.tq-bang a:hover{color:#ef7d22}.tq-sua{font-size:12px;font-weight:600;color:#ef7d22!important;white-space:nowrap}' +
     '.tq-ds{list-style:none;margin:0;padding:0}.tq-ds li{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid light-dark(#f0f0f0,#2c2d31);font-size:13px}' +
     '.tq-ds li span:last-child{flex:none;font-size:12px;color:light-dark(#888,#999)}.tq-ds a{color:inherit}.tq-ds a:hover{color:#ef7d22}.tq-cm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}' +
-    '.tq-ghi{font-size:12px;color:light-dark(#777,#aaa);margin:12px 0 0}';
+    '.tq-ghi{font-size:12px;color:light-dark(#777,#aaa);margin:12px 0 0}' +
+    '#tq-menu{display:flex;align-items:center;gap:10px;width:calc(100% - 8px);margin:2px 4px 8px;padding:9px 10px;border:0;border-radius:8px;background:light-dark(#fff1e6,#3a2616);color:light-dark(#b4560f,#ffb27a);font:inherit;font-size:13px;font-weight:600;cursor:pointer;text-align:left}' +
+    '#tq-menu:hover{filter:brightness(.96)}body:has(#tq-menu) #tq-nut{display:none}';
   document.head.appendChild(st);
 
   var hen;
-  function chay() { document.body.classList.toggle('tq-sua', /\/entries\//.test(location.hash)); ganNut(); ganNhan(); ganNangCao(); }
+  function chay() { document.body.classList.toggle('tq-sua', /\/entries\//.test(location.hash)); ganNut(); ganMenu(); ganNhan(); ganNangCao(); }
   new MutationObserver(function () { if (!hen) hen = setTimeout(function () { hen = null; chay(); }, 300); }).observe(document.documentElement, { childList: true, subtree: true });
   window.addEventListener('hashchange', function () { setTimeout(chay, 400); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') dong(); });
