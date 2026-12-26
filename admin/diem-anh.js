@@ -171,7 +171,7 @@
           onChange: function (e) { self.datGiaTri(p, ghi(kep(xy[0]), kep(xy[1]), parseFloat(e.target.value))); } }),
         h('b', null, Math.round(z * 100) + '%'));
       var goiY = du ? null : sd && sd.fw >= 1 && sd.fh >= 1
-        ? h('div', { style: { fontSize: '12px', color: '#a15c00', marginTop: '6px' } }, 'Ảnh đang vừa khít khung nên chưa có gì để kéo. Kéo thanh «Phóng to» để thu nhỏ khung, rồi kéo khung tới phần muốn hiện.')
+        ? h('div', { style: { fontSize: '12px', color: '#a15c00', marginTop: '6px' } }, '✓ Ảnh này đã đúng tỉ lệ khung nên hiện đủ cả ảnh, chị không cần làm gì thêm. Chỉ khi muốn phóng vào một phần ảnh thì kéo thanh «Phóng to», rồi kéo khung tới phần muốn hiện.')
         : h('div', { style: { fontSize: '12px', color: '#666', marginTop: '6px' } }, 'Kéo khung sáng hoặc bấm vào chỗ muốn hiện trên ảnh.');
       var oDu = h('label', { style: { display: 'flex', alignItems: 'center', gap: '6px', fontSize: '13px', color: '#333', cursor: 'pointer', marginTop: '10px' } },
         h('input', { type: 'checkbox', checked: du, onChange: function (e) { self.datGiaTri(p, e.target.checked ? 'du' : ''); } }),
