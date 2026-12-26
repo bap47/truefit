@@ -434,7 +434,7 @@ content:
           label: Ngang 4:3
         - value: 1-1
           label: Vuông 1:1
-      description: Khung cho ảnh bìa trên thẻ và ảnh lớn đầu trang
+      description: Khung cho ảnh lớn trong trang chi tiết dự án. Thẻ ở trang Đối tác luôn là khung ngang.
     - name: diem_anh
       label: Vùng hiển thị từng ảnh (kéo chọn)
       type: text
@@ -569,7 +569,7 @@ content:
           label: Ngang 4:3
         - value: 1-1
           label: Vuông 1:1
-      description: Khung cho ảnh bìa trên thẻ và ảnh lớn đầu trang
+      description: Khung cho ảnh lớn trong trang chi tiết dự án. Thẻ ở trang Đối tác luôn là khung ngang.
     - name: diem_anh
       label: Vùng hiển thị từng ảnh (kéo chọn)
       type: text
