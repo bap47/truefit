@@ -9,7 +9,7 @@ thu_vien:
   - /assets/uploads/kh-jbl-tui-da-nang-4.webp
   - /assets/uploads/kh-jbl-tui-da-nang-5.webp
   - /assets/uploads/kh-jbl-tui-da-nang-6.webp
-ti_le: 1-1
+ti_le: 4-3
 diem_anh: ''
 can_anh: giua
 san_pham:
