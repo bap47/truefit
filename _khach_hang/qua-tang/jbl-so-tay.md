@@ -1,4 +1,5 @@
 ---
+thu_tu: 9
 title: JBL
 logo: /assets/uploads/logo-jbl.png
 thu_vien:
@@ -10,9 +11,8 @@ can_anh: giua
 san_pham:
   - Notebook
 da_may: 2.000 sổ
-noi_bat: false
 tieu_de_bai: Sổ tay
-ngay_tao: 2026-10-01T08:06
 an: false
-thu_tu: 7
+ngay_tao: 2026-10-01T08:06
+noi_bat: false
 ---

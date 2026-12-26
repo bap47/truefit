@@ -1,5 +1,5 @@
 ---
-thu_tu: 14
+thu_tu: 5
 title: JBL
 logo: /assets/uploads/logo-jbl.png
 thu_vien:

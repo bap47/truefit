@@ -1,4 +1,5 @@
 ---
+thu_tu: 10
 title: JBL
 logo: /assets/uploads/logo-jbl.png
 thu_vien:
@@ -9,9 +10,8 @@ can_anh: giua
 san_pham:
   - Bình giữ nhiệt
 da_may: 4.000 bình giữ nhiệt
-noi_bat: false
 tieu_de_bai: Bình giữ nhiệt
-ngay_tao: 2026-10-01T08:07
 an: false
-thu_tu: 8
+ngay_tao: 2026-10-01T08:07
+noi_bat: false
 ---
