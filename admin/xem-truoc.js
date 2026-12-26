@@ -5,6 +5,7 @@
   if (!window.CMS || !window.h || !window.createClass) return;
   var h = window.h, CMS = window.CMS;
   var GOC = location.origin.indexOf('truefituniform') > -1 ? location.origin : 'https://truefituniform.shop';
+  var VER = Date.now();
   var MAU = { sp_dong_phuc: '/san-pham/ao-polo/', sp_qua_tang: '/san-pham/notebook/', kh_dong_phuc: '/khach-hang/cao-phat/', kh_qua_tang: '/khach-hang/pgi/' };
   var kho = {};
 
@@ -45,7 +46,7 @@
   function q(doc, s) { var n = doc && doc.querySelector(s); return n ? tuyetDoi(n.cloneNode(true)) : ''; }
   var css = [
     h('link', { key: 'f', rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&display=swap' }),
-    h('link', { key: 'c', rel: 'stylesheet', href: GOC + '/assets/css/main.css' }),
+    h('link', { key: 'c', rel: 'stylesheet', href: GOC + '/assets/css/main.css'+Q+'v=' + VER }),
     h('style', { key: 's' }, 'body{background:#fff} .xt-tab{font:inherit;font-size:var(--fs-md);font-weight:700;text-transform:uppercase;background:none;border:0;padding:.25rem 0 .85rem;border-bottom:2px solid transparent;margin-bottom:-1px;color:var(--ink-soft);cursor:pointer} .xt-tab.on{color:var(--ink);border-bottom-color:var(--orange)} .xt-mo{color:#999;font-style:italic;margin:0}')
   ];
   function nutTab(ten, on, bam, ma) { return h('button', { key: ten, type: 'button', 'data-tab': ma || '', className: 'xt-tab' + (on ? ' on' : ''), onClick: bam }, ten); }
@@ -76,7 +77,7 @@
       var d0 = fr.contentDocument; d0.open();
       d0.write('<!doctype html><html lang="vi"><head><meta charset="utf-8"><base href="' + GOC + '/">' +
         '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&display=swap">' +
-        '<link rel="stylesheet" href="' + GOC + '/assets/css/main.css"><style>' + CSS_TRONG + '</style></head><body></body></html>');
+        '<link rel="stylesheet" href="' + GOC + '/assets/css/main.css'+Q+'v=' + VER + '"><style>' + CSS_TRONG + '</style></head><body></body></html>');
       d0.close();
       var W = fr.contentWindow;
       if (W.ResizeObserver) new W.ResizeObserver(function () { doCo(self); }).observe(fr.contentDocument.body);
@@ -103,8 +104,8 @@
   }
   function dauTrang(doc) { return html(q(doc, '.tf-top')); }
   function chanTrang(doc) { return html(q(doc, 'footer.tf-footer')); }
-  function anhChinh(props, list, title) {
-    return h('div', { className: 'tf-pd__media' },
+  function anhChinh(props, list, title, tile) {
+    return h('div', { className: 'tf-pd__media', 'data-tile': tile === '1-1' ? '1-1' : '4-3' },
       h('div', { className: 'tf-pd__main' }, list[0] ? h('img', { src: anh(props, list[0]), alt: title }) : h('span', { className: 'tf-pd__empty' })),
       list.length > 1 ? h('div', { className: 'tf-pd__thumbs' }, list.map(function (a, i) {
         return h('button', { key: i, type: 'button', className: i ? '' : 'is-on' }, h('img', { src: anh(props, a), alt: '' }));
@@ -157,7 +158,7 @@
         return khung(this, h('div', null, dauTrang(doc), h('main', null,
           h('section', { className: 'tf-section tf-pd tf-pd--sp' },
             h('div', { className: 'wrap tf-pd__top' },
-              anhChinh(p, thuVien, title),
+              anhChinh(p, thuVien, title, chu(lay(e, 'ti_le'))),
               h('div', { className: 'tf-pd__info' },
                 h('a', { className: 'tf-eyebrow' }, ten === 'sp_qua_tang' ? 'Quà tặng' : 'Đồng phục'),
                 h('h1', null, title || 'Tên sản phẩm'),
@@ -209,7 +210,7 @@
         return khung(this, h('div', null, dauTrang(doc), h('main', null,
           h('section', { className: 'tf-section tf-pd tf-pd--kh' },
             h('div', { className: 'wrap tf-pd__top' },
-              anhChinh(p, thuVien, title),
+              anhChinh(p, thuVien, title, chu(lay(e, 'ti_le'))),
               h('div', { className: 'tf-pd__info' },
                 h('a', { className: 'tf-eyebrow' }, quaTang ? 'Đối tác quà tặng' : 'Đối tác đồng phục'),
                 logo ? h('p', { className: 'tf-pd__logo' }, h('img', { src: anh(p, logo), alt: 'Logo ' + title })) : null,
