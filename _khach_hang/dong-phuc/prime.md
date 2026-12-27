@@ -16,7 +16,43 @@ san_pham:
 sp_lien_quan: []
 da_may: 100 áo khoác gió
 tieu_de_bai: ''
-tom_tat: ''
+tom_tat: "TrueFit đồng hành cùng Prime sản xuất 100 áo khoác gió đồng phục nhân viên. Mẫu áo mang tone xanh navy trầm, logo thêu vi tính ở ngực và tay áo, tạo vẻ lịch sự, chuyên nghiệp cho đội ngũ khi làm việc và di chuyển ngoài trời."
 an: false
 ngay_tao: 2026-12-09T18:27
 ---
+## 1. Prime và nhu cầu áo khoác đồng phục
+
+Prime cần một mẫu áo khoác vừa che chắn tốt khi di chuyển, vừa giữ được hình ảnh lịch sự, đồng bộ của thương hiệu. Áo phải nhẹ, dễ mặc khoác ngoài trong nhiều hoàn cảnh và có logo nổi bật để tăng khả năng nhận diện.
+
+Từ yêu cầu đó, TrueFit chọn kiểu áo khoác gió với gam màu tối, chi tiết tối giản và logo thêu bền đẹp.
+
+## 2. Thiết kế và thông tin sản xuất áo khoác Prime
+
+### 2.1. Kiểu dáng áo
+
+Áo khoác gió có dây kéo chạy dọc thân, dễ mặc và cởi nhanh. Kiểu dáng gọn gàng, phù hợp mặc khoác ngoài đồng phục hằng ngày.
+
+### 2.2. Chất liệu vải và màu sắc
+
+Áo được may từ vải micro nhẹ, cản gió tốt, thuận tiện khi di chuyển ngoài trời.
+
+Về màu sắc, áo khoác nổi bật với gam màu xanh navy trầm, lịch sự và chuyên nghiệp. Dây kéo màu đen cùng tông tối giúp tổng thể liền mạch, gọn gàng.
+
+### 2.3. Logo và yêu cầu thương hiệu
+
+Logo thương hiệu được thêu vi tính ở ngực trái và tay áo, tăng khả năng nhận diện khi mặc. Màu áo và màu chỉ thêu được làm đúng theo màu thương hiệu của Prime.
+
+## 3. Hình ảnh thực tế áo khoác đồng phục Prime
+
+Hình ảnh thực tế mẫu áo khoác gió TrueFit sản xuất cho Prime được cập nhật trong thư viện ảnh ở đầu trang.
+
+## 4. TrueFit – xưởng may đồng phục và sản xuất quà tặng theo yêu cầu
+
+TrueFit nhận may đồng phục và sản xuất quà tặng theo yêu cầu, tư vấn kiểu dáng, chất liệu và màu sắc phù hợp với môi trường làm việc và hình ảnh thương hiệu của từng khách hàng.
+
+## Tổng kết
+
+Mẫu áo khoác gió xanh navy thêu logo giúp đội ngũ Prime luôn chỉn chu, đồng bộ khi làm việc. Để được tư vấn đồng phục, khách hàng vui lòng liên hệ TrueFit:
+
+- Hotline/Zalo: 0909 914 059
+- Website: truefituniform.shop

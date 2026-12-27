@@ -15,4 +15,41 @@ noi_bat: true
 ngay_tao: 2026-10-01T08:12
 an: false
 thu_tu: 1
+tom_tat: "Đồng hành cùng Công ty TNHH Cao Phát, TrueFit triển khai đơn áo thun cổ trụ đồng phục nhân viên với số lượng 1.000 áo mỗi năm. Dự án là dịp để TrueFit thể hiện khả năng giữ chất lượng đồng đều qua nhiều đợt may, giúp hình ảnh đội ngũ Cao Phát luôn thống nhất và chỉn chu."
 ---
+## 1. Công ty TNHH Cao Phát và nhu cầu đồng phục nhân viên
+
+Với đơn đặt hàng định kỳ 1.000 áo mỗi năm, Cao Phát cần một mẫu đồng phục bền, dễ mặc hằng ngày và giữ được màu sắc qua nhiều lần giặt. Bên cạnh đó, các đợt may sau phải khớp hoàn toàn với đợt trước về màu vải, bo dệt và logo, để nhân viên mới và cũ mặc lên vẫn đồng bộ.
+
+Đây cũng là bài toán TrueFit đặt ra khi triển khai dự án: chọn chất liệu ổn định, chuẩn hóa thông số và làm đúng màu thương hiệu ngay từ đợt đầu tiên.
+
+## 2. Thiết kế và thông tin sản xuất áo đồng phục Cao Phát
+
+### 2.1. Kiểu dáng áo
+
+Mẫu đồng phục là áo thun cổ trụ, kiểu dáng lịch sự nhưng vẫn thoải mái khi vận động. Cổ và tay áo sử dụng bo dệt, giúp phần cổ đứng form và tay áo gọn gàng sau thời gian dài sử dụng.
+
+### 2.2. Chất liệu vải và màu sắc
+
+Áo được may từ vải Polyester bền màu, ít nhăn và thoáng mát khi mặc cả ngày.
+
+Về màu sắc, áo sử dụng gam màu xám chì trung tính, mạnh mẽ và dễ mặc trong môi trường làm việc. Điểm nhấn nằm ở bo dệt cổ và tay cùng tông xám chì, điểm xuyết 2 sọc cam tạo sự tương phản nổi bật. Nút áo cùng màu vải giữ tổng thể đồng bộ, gọn gàng.
+
+### 2.3. Logo và yêu cầu thương hiệu
+
+Logo thương hiệu được thêu vi tính ngay vị trí ngực trái, đường thêu sắc nét và bền màu. Toàn bộ màu vải, màu sọc bo và màu chỉ thêu được làm đúng theo màu thương hiệu của Cao Phát.
+
+## 3. Hình ảnh thực tế áo đồng phục Cao Phát
+
+Hình ảnh thực tế mẫu áo thun cổ trụ TrueFit sản xuất cho Công ty TNHH Cao Phát được cập nhật trong thư viện ảnh ở đầu trang.
+
+## 4. TrueFit – xưởng may đồng phục và sản xuất quà tặng theo yêu cầu
+
+TrueFit nhận may đồng phục và sản xuất quà tặng theo yêu cầu, tư vấn kiểu dáng, chất liệu và màu sắc phù hợp với môi trường làm việc và hình ảnh thương hiệu của từng khách hàng.
+
+## Tổng kết
+
+Mẫu áo thun cổ trụ xám chì phối sọc cam giúp đội ngũ Cao Phát có diện mạo chuyên nghiệp, đồng bộ qua từng năm. Để được tư vấn đồng phục doanh nghiệp, khách hàng vui lòng liên hệ TrueFit:
+
+- Hotline/Zalo: 0909 914 059
+- Website: truefituniform.shop
