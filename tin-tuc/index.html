@@ -3,12 +3,42 @@ layout: default
 title: Tin tức
 mo_ta: Tin tức và kinh nghiệm chọn đồng phục, quà tặng doanh nghiệp từ TrueFit – chất liệu vải, cách in thêu logo, cách bảo quản và các dự án mới.
 ---
+{% assign chu_de = "dong-phuc:Đồng phục|qua-tang:Quà tặng|su-kien:Sự kiện|kinh-nghiem:Kinh nghiệm" | split: "|" %}
 <section class="tf-section">
   <div class="wrap">
     <h1 class="tf-title rise">Tin tức</h1>
+    {% if site.posts.size > 0 %}
+    <div class="tf-switch tf-nfilter rise" style="--d:.1s" role="group" aria-label="Chủ đề tin tức">
+      <button type="button" aria-pressed="true" data-cd="">Tất cả</button>
+      {% for cd in chu_de %}{% assign p = cd | split: ":" %}{% assign co = site.posts | where: "chu_de", p[0] %}{% if co.size > 0 %}
+      <button type="button" aria-pressed="false" data-cd="{{ p[0] }}">{{ p[1] }}</button>{% endif %}{% endfor %}
+    </div>
+    {% endif %}
+    <p class="tf-empty" hidden>Chưa có bài trong chủ đề này.</p>
     <div class="tf-news">
       {% for post in site.posts %}{% include post-card.html post=post %}{% endfor %}
     </div>
     {% if site.posts.size == 0 %}<p class="tf-lead">Chưa có bài viết.</p>{% endif %}
   </div>
 </section>
+<style>.tf-news .tf-post[hidden]{display:none}</style>
+<script>
+(function () {
+  var bar = document.querySelector('.tf-nfilter');
+  if (!bar) return;
+  var cards = [].slice.call(document.querySelectorAll('.tf-news .tf-post'));
+  var empty = document.querySelector('.tf-empty');
+  var ok = [].map.call(bar.querySelectorAll('button'), function (b) { return b.dataset.cd; });
+  function chon(cd, ghi) {
+    if (ok.indexOf(cd) < 0) cd = '';
+    var n = 0;
+    bar.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.cd === cd); });
+    cards.forEach(function (c) { c.hidden = !!cd && c.dataset.cd !== cd; c.classList.add('is-in'); if (!c.hidden) n++; });
+    if (empty) empty.hidden = n > 0;
+    if (ghi) history.replaceState(null, '', cd ? '#' + cd : location.pathname);
+  }
+  bar.addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) chon(b.dataset.cd, true); });
+  window.addEventListener('hashchange', function () { chon(location.hash.slice(1)); });
+  chon(location.hash.slice(1));
+})();
+</script>
