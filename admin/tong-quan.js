@@ -12,6 +12,8 @@
     kh_qua_tang: { thu_muc: '_khach_hang/qua-tang', ten: 'Đối tác quà tặng', loai: 'kh' }
   };
   var duLieu = null, dangTai = null, luc = 0;
+  var BAO_CAO = 'https://datastudio.google.com/reporting/03fb7699-6a6d-4e55-a1e7-a50b72b9e171/page/vN6FG';
+  var BAO_CAO_NHUNG = 'https://datastudio.google.com/embed/reporting/03fb7699-6a6d-4e55-a1e7-a50b72b9e171/page/vN6FG';
 
   function token() {
     try { return (JSON.parse(localStorage.getItem('sveltia-cms.user') || '{}') || {}).token || ''; } catch (e) { return ''; }
@@ -156,7 +158,13 @@
       '<div class="tq-hai"><section class="tq-o tq-viec"><h2>Việc cần làm <span>' + viec.length + '</span></h2>' + nhomChip + '<div class="tq-chips"><span class="tq-lbl">Còn thiếu</span>' + chip + '</div>' + bang +
       '<p class="tq-ghi"><b>Tab mô tả</b> = Điểm nổi bật / Phù hợp với / Bài mô tả sản phẩm · <b>Bài mô tả</b> = bài viết của dự án · <b>Ít ảnh</b> = dưới 2 ảnh.</p></section>' +
       '<div class="tq-cot"><section class="tq-o"><h2>Thay đổi gần đây</h2>' + cmHtml + '</section>' +
-      '<section class="tq-o"><h2>Đang ẩn khỏi web <span>' + dsAn.length + '</span></h2>' + anHtml + '</section></div></div></div>';
+      '<section class="tq-o"><h2>Đang ẩn khỏi web <span>' + dsAn.length + '</span></h2>' + anHtml + '</section></div></div>' +
+      '<section class="tq-o tq-so"><h2>Số liệu Google <span>Search Console + Analytics</span></h2>' +
+      '<p class="tq-ghi">Cần đăng nhập Google bằng tài khoản truefit.hello trên trình duyệt này. Số liệu Google chậm khoảng 2 ngày. ' +
+      '<a href="' + BAO_CAO + '" target="_blank" rel="noopener">Mở báo cáo đầy đủ ↗</a></p>' +
+      '<div class="tq-khung"><iframe src="' + BAO_CAO_NHUNG + '" title="Số liệu Google" loading="lazy" allowfullscreen ' +
+      'sandbox="allow-storage-access-by-user-activation allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"></iframe></div></section>' +
+      '</div>';
   }
   var duLieuCm = [];
   function moTongQuan(epTai) {
@@ -256,6 +264,7 @@
     '.tq-the small{font-size:12px;color:#d2691e}.tq-the small.ok,.tq-mo{color:light-dark(#3a7d2c,#8fd17e)}' +
     '.tq-thanh{height:6px;border-radius:99px;background:light-dark(#eef0f3,#2e2f34);overflow:hidden;margin:8px 0 2px}.tq-thanh.to{height:8px}.tq-thanh i{display:block;height:100%;background:#ef7d22;border-radius:99px}' +
     '.tq-hai{display:grid;grid-template-columns:1fr 340px;gap:16px;align-items:start}.tq-cot{display:flex;flex-direction:column;gap:16px}' +
+    '.tq-so{margin-top:16px}.tq-khung{position:relative;width:100%;aspect-ratio:1200/1400;border-radius:12px;overflow:hidden}.tq-khung iframe{position:absolute;inset:0;width:100%;height:100%;border:0}' +
     '.tq-o{padding:18px 20px}.tq-o h2{margin:0 0 12px;font-size:16px}.tq-o h2 span{font-weight:500;color:#d2691e;margin-left:4px}' +
     '.tq-chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}.tq-chip{border:1px solid light-dark(#dcdfe4,#3a3b40);background:none;border-radius:999px;padding:5px 11px;font:inherit;font-size:12px;color:inherit;cursor:pointer}' +
     '.tq-lbl{align-self:center;font-size:12px;color:light-dark(#888,#999);min-width:62px}.tq-nhom{margin-bottom:6px}' +
