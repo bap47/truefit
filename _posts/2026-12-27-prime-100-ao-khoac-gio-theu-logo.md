@@ -1,6 +1,7 @@
 ---
 title: "Prime trang bị 100 áo khoác gió thêu logo cho đội ngũ"
-date: 2026-12-27 18:55:00 +0700
+chu_de: dong-phuc
+date: 2026-12-16 19:00:00 +0700
 anh: /assets/uploads/kh-prime-1.jpg
 mo_ta: "Prime vừa trang bị cho đội ngũ 100 áo khoác gió đồng phục do TrueFit sản xuất. Áo màu xanh navy, vải micro nhẹ, logo thêu vi tính ở ngực và tay áo."
 ---

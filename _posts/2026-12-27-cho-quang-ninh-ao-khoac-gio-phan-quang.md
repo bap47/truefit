@@ -1,6 +1,7 @@
 ---
 title: "Chợ Quảng Ninh khoác áo mới: 100 áo khoác gió có dải phản quang"
-date: 2026-12-27 20:58:00 +0700
+chu_de: dong-phuc
+date: 2026-11-11 19:00:00 +0700
 anh: /assets/uploads/kh-cho-quang-ninh-1.png
 mo_ta: "Đội ngũ Chợ Quảng Ninh vừa nhận 100 áo khoác gió đồng phục mới do TrueFit sản xuất. Áo dùng vải micro cản gió, lót đen và dải phản quang, giúp nhân viên được che chắn và dễ nhận diện cả khi làm việc lúc thiếu sáng."
 ---

@@ -1,6 +1,7 @@
 ---
 title: "JBL Fest 2026: 2.000 khăn bandana cho ngày hội âm nhạc"
-date: 2026-12-27 16:50:00 +0700
+chu_de: su-kien
+date: 2026-12-09 19:00:00 +0700
 anh: /assets/uploads/kh-jbl-khan-bandana-2-1.jpg
 mo_ta: "Ngày 05/12/2026, JBL Fest 2026 diễn ra tại Cung Thể thao Quần Ngựa (Hà Nội) với chủ đề «80 Năm Ngân Vang Âm Sắc». TrueFit góp mặt với 2.000 khăn bandana nền đen họa tiết cam – trắng."
 ---

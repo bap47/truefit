@@ -1,6 +1,7 @@
 ---
 title: "JBL Fest 2025: TrueFit hoàn thiện 500 khăn bandana chỉ trong 3 ngày"
-date: 2026-12-27 15:49:00 +0700
+chu_de: su-kien
+date: 2026-10-25 19:00:00 +0700
 anh: /assets/uploads/kh-jbl-khan-bandana-1.png
 mo_ta: "Tối 8/11/2025, JBL Fest 2025 – mùa đầu tiên của ngày hội âm nhạc JBL – đón hơn 11.000 khán giả tại Công viên Bờ sông Sài Gòn, TP HCM. Ngay trước sự kiện, TrueFit nhận đơn 500 khăn bandana và bàn giao chỉ sau 3 ngày."
 ---

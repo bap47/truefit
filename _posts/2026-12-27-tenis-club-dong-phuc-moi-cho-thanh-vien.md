@@ -1,6 +1,7 @@
 ---
 title: "Tenis Club ra mắt đồng phục mới cho thành viên câu lạc bộ"
-date: 2026-12-27 18:54:00 +0700
+chu_de: dong-phuc
+date: 2026-05-29 19:00:00 +0700
 anh: /assets/uploads/kh-tenis-club-1.png
 mo_ta: "Thành viên Tenis Club đã có bộ đồng phục mới: 50 áo thun cổ trụ màu kem phối xanh rêu do TrueFit sản xuất, mang tinh thần thanh lịch của môn tennis."
 ---

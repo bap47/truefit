@@ -1,6 +1,7 @@
 ---
 title: "Cao Phát duy trì 1.000 áo đồng phục mỗi năm cùng TrueFit"
-date: 2026-12-27 20:59:00 +0700
+chu_de: dong-phuc
+date: 2026-10-09 19:00:00 +0700
 anh: /assets/uploads/kh-cao-phat-1.png
 mo_ta: "Mỗi năm, Công ty TNHH Cao Phát cùng TrueFit may 1.000 áo thun cổ trụ đồng phục cho đội ngũ nhân viên. Mẫu áo xám chì phối sọc cam được giữ đồng bộ qua từng đợt may, trở thành hình ảnh quen thuộc của Cao Phát."
 ---

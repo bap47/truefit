@@ -1,6 +1,7 @@
 ---
 title: "JBL Fest 2026: bộ 4 pin cài áo phiên bản sự kiện"
-date: 2026-12-27 15:48:00 +0700
+chu_de: su-kien
+date: 2026-12-18 19:00:00 +0700
 anh: /assets/uploads/kh-jbl-pin-canh-buom-1.png
 mo_ta: "Mừng 80 năm JBL, JBL Fest 2026 có thêm một món quà nhỏ để người tham gia mang về: bộ 4 pin cài áo tráng men do TrueFit triển khai, 2.000 bộ."
 ---

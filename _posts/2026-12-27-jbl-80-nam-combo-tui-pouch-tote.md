@@ -1,6 +1,7 @@
 ---
 title: "Mừng JBL 80 năm: 5.000 combo túi pouch và túi tote quà tặng"
-date: 2026-12-27 16:51:00 +0700
+chu_de: qua-tang
+date: 2026-11-01 19:00:00 +0700
 anh: /assets/uploads/kh-jbl-combo-pouch-tote-1.png
 mo_ta: "Nhân dịp JBL kỷ niệm 80 năm, TrueFit sản xuất 5.000 combo quà tặng khách hàng gồm túi pouch vải lông xanh và túi tote đỏ cam in thông điệp 80 Years Powering Voices."
 ---

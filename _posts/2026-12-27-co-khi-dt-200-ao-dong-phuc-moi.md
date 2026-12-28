@@ -1,6 +1,7 @@
 ---
 title: "Cơ khí D&T đưa vào sử dụng 200 áo đồng phục mới"
-date: 2026-12-27 19:57:00 +0700
+chu_de: dong-phuc
+date: 2026-06-15 19:00:00 +0700
 anh: /assets/uploads/kh-co-khi-dt-1.png
 mo_ta: "Công ty TNHH Cơ khí Thương mại D&T vừa đưa vào sử dụng 200 áo thun cổ trụ đồng phục do TrueFit sản xuất. Mẫu áo xám ghi viền đỏ nâu, in logo trước và sau, phù hợp mặc hằng ngày ở cả xưởng lẫn văn phòng."
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Hausland làm mới hình ảnh đội ngũ với áo tay raglan trắng – navy – cam"
-date: 2026-12-27 19:56:00 +0700
+chu_de: dong-phuc
+date: 2026-08-06 19:00:00 +0700
 anh: /assets/uploads/kh-hausland-1.png
 mo_ta: "Hausland vừa làm mới hình ảnh đội ngũ bằng 70 áo thun cổ tròn tay raglan do TrueFit sản xuất. Thiết kế dùng chính màu thương hiệu navy và cam làm điểm nhấn, giúp nhân viên nổi bật khi gặp khách hàng."
 ---

@@ -1,6 +1,7 @@
 ---
 title: "PGI tặng nhân viên 500 khăn bandana đỏ in hình nội bộ"
-date: 2026-12-27 13:45:00 +0700
+chu_de: qua-tang
+date: 2026-07-16 19:00:00 +0700
 anh: /assets/uploads/kh-pgi-1.png
 mo_ta: "PGI vừa gửi tới nhân viên 500 khăn bandana nền đỏ in hình vẽ và câu chữ nội bộ, do TrueFit sản xuất. Món quà vui, trẻ trung và dùng được hằng ngày."
 ---

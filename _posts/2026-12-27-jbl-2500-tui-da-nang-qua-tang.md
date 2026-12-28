@@ -1,6 +1,7 @@
 ---
 title: "TrueFit bàn giao 2.500 túi đa năng quà tặng khách hàng cho JBL"
-date: 2026-12-27 12:43:00 +0700
+chu_de: qua-tang
+date: 2026-12-08 19:00:00 +0700
 anh: /assets/uploads/kh-jbl-tui-da-nang-3.webp
 mo_ta: "TrueFit vừa bàn giao cho JBL 2.500 túi đa năng làm quà tặng khách hàng. Túi đen tối giản, điểm nhấn cam ở dây kéo và lót trong, sản xuất tại Việt Nam."
 ---

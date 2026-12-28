@@ -1,6 +1,7 @@
 ---
 title: "Từ JBL Fest 2025 đến tay khách hàng: 5.000 mini bag JBL"
-date: 2026-12-27 14:46:00 +0700
+chu_de: su-kien
+date: 2026-03-06 15:00:00 +0700
 anh: /assets/uploads/kh-jbl-1.png
 mo_ta: "Chiếc mini bag đen quai đỏ gạch xuất hiện lần đầu tại JBL Fest 2025, mùa đầu tiên của ngày hội âm nhạc JBL tại TP HCM. Sau sự kiện, JBL tiếp tục dùng 5.000 chiếc túi do TrueFit sản xuất làm quà tặng khách hàng."
 ---

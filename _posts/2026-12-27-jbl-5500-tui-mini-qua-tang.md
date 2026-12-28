@@ -1,6 +1,7 @@
 ---
 title: "5.500 túi mini đen – cam: quà tặng khách hàng mới của JBL"
-date: 2026-12-27 14:47:00 +0700
+chu_de: qua-tang
+date: 2026-12-14 19:00:00 +0700
 anh: /assets/uploads/kh-jbl-tui-mini-1.png
 mo_ta: "JBL vừa có thêm món quà tặng khách hàng: 5.500 túi mini 2 ngăn phối đen – cam do TrueFit sản xuất tại Việt Nam, kèm móc khóa để treo lên balo hay chìa khóa."
 ---

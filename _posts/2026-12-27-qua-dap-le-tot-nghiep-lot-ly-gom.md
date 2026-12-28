@@ -1,6 +1,7 @@
 ---
 title: "Quà đáp lễ tốt nghiệp: 50 lót ly gốm in hình minh họa"
-date: 2026-12-27 13:44:00 +0700
+chu_de: qua-tang
+date: 2026-08-17 19:00:00 +0700
 anh: /assets/uploads/kh-qua-dap-le-tot-nghiep-1.png
 mo_ta: "Một món quà đáp lễ tốt nghiệp nhỏ xinh: 50 lót ly gốm in UV hình minh họa riêng, do TrueFit thực hiện để tặng bạn bè và người thân trong ngày tốt nghiệp."
 ---
