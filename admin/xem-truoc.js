@@ -98,7 +98,9 @@
     var che = self.state.che || 'pc', rong = che === 'pc' ? 1280 : 390;
     var chua = (vo.parentNode && vo.parentNode.clientWidth) || rong;
     var tl = Math.min(1, chua / rong);
-    var cao = fr.contentDocument.documentElement.scrollHeight || 800;
+    // Đo chiều cao thật của nội dung (body), không dùng scrollHeight của trang vì nó không bao giờ nhỏ lại -> dư mảng trắng cuối trang.
+    var b = fr.contentDocument.body;
+    var cao = (b && Math.ceil(b.getBoundingClientRect().height)) || 800;
     fr.style.height = cao + 'px'; fr.style.transform = 'scale(' + tl + ')';
     vo.style.width = Math.round(rong * tl) + 'px'; vo.style.height = Math.ceil(cao * tl) + 'px';
   }
