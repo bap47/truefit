@@ -1,7 +1,7 @@
-{% assign post = include.post %}
-<a class="tf-post reveal" href="{{ post.url | relative_url }}">
+{% assign post = include.post %}{% case post.chu_de %}{% when "dong-phuc" %}{% assign ten_cd = "Đồng phục" %}{% when "qua-tang" %}{% assign ten_cd = "Quà tặng" %}{% when "su-kien" %}{% assign ten_cd = "Sự kiện" %}{% when "kinh-nghiem" %}{% assign ten_cd = "Kinh nghiệm" %}{% else %}{% assign ten_cd = "" %}{% endcase %}
+<a class="tf-post reveal" href="{{ post.url | relative_url }}"{% if post.chu_de %} data-cd="{{ post.chu_de }}"{% endif %}>
   {% if post.anh %}<span class="tf-post__img"><img src="{{ post.anh | prepend: site.baseurl }}" alt="{{ post.title | escape }}" loading="lazy"></span>{% endif %}
-  <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%d/%m/%Y" }}</time>
+  <time datetime="{{ post.date | date_to_xmlschema }}">{% if ten_cd != "" %}{{ ten_cd }} · {% endif %}{{ post.date | date: "%d/%m/%Y" }}</time>
   <strong>{{ post.title }}</strong>
   <span>{{ post.mo_ta | default: post.excerpt | strip_html | truncatewords: 24 }}</span>
 </a>
