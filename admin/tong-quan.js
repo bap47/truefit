@@ -12,8 +12,8 @@
     kh_qua_tang: { thu_muc: '_khach_hang/qua-tang', ten: 'Đối tác quà tặng', loai: 'kh' }
   };
   var duLieu = null, dangTai = null, luc = 0;
-  var BAO_CAO = 'https://datastudio.google.com/reporting/03fb7699-6a6d-4e55-a1e7-a50b72b9e171/page/vN6FG';
-  var BAO_CAO_NHUNG = 'https://datastudio.google.com/embed/reporting/03fb7699-6a6d-4e55-a1e7-a50b72b9e171/page/vN6FG';
+  var BAO_CAO = 'https://datastudio.google.com/u/2/reporting/03fb7699-6a6d-4e55-a1e7-a50b72b9e171/page/vN6FG';
+  var BAO_CAO_NHUNG = 'https://datastudio.google.com/embed/u/2/reporting/03fb7699-6a6d-4e55-a1e7-a50b72b9e171/page/vN6FG';
 
   function token() {
     try { return (JSON.parse(localStorage.getItem('sveltia-cms.user') || '{}') || {}).token || ''; } catch (e) { return ''; }
@@ -166,7 +166,7 @@
     return '<div class="tq-trang tq-trang-so">' +
       '<header class="tq-dau"><div><h1>Số liệu website</h1><p>Search Console + Google Analytics · số liệu Google chậm khoảng 2 ngày</p></div>' +
       '<div class="tq-nuts"><a class="tq-btn" href="' + BAO_CAO + '" target="_blank" rel="noopener">Mở báo cáo đầy đủ ↗</a><button type="button" class="tq-btn tq-chinh" data-dong>Đóng</button></div></header>' +
-      '<p class="tq-ghi">Báo cáo thuộc tài khoản Google truefit.hello. Nếu khung báo «Không thể truy cập», chị chia sẻ báo cáo cho Gmail đang đăng nhập trên trình duyệt này (quyền Viewer) hoặc bấm «Chuyển đổi tài khoản» trong khung.</p>' +
+      '<p class="tq-ghi">Báo cáo tự mở bằng tài khoản Google truefit.hello. Nếu khung báo «Không thể truy cập», chị đăng nhập lại truefit.hello trên trình duyệt này.</p>' +
       '<div class="tq-khung"><iframe src="' + BAO_CAO_NHUNG + '" title="Số liệu website" allowfullscreen ' +
       'sandbox="allow-storage-access-by-user-activation allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"></iframe></div></div>';
   }
