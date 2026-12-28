@@ -1,6 +1,7 @@
 # Tự đặt tên ảnh mới tải lên qua /admin cho đúng với mục đang dùng ảnh.
 #   Dự án (_khach_hang/.../<slug>.md):  kh-<slug>-<số>.<đuôi>   · logo: logo-<slug>.<đuôi>
 #   Sản phẩm (_san_pham/.../<slug>.md): sp-<slug>-<số>.<đuôi>
+#   Tin tức  (_posts/<ngày>-<slug>.md): tt-<slug>-<số>.<đuôi>
 # Ảnh đã đúng tên, hoặc chưa được bài nào dùng, thì giữ nguyên.
 # Đổi tên xong thì sửa luôn mọi đường dẫn /assets/uploads/<tên cũ> trong nội dung web.
 import os, re, subprocess
@@ -8,7 +9,7 @@ from urllib.parse import quote
 
 UP = 'assets/uploads'
 DUOI = ('.md', '.yml', '.yaml', '.html', '.json', '.js', '.css', '.txt', '.xml')
-NHOM = [('_khach_hang', 'kh'), ('_san_pham', 'sp')]
+NHOM = [('_khach_hang', 'kh'), ('_san_pham', 'sp'), ('_posts', 'tt')]
 
 
 def git(*a):
@@ -56,7 +57,7 @@ for thu_muc, tien_to in NHOM:
                 continue
             duong = os.path.join(goc_dir, f)
             s = open(duong, encoding='utf-8').read()
-            slug = f[:-3]
+            slug = re.sub(r'^\d{4}-\d{2}-\d{2}-', '', f[:-3])
             for ten in moi_them:
                 i = ten_trong(s, ten)
                 if i < 0:
