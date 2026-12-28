@@ -2,35 +2,23 @@
 title: "JBL Fest 2025: TrueFit hoàn thiện 500 khăn bandana chỉ trong 3 ngày"
 date: 2026-12-27 15:49:00 +0700
 anh: /assets/uploads/kh-jbl-khan-bandana-1.png
-mo_ta: "Trước thềm JBL Fest 2025, TrueFit đã sản xuất và bàn giao 500 khăn bandana đỏ cam cho JBL chỉ trong 3 ngày, kịp phát cho người tham dự sự kiện."
+mo_ta: "Tối 8/11/2025, JBL Fest 2025 – mùa đầu tiên của ngày hội âm nhạc JBL – đón hơn 11.000 khán giả tại Công viên Bờ sông Sài Gòn, TP HCM. Ngay trước sự kiện, TrueFit nhận đơn 500 khăn bandana và bàn giao chỉ sau 3 ngày."
 ---
-Trước thềm JBL Fest 2025, TrueFit đã sản xuất và bàn giao 500 khăn bandana đỏ cam cho JBL chỉ trong 3 ngày, kịp phát cho người tham dự sự kiện.
+Tối 8/11/2025, JBL Fest 2025 – mùa đầu tiên của ngày hội âm nhạc JBL – đón hơn 11.000 khán giả tại Công viên Bờ sông Sài Gòn, TP HCM. Ngay trước sự kiện, TrueFit nhận đơn 500 khăn bandana và bàn giao chỉ sau 3 ngày.
 
-## 1. JBL Fest 2025 và yêu cầu tiến độ gấp
+JBL Fest ra mắt mùa đầu tiên tối 8/11/2025 tại Công viên Bờ sông Sài Gòn với hơn 11.000 khán giả. Sân khấu dùng toàn bộ loa JBL chuyên dụng cho biểu diễn ngoài trời, cùng các tiết mục của Quang Hùng MasterD, (S)Trong Trọng Hiếu, Pháp Kiều, Mỹ Mỹ, Liu Grace và Minh Lai.
 
-Với các sự kiện quy mô lớn như JBL Fest 2025, thời gian chuẩn bị phụ kiện thường rất ngắn. JBL cần 500 khăn bandana đúng thiết kế, đúng màu và kịp bàn giao trước ngày diễn ra sự kiện.
+## Đơn gấp trước ngày khai màn
 
-Bài toán của TrueFit là rút ngắn thời gian sản xuất mà không đánh đổi chất lượng in và đường may. Toàn bộ 500 khăn được hoàn thiện và bàn giao trong 3 ngày.
+Phụ kiện sự kiện thường được chốt rất sát ngày. Với JBL Fest 2025, JBL cần 500 khăn bandana đúng thiết kế, đúng màu và có mặt trước giờ mở cửa.
 
-## 2. Thiết kế và thông tin sản xuất khăn bandana
+TrueFit nhận bài toán đó và rút thời gian sản xuất xuống còn 3 ngày, từ in vải, cắt, may viền đến đóng gói, mà vẫn giữ màu in và đường may đạt yêu cầu.
 
-### 2.1. Kiểu dáng và kích thước
+## Chiếc khăn đỏ cam của mùa đầu tiên
 
-Khăn bandana vuông kích thước 60 × 60 cm, mép khăn được may vắt sổ gọn gàng.
+Khăn vuông 60 × 60 cm, vải lụa bóng latin, nền đỏ cam với viền họa tiết ô cờ đỏ đậm và họa tiết trắng kem, xanh nhạt. Logo JBL được in chuyển nhiệt trên mặt khăn.
 
-### 2.2. Chất liệu và màu sắc
-
-Khăn may từ vải lụa bóng latin mềm mịn, nhẹ và lên màu in tươi.
-
-Về màu sắc, khăn sử dụng nền màu đỏ cam rực rỡ, viền họa tiết ô cờ đỏ đậm tạo khung cho tổng thể. Họa tiết in màu trắng kem và xanh nhạt điểm xuyết trên nền đỏ, tạo cảm giác vui tươi.
-
-### 2.3. Logo và yêu cầu thương hiệu
-
-Logo JBL được in chuyển nhiệt trên mặt khăn, hình in sắc nét. Màu nền và họa tiết được làm đúng theo thiết kế nhận diện của JBL Fest 2025.
-
-## 3. Hình ảnh thực tế khăn bandana JBL Fest 2025
-
-Dưới đây là hình ảnh thực tế khăn bandana TrueFit sản xuất cho JBL Fest 2025:
+Xem thông số chi tiết tại trang dự án [Khăn bandana JBL Fest 2025](/khach-hang/jbl-khan-bandana/).
 
 ![JBL Fest 2025: TrueFit hoàn thiện 500 khăn bandana chỉ trong 3 ngày – ảnh 1](/assets/uploads/kh-jbl-khan-bandana-1.png)
 
@@ -40,13 +28,9 @@ Dưới đây là hình ảnh thực tế khăn bandana TrueFit sản xuất cho
 
 ![JBL Fest 2025: TrueFit hoàn thiện 500 khăn bandana chỉ trong 3 ngày – ảnh 4](/assets/uploads/kh-jbl-khan-bandana-4.png)
 
-## 4. TrueFit – xưởng may đồng phục và sản xuất quà tặng theo yêu cầu
-
-TrueFit sản xuất quà tặng doanh nghiệp và may đồng phục theo yêu cầu, tư vấn kiểu dáng, chất liệu và cách thể hiện logo phù hợp với mục đích tặng và hình ảnh của từng khách hàng.
-
 ## Tổng kết
 
-500 khăn bandana đỏ cam được bàn giao trong 3 ngày cho thấy TrueFit có thể đáp ứng tiến độ gấp của sự kiện mà vẫn giữ chất lượng. Để được tư vấn quà tặng sự kiện, khách hàng vui lòng liên hệ TrueFit:
+Đơn khăn 3 ngày năm 2025 mở đầu cho chặng đồng hành tiếp theo: năm 2026, TrueFit tiếp tục làm 2.000 khăn bandana cho JBL Fest. Doanh nghiệp có đơn gấp cho sự kiện có thể liên hệ TrueFit:
 
 - Hotline/Zalo: 0909 914 059
 - Website: truefituniform.shop

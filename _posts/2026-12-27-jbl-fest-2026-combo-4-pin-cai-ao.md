@@ -2,35 +2,29 @@
 title: "JBL Fest 2026: bộ 4 pin cài áo phiên bản sự kiện"
 date: 2026-12-27 15:48:00 +0700
 anh: /assets/uploads/kh-jbl-pin-canh-buom-1.png
-mo_ta: "TrueFit triển khai 2.000 bộ combo 4 pin cài áo tráng men cho JBL Fest 2026. Món phụ kiện nhỏ gọn để cài lên áo, balo và sưu tầm sau sự kiện."
+mo_ta: "Mừng 80 năm JBL, JBL Fest 2026 có thêm một món quà nhỏ để người tham gia mang về: bộ 4 pin cài áo tráng men do TrueFit triển khai, 2.000 bộ."
 ---
-TrueFit triển khai 2.000 bộ combo 4 pin cài áo tráng men cho JBL Fest 2026. Món phụ kiện nhỏ gọn để cài lên áo, balo và sưu tầm sau sự kiện.
+Mừng 80 năm JBL, JBL Fest 2026 có thêm một món quà nhỏ để người tham gia mang về: bộ 4 pin cài áo tráng men do TrueFit triển khai, 2.000 bộ.
 
-## 1. JBL Fest 2026 và nhu cầu phụ kiện sưu tầm
+JBL Fest 2026 diễn ra ngày 05/12/2026 tại Cung Thể thao Quần Ngựa (Hà Nội). Hành trình trải nghiệm của sự kiện gồm 6 trạm, và người tham gia hoàn thành 4/6 mảnh ghép sẽ mở khóa quà độc quyền từ JBL.
 
-JBL cần một món quà nhỏ, dễ phát tại sự kiện nhưng đủ đặc biệt để người tham gia giữ lại sau chương trình. Bộ pin cài áo nhiều mẫu đáp ứng điều đó: vừa là phụ kiện thời trang, vừa là vật kỷ niệm sưu tầm.
+## Quà nhỏ để giữ lại sau sự kiện
 
-Yêu cầu của dự án là lên đúng màu từng chi tiết nhỏ của logo trên 4 mẫu pin, với số lượng 2.000 bộ.
+Một sự kiện kéo dài từ sáng đến đêm cần những món quà gọn, dễ mang theo và đủ đặc biệt để người nhận giữ lại. Pin cài áo đáp ứng cả ba: cài lên áo, balo hay túi xách ngay tại sự kiện, rồi trở thành vật sưu tầm sau đó.
 
-## 2. Thiết kế và thông tin sản xuất combo pin cài áo
+Bộ 4 mẫu khác nhau cũng khiến người nhận muốn có đủ cả bộ, giống tinh thần sưu tầm mảnh ghép của chính sự kiện.
 
-### 2.1. Kiểu dáng và kích thước
+## Bộ pin tại JBL Fest 2026
 
-Mỗi gói gồm 4 huy hiệu (4 mẫu) với chân cài cánh bướm, kích thước 2–4,5 cm tùy mẫu, dày 1,5 mm. Từng pin được đóng túi nilon riêng lẻ kèm card giấy C300.
+![JBL Fest 2026: bộ 4 pin cài áo phiên bản sự kiện tại sự kiện – ảnh 1](/assets/uploads/kh-jbl-quat-3.jpg)
 
-### 2.2. Chất liệu và màu sắc
+![JBL Fest 2026: bộ 4 pin cài áo phiên bản sự kiện tại sự kiện – ảnh 2](/assets/uploads/kh-jbl-quat-4.jpg)
 
-Pin làm từ hợp kim kẽm, tráng men và đổ màu, đường viền kim loại sắc nét giúp từng mảng màu nổi bật.
+## TrueFit triển khai bộ pin thế nào
 
-Về màu sắc, bộ 4 pin được lên màu theo đúng bộ nhận diện thương hiệu. Pin được gắn trên card nền xanh lá họa tiết ô cờ, tạo sự đối lập và dễ trưng bày.
+Mỗi bộ gồm 4 pin hợp kim kẽm tráng men, chân cài cánh bướm, kích thước 2–4,5 cm tùy mẫu. Từng pin được lên đúng màu logo đến từng chi tiết nhỏ, đóng túi riêng và gắn trên card nền xanh lá họa tiết ô cờ.
 
-### 2.3. Công dụng
-
-Chân cài cánh bướm giúp người nhận dễ cài lên quần áo, balo, túi xách và các vật dụng cá nhân để sử dụng và sưu tầm.
-
-## 3. Hình ảnh thực tế combo 4 pin JBL Fest 2026
-
-Dưới đây là hình ảnh thực tế combo 4 pin TrueFit triển khai cho JBL Fest 2026:
+Xem thông số chi tiết tại trang dự án [Combo 4 pin cài áo JBL](/khach-hang/jbl-pin-canh-buom/).
 
 ![JBL Fest 2026: bộ 4 pin cài áo phiên bản sự kiện – ảnh 1](/assets/uploads/kh-jbl-pin-canh-buom-1.png)
 
@@ -40,13 +34,9 @@ Dưới đây là hình ảnh thực tế combo 4 pin TrueFit triển khai cho J
 
 ![JBL Fest 2026: bộ 4 pin cài áo phiên bản sự kiện – ảnh 4](/assets/uploads/kh-jbl-pin-canh-buom-4.jpg)
 
-## 4. TrueFit – xưởng may đồng phục và sản xuất quà tặng theo yêu cầu
-
-TrueFit sản xuất quà tặng doanh nghiệp và may đồng phục theo yêu cầu, tư vấn kiểu dáng, chất liệu và cách thể hiện logo phù hợp với mục đích tặng và hình ảnh của từng khách hàng.
-
 ## Tổng kết
 
-Bộ combo 4 pin tráng men là món phụ kiện nhỏ gọn, giúp hình ảnh JBL Fest 2026 ở lại lâu hơn với người tham gia. Để được tư vấn quà tặng sự kiện, khách hàng vui lòng liên hệ TrueFit:
+Doanh nghiệp cần quà tặng nhỏ cho sự kiện, hội nghị hay ngày hội thương hiệu có thể liên hệ TrueFit:
 
 - Hotline/Zalo: 0909 914 059
 - Website: truefituniform.shop
