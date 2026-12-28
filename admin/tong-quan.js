@@ -159,15 +159,18 @@
       '<p class="tq-ghi"><b>Tab mô tả</b> = Điểm nổi bật / Phù hợp với / Bài mô tả sản phẩm · <b>Bài mô tả</b> = bài viết của dự án · <b>Ít ảnh</b> = dưới 2 ảnh.</p></section>' +
       '<div class="tq-cot"><section class="tq-o"><h2>Thay đổi gần đây</h2>' + cmHtml + '</section>' +
       '<section class="tq-o"><h2>Đang ẩn khỏi web <span>' + dsAn.length + '</span></h2>' + anHtml + '</section></div></div>' +
-      '<section class="tq-o tq-so"><h2>Số liệu Google <span>Search Console + Analytics</span></h2>' +
-      '<p class="tq-ghi">Cần đăng nhập Google bằng tài khoản truefit.hello trên trình duyệt này. Số liệu Google chậm khoảng 2 ngày. ' +
-      '<a href="' + BAO_CAO + '" target="_blank" rel="noopener">Mở báo cáo đầy đủ ↗</a></p>' +
-      '<div class="tq-khung"><iframe src="' + BAO_CAO_NHUNG + '" title="Số liệu Google" loading="lazy" allowfullscreen ' +
-      'sandbox="allow-storage-access-by-user-activation allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"></iframe></div></section>' +
       '</div>';
   }
   var duLieuCm = [];
-  function moTongQuan(epTai) {
+  function trangSoLieu() {
+    return '<div class="tq-trang tq-trang-so">' +
+      '<header class="tq-dau"><div><h1>Số liệu website</h1><p>Search Console + Google Analytics · số liệu Google chậm khoảng 2 ngày</p></div>' +
+      '<div class="tq-nuts"><a class="tq-btn" href="' + BAO_CAO + '" target="_blank" rel="noopener">Mở báo cáo đầy đủ ↗</a><button type="button" class="tq-btn tq-chinh" data-dong>Đóng</button></div></header>' +
+      '<p class="tq-ghi">Báo cáo thuộc tài khoản Google truefit.hello. Nếu khung báo «Không thể truy cập», chị chia sẻ báo cáo cho Gmail đang đăng nhập trên trình duyệt này (quyền Viewer) hoặc bấm «Chuyển đổi tài khoản» trong khung.</p>' +
+      '<div class="tq-khung"><iframe src="' + BAO_CAO_NHUNG + '" title="Số liệu website" allowfullscreen ' +
+      'sandbox="allow-storage-access-by-user-activation allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"></iframe></div></div>';
+  }
+  function taoNen() {
     var nen = document.getElementById('tq-nen');
     if (!nen) {
       nen = document.createElement('div'); nen.id = 'tq-nen'; document.body.appendChild(nen);
@@ -180,6 +183,17 @@
         if (e.target.closest('[data-dong]') || e.target.closest('a[href^="#/"]')) dong();
       });
     }
+    return nen;
+  }
+  function moSoLieu() {
+    var nen = taoNen();
+    if (nen.dataset.trang !== 'so') { nen.innerHTML = trangSoLieu(); nen.dataset.trang = 'so'; }
+    nen.hidden = false; document.body.classList.add('tq-dang-mo'); document.body.dataset.tqTrang = 'so'; viTri();
+  }
+  function moTongQuan(epTai) {
+    var nen = taoNen();
+    if (nen.dataset.trang !== 'tq') { nen.innerHTML = ''; nen.dataset.trang = 'tq'; }
+    document.body.dataset.tqTrang = 'tq';
     if (!nen.innerHTML || epTai) nen.innerHTML = '<div class="tq-trang"><header class="tq-dau"><div><h1>Tổng quan website</h1><p>Đang tải…</p></div></header></div>';
     nen.hidden = false; document.body.classList.add('tq-dang-mo'); viTri();
     Promise.all([tai(true), taiThayDoi()]).then(function (r) { duLieuCm = r[1]; nen.innerHTML = veTrang(r[0], r[1]); })
@@ -207,6 +221,13 @@
     var b = document.createElement('button'); b.id = 'tq-menu'; b.type = 'button';
     b.innerHTML = '<span>📊</span><span>Tổng quan website</span>';
     b.addEventListener('click', function () { moTongQuan(); }); tree.parentNode.insertBefore(b, tree);
+  }
+  function ganMenuSo() {
+    if (document.getElementById('tq-menu-so')) return;
+    var tq = document.getElementById('tq-menu'); if (!tq || !tq.parentNode) return;
+    var b = document.createElement('button'); b.id = 'tq-menu-so'; b.type = 'button';
+    b.innerHTML = '<span>📈</span><span>Số liệu website</span>';
+    b.addEventListener('click', function () { moSoLieu(); }); tq.parentNode.insertBefore(b, tq.nextSibling);
   }
   function ganNut() {
     if (document.getElementById('tq-nut')) return;
@@ -264,7 +285,7 @@
     '.tq-the small{font-size:12px;color:#d2691e}.tq-the small.ok,.tq-mo{color:light-dark(#3a7d2c,#8fd17e)}' +
     '.tq-thanh{height:6px;border-radius:99px;background:light-dark(#eef0f3,#2e2f34);overflow:hidden;margin:8px 0 2px}.tq-thanh.to{height:8px}.tq-thanh i{display:block;height:100%;background:#ef7d22;border-radius:99px}' +
     '.tq-hai{display:grid;grid-template-columns:1fr 340px;gap:16px;align-items:start}.tq-cot{display:flex;flex-direction:column;gap:16px}' +
-    '.tq-so{margin-top:16px}.tq-khung{position:relative;width:100%;aspect-ratio:1200/1400;border-radius:12px;overflow:hidden}.tq-khung iframe{position:absolute;inset:0;width:100%;height:100%;border:0}' +
+    '.tq-trang-so .tq-ghi{margin:0 0 12px}.tq-khung{position:relative;width:100%;max-width:1200px;aspect-ratio:1200/1400;background:#fff;border-radius:12px;overflow:hidden}.tq-khung iframe{position:absolute;inset:0;width:100%;height:100%;border:0}' +
     '.tq-o{padding:18px 20px}.tq-o h2{margin:0 0 12px;font-size:16px}.tq-o h2 span{font-weight:500;color:#d2691e;margin-left:4px}' +
     '.tq-chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}.tq-chip{border:1px solid light-dark(#dcdfe4,#3a3b40);background:none;border-radius:999px;padding:5px 11px;font:inherit;font-size:12px;color:inherit;cursor:pointer}' +
     '.tq-lbl{align-self:center;font-size:12px;color:light-dark(#888,#999);min-width:62px}.tq-nhom{margin-bottom:6px}' +
@@ -275,13 +296,13 @@
     '.tq-ds{list-style:none;margin:0;padding:0}.tq-ds li{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid light-dark(#f0f0f0,#2c2d31);font-size:13px}' +
     '.tq-ds li span:last-child{flex:none;font-size:12px;color:light-dark(#888,#999)}.tq-ds a{color:inherit}.tq-ds a:hover{color:#ef7d22}.tq-cm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}' +
     '.tq-ghi{font-size:12px;color:light-dark(#777,#aaa);margin:12px 0 0}' +
-    '#tq-menu{display:flex;align-items:center;gap:10px;width:calc(100% - 8px);margin:2px 4px 8px;padding:9px 10px;border:0;border-radius:8px;background:light-dark(#fff1e6,#3a2616);color:light-dark(#b4560f,#ffb27a);font:inherit;font-size:13px;font-weight:600;cursor:pointer;text-align:left}' +
-    '#tq-menu:hover{filter:brightness(.96)}body.tq-dang-mo #tq-menu{background:#ef7d22;color:#fff}body.tq-dang-mo nav.primary-sidebar [role=treeitem][aria-selected=true]{background:none!important}'+
+    '#tq-menu,#tq-menu-so{display:flex;align-items:center;gap:10px;width:calc(100% - 8px);margin:2px 4px 8px;padding:9px 10px;border:0;border-radius:8px;background:light-dark(#fff1e6,#3a2616);color:light-dark(#b4560f,#ffb27a);font:inherit;font-size:13px;font-weight:600;cursor:pointer;text-align:left}' +
+    '#tq-menu-so{margin-top:-4px}#tq-menu:hover,#tq-menu-so:hover{filter:brightness(.96)}body.tq-dang-mo[data-tq-trang=tq] #tq-menu,body.tq-dang-mo[data-tq-trang=so] #tq-menu-so{background:#ef7d22;color:#fff}body.tq-dang-mo nav.primary-sidebar [role=treeitem][aria-selected=true]{background:none!important}'+
     'body:has(#tq-menu) #tq-nut{display:none}';
   document.head.appendChild(st);
 
   var hen;
-  function chay() { document.body.classList.toggle('tq-sua', /\/entries\//.test(location.hash)); ganNut(); ganMenu(); ganNhan(); ganNangCao(); viTri(); }
+  function chay() { document.body.classList.toggle('tq-sua', /\/entries\//.test(location.hash)); ganNut(); ganMenu(); ganMenuSo(); ganNhan(); ganNangCao(); viTri(); }
   new MutationObserver(function () { if (!hen) hen = setTimeout(function () { hen = null; chay(); }, 300); }).observe(document.documentElement, { childList: true, subtree: true });
   window.addEventListener('hashchange', function () { setTimeout(chay, 400); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') dong(); });
