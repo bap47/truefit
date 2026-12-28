@@ -1161,6 +1161,21 @@ collections:
     label: Tiêu đề
     required: true
     widget: string
+  - name: chu_de
+    label: Chủ đề
+    hint: Bài sẽ hiện trong nút lọc chủ đề này ở trang Tin tức.
+    required: true
+    widget: select
+    default: dong-phuc
+    options:
+    - label: Đồng phục
+      value: dong-phuc
+    - label: Quà tặng
+      value: qua-tang
+    - label: Sự kiện
+      value: su-kien
+    - label: Kinh nghiệm
+      value: kinh-nghiem
   - name: date
     label: Ngày đăng
     required: false
@@ -1181,6 +1196,7 @@ collections:
     widget: markdown
   table_columns:
   - title
+  - chu_de
   - date
   thumbnail: anh
   icon: newspaper
