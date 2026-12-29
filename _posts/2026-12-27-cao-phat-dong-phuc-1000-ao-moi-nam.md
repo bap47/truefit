@@ -21,13 +21,15 @@ Mẫu đồng phục là áo thun cổ trụ, kiểu dáng lịch sự nhưng v�
 
 ### 2.2. Chất liệu vải và màu sắc
 
-Áo được may từ vải Polyester bền màu, ít nhăn và thoáng mát khi mặc cả ngày.
+Áo được may từ vải Polyester cao cấp, chống nhăn, thoáng khí và giữ form lịch sự khi mặc cả ngày.
 
 Về màu sắc, áo sử dụng gam màu xám chì trung tính, mạnh mẽ và dễ mặc trong môi trường làm việc. Điểm nhấn nằm ở bo dệt cổ và tay cùng tông xám chì, điểm xuyết 2 sọc cam tạo sự tương phản nổi bật. Nút áo cùng màu vải giữ tổng thể đồng bộ, gọn gàng.
 
 ### 2.3. Logo và yêu cầu thương hiệu
 
 Logo thương hiệu được thêu vi tính ngay vị trí ngực trái, đường thêu sắc nét và bền màu. Toàn bộ màu vải, màu sọc bo và màu chỉ thêu được làm đúng theo màu thương hiệu của Cao Phát.
+
+Là đối tác lâu năm của TrueFit, Cao Phát giao đơn 1.000 áo với yêu cầu đúng hẹn. Toàn bộ áo được hoàn thiện và bàn giao trọn gói trong 12 ngày.
 
 ## 3. Hình ảnh thực tế áo đồng phục Cao Phát
 

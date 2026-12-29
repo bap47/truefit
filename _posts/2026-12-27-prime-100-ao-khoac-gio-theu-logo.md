@@ -17,17 +17,19 @@ Từ yêu cầu đó, TrueFit chọn kiểu áo khoác gió với gam màu tối
 
 ### 2.1. Kiểu dáng áo
 
-Áo khoác gió có dây kéo chạy dọc thân, dễ mặc và cởi nhanh. Kiểu dáng gọn gàng, phù hợp mặc khoác ngoài đồng phục hằng ngày.
+Áo khoác gió phom cổ trụ chỉn chu, dây kéo chạy dọc thân, dễ mặc và cởi nhanh. Kiểu dáng gọn gàng, phù hợp mặc khoác ngoài đồng phục hằng ngày.
 
 ### 2.2. Chất liệu vải và màu sắc
 
-Áo được may từ vải micro nhẹ, cản gió tốt, thuận tiện khi di chuyển ngoài trời.
+Áo được may từ vải micro nhẹ, cản gió tốt, thoáng mát và bền, kèm lớp lót bên trong, thuận tiện khi di chuyển ngoài trời.
 
 Về màu sắc, áo khoác nổi bật với gam màu xanh navy trầm, lịch sự và chuyên nghiệp. Dây kéo màu đen cùng tông tối giúp tổng thể liền mạch, gọn gàng.
 
 ### 2.3. Logo và yêu cầu thương hiệu
 
 Logo thương hiệu được thêu vi tính ở ngực trái và tay áo, tăng khả năng nhận diện khi mặc. Màu áo và màu chỉ thêu được làm đúng theo màu thương hiệu của Prime.
+
+Từng chi tiết từ khóa kéo, lớp lót đến đường thêu logo đều được thực hiện kỹ lưỡng. Toàn bộ 100 áo được hoàn thiện đồng bộ và bàn giao đúng tiến độ trong 12 ngày.
 
 ## 3. Hình ảnh thực tế áo khoác đồng phục Prime
 

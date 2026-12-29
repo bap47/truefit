@@ -27,7 +27,7 @@ Về màu sắc, lót ly sử dụng nền gốm màu trắng kem, mộc mạc v
 
 ### 2.3. Công dụng
 
-Lót ly giúp giữ mặt bàn khô ráo khi đặt ly nước, đồng thời là món quà kỷ niệm có thể dùng lâu dài.
+Gốm thấm hút tốt, hạn chế nước đọng, giúp bàn học và bàn làm việc luôn khô ráo. Lót ly bền đẹp lâu dài, không rách, ẩm mốc hay bong tróc như các chất liệu thông thường, nên trở thành món quà kỷ niệm dùng được theo thời gian.
 
 ## 3. Hình ảnh thực tế lót ly gốm quà tốt nghiệp
 

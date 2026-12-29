@@ -21,13 +21,13 @@ Từ yêu cầu đó, TrueFit tư vấn một mẫu áo thun cổ trụ có màu
 
 ### 2.2. Chất liệu vải và màu sắc
 
-Áo được may từ vải Polyester bền màu, ít nhăn, phù hợp mặc hằng ngày.
+Áo được may từ vải Polyester chống nhăn, giữ form đứng dáng và bền suốt ngày dài di chuyển.
 
 Về màu sắc, áo nổi bật với gam màu xám ghi trung tính, thanh lịch và phù hợp với môi trường kỹ thuật. Điểm nhấn nằm ở nẹp trụ được viền màu đỏ nâu, tạo nét tinh tế cho phần cổ mà vẫn giữ tổng thể tối giản.
 
 ### 2.3. Logo và yêu cầu thương hiệu
 
-Logo thương hiệu được in chuyển nhiệt ở mặt trước và mặt sau áo, hình in sắc nét, bám màu tốt. Màu áo và màu in được làm đúng theo màu thương hiệu của D&T.
+Logo thương hiệu được in chuyển nhiệt ở mặt trước và mặt sau áo, hình in sắc nét đến từng chi tiết, bền màu. Màu áo và màu in được làm đúng theo màu thương hiệu của D&T.
 
 ## 3. Hình ảnh thực tế áo đồng phục D&T
 

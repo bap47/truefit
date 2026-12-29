@@ -1,5 +1,5 @@
 ---
-title: "2.000 khăn bandana in chuyển nhiệt cho JBL Fest 2026"
+title: "TrueFit đồng hành cùng JBL Fest 2026 với 2.000 khăn bandana"
 chu_de: su-kien
 date: 2026-12-09 19:00:00 +0700
 anh: /assets/uploads/kh-jbl-khan-bandana-2-1.jpg
@@ -17,9 +17,9 @@ Khi hàng nghìn người cùng mang chiếc khăn nền đen họa tiết cam �
 
 ## Khăn bandana tại JBL Fest 2026
 
-![2.000 khăn bandana in chuyển nhiệt cho JBL Fest 2026 – ảnh 1](/assets/uploads/kh-jbl-5.jpg)
+![TrueFit đồng hành cùng JBL Fest 2026 với 2.000 khăn bandana – ảnh 1](/assets/uploads/kh-jbl-5.jpg)
 
-![2.000 khăn bandana in chuyển nhiệt cho JBL Fest 2026 – ảnh 2](/assets/uploads/kh-jbl-quat-2.jpg)
+![TrueFit đồng hành cùng JBL Fest 2026 với 2.000 khăn bandana – ảnh 2](/assets/uploads/kh-jbl-quat-2.jpg)
 
 ## TrueFit làm gì cho chiếc khăn này
 
@@ -27,11 +27,11 @@ TrueFit sản xuất 2.000 khăn vuông 60 × 60 cm bằng vải lụa bóng lat
 
 Xem thông số chi tiết tại trang dự án [Khăn bandana JBL Fest 2026](/khach-hang/jbl-khan-bandana-2/).
 
-![2.000 khăn bandana in chuyển nhiệt cho JBL Fest 2026 – ảnh 1](/assets/uploads/kh-jbl-khan-bandana-2-1.jpg)
+![TrueFit đồng hành cùng JBL Fest 2026 với 2.000 khăn bandana – ảnh 1](/assets/uploads/kh-jbl-khan-bandana-2-1.jpg)
 
-![2.000 khăn bandana in chuyển nhiệt cho JBL Fest 2026 – ảnh 2](/assets/uploads/kh-jbl-khan-bandana-2-2.jpg)
+![TrueFit đồng hành cùng JBL Fest 2026 với 2.000 khăn bandana – ảnh 2](/assets/uploads/kh-jbl-khan-bandana-2-2.jpg)
 
-![2.000 khăn bandana in chuyển nhiệt cho JBL Fest 2026 – ảnh 3](/assets/uploads/kh-jbl-khan-bandana-2-3.jpg)
+![TrueFit đồng hành cùng JBL Fest 2026 với 2.000 khăn bandana – ảnh 3](/assets/uploads/kh-jbl-khan-bandana-2-3.jpg)
 
 ## Tổng kết
 

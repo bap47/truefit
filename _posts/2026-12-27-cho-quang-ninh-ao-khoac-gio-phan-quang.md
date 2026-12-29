@@ -17,17 +17,19 @@ Nhân viên tại chợ thường xuyên di chuyển, làm việc ngoài trời 
 
 ### 2.1. Kiểu dáng áo
 
-Mẫu đồng phục là áo khoác gió có dây kéo khóa phao, tiện lợi khi mặc và cởi. Bo tay giúp ống tay gọn gàng, hạn chế gió lùa khi làm việc ngoài trời. Dải phản quang phối trên áo giúp tăng khả năng nhận diện khi di chuyển trong điều kiện thiếu sáng.
+Mẫu đồng phục là áo khoác gió có dây kéo khóa phao bền bỉ, tiện lợi khi mặc và cởi. Bo tay giúp ống tay gọn gàng, hạn chế gió lùa khi làm việc ngoài trời. Dải phản quang phối trên áo giúp tăng khả năng nhận diện khi di chuyển trong điều kiện thiếu sáng.
 
 ### 2.2. Chất liệu vải và màu sắc
 
-Áo sử dụng vải micro cản gió, hạn chế bám bụi, kết hợp lớp lót đen tạo cảm giác thoải mái khi mặc.
+Áo sử dụng vải micro cản gió, chống bám bụi, kết hợp lớp lót đen tạo cảm giác thoải mái khi mặc.
 
 Về màu sắc, áo khoác sử dụng hai tone màu chủ đạo xanh lá và xám bạc. Màu xanh lá được dùng cho toàn bộ phần thân, màu xám bạc được phối ở cầu vai, sọc dọc tay và bo tay, tạo nét khỏe khoắn, năng động. Lớp lót đen cùng dây kéo răng trắng tạo sự đối lập rõ nét trên nền xanh.
 
 ### 2.3. Logo và yêu cầu thương hiệu
 
 Logo Chợ Quảng Ninh được in lụa ở ngực trước và lưng áo, giúp nhận diện rõ cả khi nhìn từ phía sau. Màu áo và màu in được làm đúng theo màu thương hiệu của khách hàng.
+
+Đơn 100 áo được TrueFit hoàn thành trong thời gian tiêu chuẩn 12 ngày. Dù là đơn nhỏ hay lô hàng lớn, mỗi áo đều qua quy trình kiểm tra chất lượng 3 lớp trước khi bàn giao.
 
 ## 3. Hình ảnh thực tế áo khoác đồng phục Chợ Quảng Ninh
 

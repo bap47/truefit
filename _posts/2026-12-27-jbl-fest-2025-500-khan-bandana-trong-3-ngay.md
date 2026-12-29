@@ -1,5 +1,5 @@
 ---
-title: "500 khăn bandana cho JBL Fest 2025 hoàn thiện trong 3 ngày"
+title: "TrueFit đồng hành cùng JBL Fest 2025 với 500 khăn bandana"
 chu_de: su-kien
 date: 2026-10-25 19:00:00 +0700
 anh: /assets/uploads/kh-jbl-khan-bandana-1.png
@@ -17,17 +17,17 @@ TrueFit nhận bài toán đó và rút thời gian sản xuất xuống còn 3 
 
 ## Chiếc khăn đỏ cam của mùa đầu tiên
 
-Khăn vuông 60 × 60 cm, vải lụa bóng latin, nền đỏ cam với viền họa tiết ô cờ đỏ đậm và họa tiết trắng kem, xanh nhạt. Logo JBL được in chuyển nhiệt trên mặt khăn.
+Khăn vuông 60 × 60 cm, vải lụa bóng latin, nền đỏ cam với viền họa tiết ô cờ đỏ đậm và họa tiết trắng kem, xanh nhạt. Logo JBL được in chuyển nhiệt trên mặt khăn, màu in tươi sáng, sắc nét và đúng mã màu nhận diện của JBL. Màu in, chất vải và đường may được kiểm tra để đồng nhất trên toàn bộ 500 khăn.
 
 Xem thông số chi tiết tại trang dự án [Khăn bandana JBL Fest 2025](/khach-hang/jbl-khan-bandana/).
 
-![500 khăn bandana cho JBL Fest 2025 hoàn thiện trong 3 ngày – ảnh 1](/assets/uploads/kh-jbl-khan-bandana-1.png)
+![TrueFit đồng hành cùng JBL Fest 2025 với 500 khăn bandana – ảnh 1](/assets/uploads/kh-jbl-khan-bandana-1.png)
 
-![500 khăn bandana cho JBL Fest 2025 hoàn thiện trong 3 ngày – ảnh 2](/assets/uploads/kh-jbl-khan-bandana-2.png)
+![TrueFit đồng hành cùng JBL Fest 2025 với 500 khăn bandana – ảnh 2](/assets/uploads/kh-jbl-khan-bandana-2.png)
 
-![500 khăn bandana cho JBL Fest 2025 hoàn thiện trong 3 ngày – ảnh 3](/assets/uploads/kh-jbl-khan-bandana-3.png)
+![TrueFit đồng hành cùng JBL Fest 2025 với 500 khăn bandana – ảnh 3](/assets/uploads/kh-jbl-khan-bandana-3.png)
 
-![500 khăn bandana cho JBL Fest 2025 hoàn thiện trong 3 ngày – ảnh 4](/assets/uploads/kh-jbl-khan-bandana-4.png)
+![TrueFit đồng hành cùng JBL Fest 2025 với 500 khăn bandana – ảnh 4](/assets/uploads/kh-jbl-khan-bandana-4.png)
 
 ## Tổng kết
 

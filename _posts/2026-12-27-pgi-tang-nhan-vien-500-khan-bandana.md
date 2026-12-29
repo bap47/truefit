@@ -3,13 +3,13 @@ title: "PGI tặng nhân viên 500 khăn bandana in chuyển nhiệt"
 chu_de: qua-tang
 date: 2026-07-16 19:00:00 +0700
 anh: /assets/uploads/kh-pgi-1.png
-mo_ta: "PGI vừa gửi tới nhân viên 500 khăn bandana nền đỏ in hình vẽ và câu chữ nội bộ, do TrueFit sản xuất. Món quà vui, trẻ trung và dùng được hằng ngày."
+mo_ta: "Mừng kỷ niệm 19 năm, PGI gửi tới nhân viên 500 khăn bandana nền đỏ in hình vẽ và câu chữ nội bộ, do TrueFit sản xuất. Món quà vui, trẻ trung và dùng được hằng ngày."
 ---
-PGI vừa gửi tới nhân viên 500 khăn bandana nền đỏ in hình vẽ và câu chữ nội bộ, do TrueFit sản xuất. Món quà vui, trẻ trung và dùng được hằng ngày.
+Mừng kỷ niệm 19 năm, PGI gửi tới nhân viên 500 khăn bandana nền đỏ in hình vẽ và câu chữ nội bộ, do TrueFit sản xuất. Món quà vui, trẻ trung và dùng được hằng ngày.
 
 ## 1. PGI và nhu cầu quà tặng nhân viên
 
-PGI cần một món quà dành cho nhân viên mang tính gắn kết, trẻ trung và có thể sử dụng thường xuyên. Thiết kế cần thể hiện được tinh thần nội bộ của công ty bằng những hình vẽ, câu chữ gần gũi.
+Dịp kỷ niệm 19 năm (19 Year Anniversary – Keep It Real), PGI muốn có một mẫu bandana thiết kế riêng để tạo dấu ấn đồng bộ cho cả tập thể. PGI cần một món quà dành cho nhân viên mang tính gắn kết, trẻ trung và có thể sử dụng thường xuyên. Thiết kế cần thể hiện được tinh thần nội bộ của công ty bằng những hình vẽ, câu chữ gần gũi.
 
 Từ yêu cầu đó, TrueFit đề xuất khăn bandana khổ lớn, in toàn mặt với màu đỏ chủ đạo theo nhận diện của PGI.
 
@@ -21,7 +21,7 @@ Khăn bandana vuông kích thước 70 × 70 cm, mép khăn may vắt sổ gọn
 
 ### 2.2. Chất liệu và màu sắc
 
-Khăn may từ vải lụa bóng latin mềm, nhẹ và lên màu in rõ nét.
+Khăn may từ vải lụa bóng latin cao cấp, mềm, nhẹ và lên màu in rõ nét.
 
 Về màu sắc, khăn sử dụng nền màu đỏ tươi nổi bật, họa tiết in màu trắng rõ nét tạo sự tương phản mạnh.
 
