@@ -1,5 +1,5 @@
 ---
-title: "JBL Fest 2026: 2.000 khăn bandana cho ngày hội âm nhạc"
+title: "JBL Fest 2026: 2.000 khăn bandana in họa tiết sự kiện"
 chu_de: su-kien
 date: 2026-12-09 19:00:00 +0700
 anh: /assets/uploads/kh-jbl-khan-bandana-2-1.jpg

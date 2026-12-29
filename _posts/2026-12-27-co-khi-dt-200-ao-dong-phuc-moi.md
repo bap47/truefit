@@ -1,5 +1,5 @@
 ---
-title: "Cơ khí D&T đưa vào sử dụng 200 áo đồng phục mới"
+title: "Cơ khí D&T: 200 áo thun cổ trụ đồng phục in logo"
 chu_de: dong-phuc
 date: 2026-06-15 19:00:00 +0700
 anh: /assets/uploads/kh-co-khi-dt-1.png

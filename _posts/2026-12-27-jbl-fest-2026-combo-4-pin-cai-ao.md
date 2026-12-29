@@ -1,5 +1,5 @@
 ---
-title: "JBL Fest 2026: bộ 4 pin cài áo phiên bản sự kiện"
+title: "JBL Fest 2026: 2.000 bộ 4 pin cài áo tráng men"
 chu_de: su-kien
 date: 2026-12-18 19:00:00 +0700
 anh: /assets/uploads/kh-jbl-pin-canh-buom-1.png

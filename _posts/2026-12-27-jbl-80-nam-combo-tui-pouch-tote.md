@@ -1,5 +1,5 @@
 ---
-title: "Mừng JBL 80 năm: 5.000 combo túi pouch và túi tote quà tặng"
+title: "JBL 80 năm: 5.000 combo túi pouch và túi tote quà tặng"
 chu_de: qua-tang
 date: 2026-11-01 19:00:00 +0700
 anh: /assets/uploads/kh-jbl-combo-pouch-tote-1.png

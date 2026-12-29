@@ -1,5 +1,5 @@
 ---
-title: "Cao Phát duy trì 1.000 áo đồng phục mỗi năm cùng TrueFit"
+title: "Cao Phát: 1.000 áo thun cổ trụ đồng phục mỗi năm"
 chu_de: dong-phuc
 date: 2026-10-09 19:00:00 +0700
 anh: /assets/uploads/kh-cao-phat-1.png

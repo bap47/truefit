@@ -1,5 +1,5 @@
 ---
-title: "5.500 túi mini đen – cam: quà tặng khách hàng mới của JBL"
+title: "JBL: 5.500 túi mini 2 ngăn quà tặng khách hàng"
 chu_de: qua-tang
 date: 2026-12-14 19:00:00 +0700
 anh: /assets/uploads/kh-jbl-tui-mini-1.png

@@ -1,5 +1,5 @@
 ---
-title: "JBL Fest 2025: TrueFit hoàn thiện 500 khăn bandana chỉ trong 3 ngày"
+title: "JBL Fest 2025: 500 khăn bandana hoàn thiện trong 3 ngày"
 chu_de: su-kien
 date: 2026-10-25 19:00:00 +0700
 anh: /assets/uploads/kh-jbl-khan-bandana-1.png

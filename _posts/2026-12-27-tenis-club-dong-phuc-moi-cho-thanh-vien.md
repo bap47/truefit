@@ -1,5 +1,5 @@
 ---
-title: "Tenis Club ra mắt đồng phục mới cho thành viên câu lạc bộ"
+title: "Tenis Club: 50 áo thun cổ trụ đồng phục thành viên"
 chu_de: dong-phuc
 date: 2026-05-29 19:00:00 +0700
 anh: /assets/uploads/kh-tenis-club-1.png

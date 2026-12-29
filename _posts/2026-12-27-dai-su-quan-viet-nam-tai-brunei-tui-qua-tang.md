@@ -1,5 +1,5 @@
 ---
-title: "TrueFit đồng hành cùng Đại sứ quán Việt Nam tại Brunei với 100 túi quà tặng hợp tác"
+title: "Đại sứ quán Việt Nam tại Brunei: 100 túi pouch quà tặng"
 chu_de: qua-tang
 date: 2026-03-06 10:00:00 +0700
 anh: /assets/uploads/kh-dai-su-quan-viet-nam-brunei-1.png

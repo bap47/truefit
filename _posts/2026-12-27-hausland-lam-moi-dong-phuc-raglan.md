@@ -1,5 +1,5 @@
 ---
-title: "Hausland làm mới hình ảnh đội ngũ với áo tay raglan trắng – navy – cam"
+title: "Hausland: 70 áo thun raglan đồng phục màu thương hiệu"
 chu_de: dong-phuc
 date: 2026-08-06 19:00:00 +0700
 anh: /assets/uploads/kh-hausland-1.png

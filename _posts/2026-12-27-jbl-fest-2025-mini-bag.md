@@ -1,5 +1,5 @@
 ---
-title: "Từ JBL Fest 2025 đến tay khách hàng: 5.000 mini bag JBL"
+title: "JBL Fest 2025: 5.000 mini bag quà tặng khách hàng"
 chu_de: su-kien
 date: 2026-03-06 15:00:00 +0700
 anh: /assets/uploads/kh-jbl-1.png

@@ -1,5 +1,5 @@
 ---
-title: "Prime trang bị 100 áo khoác gió thêu logo cho đội ngũ"
+title: "Prime: 100 áo khoác gió đồng phục thêu logo"
 chu_de: dong-phuc
 date: 2026-12-16 19:00:00 +0700
 anh: /assets/uploads/kh-prime-1.jpg

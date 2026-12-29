@@ -1,5 +1,5 @@
 ---
-title: "Chợ Quảng Ninh khoác áo mới: 100 áo khoác gió có dải phản quang"
+title: "Chợ Quảng Ninh: 100 áo khoác gió đồng phục phản quang"
 chu_de: dong-phuc
 date: 2026-11-11 19:00:00 +0700
 anh: /assets/uploads/kh-cho-quang-ninh-1.png

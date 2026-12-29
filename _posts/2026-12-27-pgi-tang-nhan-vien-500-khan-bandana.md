@@ -1,5 +1,5 @@
 ---
-title: "PGI tặng nhân viên 500 khăn bandana đỏ in hình nội bộ"
+title: "PGI: 500 khăn bandana in hình tặng nhân viên"
 chu_de: qua-tang
 date: 2026-07-16 19:00:00 +0700
 anh: /assets/uploads/kh-pgi-1.png
