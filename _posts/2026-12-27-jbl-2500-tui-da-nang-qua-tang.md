@@ -1,5 +1,5 @@
 ---
-title: "JBL: 2.500 túi đa năng quà tặng khách hàng"
+title: "JBL Chất Trẻ TWS 2026: 2.500 túi đa năng quà tặng"
 chu_de: qua-tang
 date: 2026-12-08 19:00:00 +0700
 anh: /assets/uploads/kh-jbl-tui-da-nang-3.webp

@@ -1,5 +1,5 @@
 ---
-title: "Quà đáp lễ tốt nghiệp: 50 lót ly gốm in hình minh họa"
+title: "Quà đáp lễ tốt nghiệp: 50 lót ly gốm in UV"
 chu_de: qua-tang
 date: 2026-08-17 19:00:00 +0700
 anh: /assets/uploads/kh-qua-dap-le-tot-nghiep-1.png
