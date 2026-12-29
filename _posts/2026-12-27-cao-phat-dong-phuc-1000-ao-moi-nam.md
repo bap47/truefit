@@ -33,13 +33,13 @@ Logo thương hiệu được thêu vi tính ngay vị trí ngực trái, đư�
 
 Dưới đây là hình ảnh thực tế mẫu áo thun cổ trụ TrueFit sản xuất cho Công ty TNHH Cao Phát:
 
-![Cao Phát duy trì 1.000 áo đồng phục mỗi năm cùng TrueFit – ảnh 1](/assets/uploads/kh-cao-phat-1.png)
+![Cao Phát: 1.000 áo thun cổ trụ đồng phục mỗi năm – ảnh 1](/assets/uploads/kh-cao-phat-1.png)
 
-![Cao Phát duy trì 1.000 áo đồng phục mỗi năm cùng TrueFit – ảnh 2](/assets/uploads/kh-cao-phat-2.png)
+![Cao Phát: 1.000 áo thun cổ trụ đồng phục mỗi năm – ảnh 2](/assets/uploads/kh-cao-phat-2.png)
 
-![Cao Phát duy trì 1.000 áo đồng phục mỗi năm cùng TrueFit – ảnh 3](/assets/uploads/kh-cao-phat-3.png)
+![Cao Phát: 1.000 áo thun cổ trụ đồng phục mỗi năm – ảnh 3](/assets/uploads/kh-cao-phat-3.png)
 
-![Cao Phát duy trì 1.000 áo đồng phục mỗi năm cùng TrueFit – ảnh 4](/assets/uploads/kh-cao-phat-4.png)
+![Cao Phát: 1.000 áo thun cổ trụ đồng phục mỗi năm – ảnh 4](/assets/uploads/kh-cao-phat-4.png)
 
 ## 4. TrueFit – xưởng may đồng phục và sản xuất quà tặng theo yêu cầu
 

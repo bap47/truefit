@@ -33,13 +33,13 @@ Logo thương hiệu được in chuyển nhiệt ở mặt trước và mặt s
 
 Dưới đây là hình ảnh thực tế mẫu áo thun cổ tròn TrueFit sản xuất cho Hausland:
 
-![Hausland làm mới hình ảnh đội ngũ với áo tay raglan trắng – navy – cam – ảnh 1](/assets/uploads/kh-hausland-1.png)
+![Hausland: 70 áo thun raglan đồng phục màu thương hiệu – ảnh 1](/assets/uploads/kh-hausland-1.png)
 
-![Hausland làm mới hình ảnh đội ngũ với áo tay raglan trắng – navy – cam – ảnh 2](/assets/uploads/kh-hausland-2.png)
+![Hausland: 70 áo thun raglan đồng phục màu thương hiệu – ảnh 2](/assets/uploads/kh-hausland-2.png)
 
-![Hausland làm mới hình ảnh đội ngũ với áo tay raglan trắng – navy – cam – ảnh 3](/assets/uploads/kh-hausland-3.png)
+![Hausland: 70 áo thun raglan đồng phục màu thương hiệu – ảnh 3](/assets/uploads/kh-hausland-3.png)
 
-![Hausland làm mới hình ảnh đội ngũ với áo tay raglan trắng – navy – cam – ảnh 4](/assets/uploads/kh-hausland-4.png)
+![Hausland: 70 áo thun raglan đồng phục màu thương hiệu – ảnh 4](/assets/uploads/kh-hausland-4.png)
 
 ## 4. TrueFit – xưởng may đồng phục và sản xuất quà tặng theo yêu cầu
 

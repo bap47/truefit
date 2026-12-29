@@ -33,13 +33,13 @@ Logo được in PET ở mặt trước túi, sắc nét trên nền tối. Màu
 
 Dưới đây là hình ảnh thực tế mẫu túi pouch TrueFit sản xuất cho Đại sứ quán Việt Nam tại Brunei:
 
-![TrueFit đồng hành cùng Đại sứ quán Việt Nam tại Brunei với 100 túi quà tặng hợp tác – ảnh 1](/assets/uploads/kh-dai-su-quan-viet-nam-brunei-1.png)
+![Đại sứ quán Việt Nam tại Brunei: 100 túi pouch quà tặng – ảnh 1](/assets/uploads/kh-dai-su-quan-viet-nam-brunei-1.png)
 
-![TrueFit đồng hành cùng Đại sứ quán Việt Nam tại Brunei với 100 túi quà tặng hợp tác – ảnh 2](/assets/uploads/kh-dai-su-quan-viet-nam-brunei-2.png)
+![Đại sứ quán Việt Nam tại Brunei: 100 túi pouch quà tặng – ảnh 2](/assets/uploads/kh-dai-su-quan-viet-nam-brunei-2.png)
 
-![TrueFit đồng hành cùng Đại sứ quán Việt Nam tại Brunei với 100 túi quà tặng hợp tác – ảnh 3](/assets/uploads/kh-dai-su-quan-viet-nam-brunei-3.png)
+![Đại sứ quán Việt Nam tại Brunei: 100 túi pouch quà tặng – ảnh 3](/assets/uploads/kh-dai-su-quan-viet-nam-brunei-3.png)
 
-![TrueFit đồng hành cùng Đại sứ quán Việt Nam tại Brunei với 100 túi quà tặng hợp tác – ảnh 4](/assets/uploads/kh-dai-su-quan-viet-nam-brunei-4.png)
+![Đại sứ quán Việt Nam tại Brunei: 100 túi pouch quà tặng – ảnh 4](/assets/uploads/kh-dai-su-quan-viet-nam-brunei-4.png)
 
 ## 4. TrueFit – xưởng may đồng phục và sản xuất quà tặng theo yêu cầu
 

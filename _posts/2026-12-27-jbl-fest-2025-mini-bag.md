@@ -21,13 +21,13 @@ Túi kích thước 8 × 11 × 4 cm, vải bố 600D PVC, lót polyester 210D, k
 
 Xem thông số chi tiết tại trang dự án [Mini bag JBL](/khach-hang/jbl/).
 
-![Từ JBL Fest 2025 đến tay khách hàng: 5.000 mini bag JBL – ảnh 1](/assets/uploads/kh-jbl-1.png)
+![JBL Fest 2025: 5.000 mini bag quà tặng khách hàng – ảnh 1](/assets/uploads/kh-jbl-1.png)
 
-![Từ JBL Fest 2025 đến tay khách hàng: 5.000 mini bag JBL – ảnh 2](/assets/uploads/kh-jbl-2.jpg)
+![JBL Fest 2025: 5.000 mini bag quà tặng khách hàng – ảnh 2](/assets/uploads/kh-jbl-2.jpg)
 
-![Từ JBL Fest 2025 đến tay khách hàng: 5.000 mini bag JBL – ảnh 3](/assets/uploads/kh-jbl-3.jpg)
+![JBL Fest 2025: 5.000 mini bag quà tặng khách hàng – ảnh 3](/assets/uploads/kh-jbl-3.jpg)
 
-![Từ JBL Fest 2025 đến tay khách hàng: 5.000 mini bag JBL – ảnh 4](/assets/uploads/kh-jbl-4.jpg)
+![JBL Fest 2025: 5.000 mini bag quà tặng khách hàng – ảnh 4](/assets/uploads/kh-jbl-4.jpg)
 
 ## Tổng kết
 

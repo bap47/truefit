@@ -33,15 +33,15 @@ Logo JBL được in PET ở cả 2 mặt túi. Túi dùng để đựng tai ngh
 
 Dưới đây là hình ảnh thực tế túi mini TrueFit sản xuất cho JBL:
 
-![5.500 túi mini đen – cam: quà tặng khách hàng mới của JBL – ảnh 1](/assets/uploads/kh-jbl-tui-mini-1.png)
+![JBL Chất Trẻ TWS 2026: 5.500 túi mini quà tặng – ảnh 1](/assets/uploads/kh-jbl-tui-mini-1.png)
 
-![5.500 túi mini đen – cam: quà tặng khách hàng mới của JBL – ảnh 2](/assets/uploads/kh-jbl-tui-mini-2.png)
+![JBL Chất Trẻ TWS 2026: 5.500 túi mini quà tặng – ảnh 2](/assets/uploads/kh-jbl-tui-mini-2.png)
 
-![5.500 túi mini đen – cam: quà tặng khách hàng mới của JBL – ảnh 3](/assets/uploads/kh-jbl-tui-mini-3.png)
+![JBL Chất Trẻ TWS 2026: 5.500 túi mini quà tặng – ảnh 3](/assets/uploads/kh-jbl-tui-mini-3.png)
 
-![5.500 túi mini đen – cam: quà tặng khách hàng mới của JBL – ảnh 4](/assets/uploads/kh-jbl-tui-mini-4.png)
+![JBL Chất Trẻ TWS 2026: 5.500 túi mini quà tặng – ảnh 4](/assets/uploads/kh-jbl-tui-mini-4.png)
 
-![5.500 túi mini đen – cam: quà tặng khách hàng mới của JBL – ảnh 5](/assets/uploads/kh-jbl-tui-mini-5.png)
+![JBL Chất Trẻ TWS 2026: 5.500 túi mini quà tặng – ảnh 5](/assets/uploads/kh-jbl-tui-mini-5.png)
 
 ## 4. TrueFit – xưởng may đồng phục và sản xuất quà tặng theo yêu cầu
 

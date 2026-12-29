@@ -33,13 +33,13 @@ Logo thương hiệu được thêu vi tính ở ngực trái và tay áo, tăng
 
 Dưới đây là hình ảnh thực tế mẫu áo khoác gió TrueFit sản xuất cho Prime:
 
-![Prime trang bị 100 áo khoác gió thêu logo cho đội ngũ – ảnh 1](/assets/uploads/kh-prime-1.jpg)
+![Prime: 100 áo khoác gió đồng phục thêu logo – ảnh 1](/assets/uploads/kh-prime-1.jpg)
 
-![Prime trang bị 100 áo khoác gió thêu logo cho đội ngũ – ảnh 2](/assets/uploads/kh-prime-2.jpg)
+![Prime: 100 áo khoác gió đồng phục thêu logo – ảnh 2](/assets/uploads/kh-prime-2.jpg)
 
-![Prime trang bị 100 áo khoác gió thêu logo cho đội ngũ – ảnh 3](/assets/uploads/kh-prime-3.png)
+![Prime: 100 áo khoác gió đồng phục thêu logo – ảnh 3](/assets/uploads/kh-prime-3.png)
 
-![Prime trang bị 100 áo khoác gió thêu logo cho đội ngũ – ảnh 4](/assets/uploads/kh-prime-4.png)
+![Prime: 100 áo khoác gió đồng phục thêu logo – ảnh 4](/assets/uploads/kh-prime-4.png)
 
 ## 4. TrueFit – xưởng may đồng phục và sản xuất quà tặng theo yêu cầu
 

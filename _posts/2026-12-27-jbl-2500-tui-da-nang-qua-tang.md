@@ -33,17 +33,17 @@ Logo JBL được in ở mặt trước túi. Các ngăn bên trong vừa để 
 
 Dưới đây là hình ảnh thực tế túi đa năng TrueFit sản xuất cho JBL:
 
-![TrueFit bàn giao 2.500 túi đa năng quà tặng khách hàng cho JBL – ảnh 1](/assets/uploads/kh-jbl-tui-da-nang-3.webp)
+![JBL Chất Trẻ TWS 2026: 2.500 túi đa năng quà tặng – ảnh 1](/assets/uploads/kh-jbl-tui-da-nang-3.webp)
 
-![TrueFit bàn giao 2.500 túi đa năng quà tặng khách hàng cho JBL – ảnh 2](/assets/uploads/kh-jbl-tui-da-nang-2.webp)
+![JBL Chất Trẻ TWS 2026: 2.500 túi đa năng quà tặng – ảnh 2](/assets/uploads/kh-jbl-tui-da-nang-2.webp)
 
-![TrueFit bàn giao 2.500 túi đa năng quà tặng khách hàng cho JBL – ảnh 3](/assets/uploads/kh-jbl-tui-da-nang-1.webp)
+![JBL Chất Trẻ TWS 2026: 2.500 túi đa năng quà tặng – ảnh 3](/assets/uploads/kh-jbl-tui-da-nang-1.webp)
 
-![TrueFit bàn giao 2.500 túi đa năng quà tặng khách hàng cho JBL – ảnh 4](/assets/uploads/kh-jbl-tui-da-nang-4.webp)
+![JBL Chất Trẻ TWS 2026: 2.500 túi đa năng quà tặng – ảnh 4](/assets/uploads/kh-jbl-tui-da-nang-4.webp)
 
-![TrueFit bàn giao 2.500 túi đa năng quà tặng khách hàng cho JBL – ảnh 5](/assets/uploads/kh-jbl-tui-da-nang-5.webp)
+![JBL Chất Trẻ TWS 2026: 2.500 túi đa năng quà tặng – ảnh 5](/assets/uploads/kh-jbl-tui-da-nang-5.webp)
 
-![TrueFit bàn giao 2.500 túi đa năng quà tặng khách hàng cho JBL – ảnh 6](/assets/uploads/kh-jbl-tui-da-nang-6.webp)
+![JBL Chất Trẻ TWS 2026: 2.500 túi đa năng quà tặng – ảnh 6](/assets/uploads/kh-jbl-tui-da-nang-6.webp)
 
 ## 4. TrueFit – xưởng may đồng phục và sản xuất quà tặng theo yêu cầu
 

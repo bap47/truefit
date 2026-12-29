@@ -21,13 +21,13 @@ Khăn vuông 60 × 60 cm, vải lụa bóng latin, nền đỏ cam với viền 
 
 Xem thông số chi tiết tại trang dự án [Khăn bandana JBL Fest 2025](/khach-hang/jbl-khan-bandana/).
 
-![JBL Fest 2025: TrueFit hoàn thiện 500 khăn bandana chỉ trong 3 ngày – ảnh 1](/assets/uploads/kh-jbl-khan-bandana-1.png)
+![JBL Fest 2025: 500 khăn bandana hoàn thiện trong 3 ngày – ảnh 1](/assets/uploads/kh-jbl-khan-bandana-1.png)
 
-![JBL Fest 2025: TrueFit hoàn thiện 500 khăn bandana chỉ trong 3 ngày – ảnh 2](/assets/uploads/kh-jbl-khan-bandana-2.png)
+![JBL Fest 2025: 500 khăn bandana hoàn thiện trong 3 ngày – ảnh 2](/assets/uploads/kh-jbl-khan-bandana-2.png)
 
-![JBL Fest 2025: TrueFit hoàn thiện 500 khăn bandana chỉ trong 3 ngày – ảnh 3](/assets/uploads/kh-jbl-khan-bandana-3.png)
+![JBL Fest 2025: 500 khăn bandana hoàn thiện trong 3 ngày – ảnh 3](/assets/uploads/kh-jbl-khan-bandana-3.png)
 
-![JBL Fest 2025: TrueFit hoàn thiện 500 khăn bandana chỉ trong 3 ngày – ảnh 4](/assets/uploads/kh-jbl-khan-bandana-4.png)
+![JBL Fest 2025: 500 khăn bandana hoàn thiện trong 3 ngày – ảnh 4](/assets/uploads/kh-jbl-khan-bandana-4.png)
 
 ## Tổng kết
 

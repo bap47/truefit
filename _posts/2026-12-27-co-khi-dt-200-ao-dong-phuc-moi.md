@@ -1,9 +1,9 @@
 ---
-title: "Cơ khí D&T: 200 áo thun cổ trụ đồng phục in logo"
+title: "Cơ khí D&T: 200 áo thun cổ trụ đồng phục in chuyển nhiệt"
 chu_de: dong-phuc
 date: 2026-06-15 19:00:00 +0700
 anh: /assets/uploads/kh-co-khi-dt-1.png
-mo_ta: "Công ty TNHH Cơ khí Thương mại D&T vừa đưa vào sử dụng 200 áo thun cổ trụ đồng phục do TrueFit sản xuất. Mẫu áo xám ghi viền đỏ nâu, in logo trước và sau, phù hợp mặc hằng ngày ở cả xưởng lẫn văn phòng."
+mo_ta: "Công ty TNHH Cơ khí Thương mại D&T vừa đưa vào sử dụng 200 áo thun cổ trụ đồng phục do TrueFit sản xuất. Mẫu áo xám ghi viền đỏ nâu, in chuyển nhiệt logo trước và sau, phù hợp mặc hằng ngày ở cả xưởng lẫn văn phòng."
 ---
 Công ty TNHH Cơ khí Thương mại D&T vừa đưa vào sử dụng 200 áo thun cổ trụ đồng phục do TrueFit sản xuất. Mẫu áo xám ghi viền đỏ nâu, in logo trước và sau, phù hợp mặc hằng ngày ở cả xưởng lẫn văn phòng.
 
@@ -33,13 +33,13 @@ Logo thương hiệu được in chuyển nhiệt ở mặt trước và mặt s
 
 Dưới đây là hình ảnh thực tế mẫu áo thun cổ trụ TrueFit sản xuất cho Công ty TNHH Cơ khí Thương mại D&T:
 
-![Cơ khí D&T đưa vào sử dụng 200 áo đồng phục mới – ảnh 1](/assets/uploads/kh-co-khi-dt-1.png)
+![Cơ khí D&T: 200 áo thun cổ trụ đồng phục in chuyển nhiệt – ảnh 1](/assets/uploads/kh-co-khi-dt-1.png)
 
-![Cơ khí D&T đưa vào sử dụng 200 áo đồng phục mới – ảnh 2](/assets/uploads/kh-co-khi-dt-2.png)
+![Cơ khí D&T: 200 áo thun cổ trụ đồng phục in chuyển nhiệt – ảnh 2](/assets/uploads/kh-co-khi-dt-2.png)
 
-![Cơ khí D&T đưa vào sử dụng 200 áo đồng phục mới – ảnh 3](/assets/uploads/kh-co-khi-dt-3.png)
+![Cơ khí D&T: 200 áo thun cổ trụ đồng phục in chuyển nhiệt – ảnh 3](/assets/uploads/kh-co-khi-dt-3.png)
 
-![Cơ khí D&T đưa vào sử dụng 200 áo đồng phục mới – ảnh 4](/assets/uploads/kh-co-khi-dt-4.png)
+![Cơ khí D&T: 200 áo thun cổ trụ đồng phục in chuyển nhiệt – ảnh 4](/assets/uploads/kh-co-khi-dt-4.png)
 
 ## 4. TrueFit – xưởng may đồng phục và sản xuất quà tặng theo yêu cầu
 

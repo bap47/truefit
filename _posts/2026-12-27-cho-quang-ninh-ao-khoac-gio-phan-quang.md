@@ -33,13 +33,13 @@ Logo Chợ Quảng Ninh được in lụa ở ngực trước và lưng áo, gi�
 
 Dưới đây là hình ảnh thực tế mẫu áo khoác gió TrueFit sản xuất cho Chợ Quảng Ninh:
 
-![Chợ Quảng Ninh khoác áo mới: 100 áo khoác gió có dải phản quang – ảnh 1](/assets/uploads/kh-cho-quang-ninh-1.png)
+![Chợ Quảng Ninh: 100 áo khoác gió đồng phục phản quang – ảnh 1](/assets/uploads/kh-cho-quang-ninh-1.png)
 
-![Chợ Quảng Ninh khoác áo mới: 100 áo khoác gió có dải phản quang – ảnh 2](/assets/uploads/kh-cho-quang-ninh-2.png)
+![Chợ Quảng Ninh: 100 áo khoác gió đồng phục phản quang – ảnh 2](/assets/uploads/kh-cho-quang-ninh-2.png)
 
-![Chợ Quảng Ninh khoác áo mới: 100 áo khoác gió có dải phản quang – ảnh 3](/assets/uploads/kh-cho-quang-ninh-3.png)
+![Chợ Quảng Ninh: 100 áo khoác gió đồng phục phản quang – ảnh 3](/assets/uploads/kh-cho-quang-ninh-3.png)
 
-![Chợ Quảng Ninh khoác áo mới: 100 áo khoác gió có dải phản quang – ảnh 4](/assets/uploads/kh-cho-quang-ninh-4.png)
+![Chợ Quảng Ninh: 100 áo khoác gió đồng phục phản quang – ảnh 4](/assets/uploads/kh-cho-quang-ninh-4.png)
 
 ## 4. TrueFit – xưởng may đồng phục và sản xuất quà tặng theo yêu cầu
 
