@@ -1,5 +1,5 @@
 ---
-title: "Tenis Club: 50 áo thun cổ trụ đồng phục thành viên"
+title: "Tenis Club đặt 50 áo thun cổ trụ đồng phục thành viên"
 chu_de: dong-phuc
 date: 2026-05-29 19:00:00 +0700
 anh: /assets/uploads/kh-tenis-club-1.png
@@ -33,13 +33,13 @@ Logo câu lạc bộ được in chuyển nhiệt ở ngực trước và lưng 
 
 Dưới đây là hình ảnh thực tế mẫu áo thun cổ trụ TrueFit sản xuất cho Tenis Club:
 
-![Tenis Club: 50 áo thun cổ trụ đồng phục thành viên – ảnh 1](/assets/uploads/kh-tenis-club-1.png)
+![Tenis Club đặt 50 áo thun cổ trụ đồng phục thành viên – ảnh 1](/assets/uploads/kh-tenis-club-1.png)
 
-![Tenis Club: 50 áo thun cổ trụ đồng phục thành viên – ảnh 2](/assets/uploads/kh-tenis-club-2.png)
+![Tenis Club đặt 50 áo thun cổ trụ đồng phục thành viên – ảnh 2](/assets/uploads/kh-tenis-club-2.png)
 
-![Tenis Club: 50 áo thun cổ trụ đồng phục thành viên – ảnh 3](/assets/uploads/kh-tenis-club-3.png)
+![Tenis Club đặt 50 áo thun cổ trụ đồng phục thành viên – ảnh 3](/assets/uploads/kh-tenis-club-3.png)
 
-![Tenis Club: 50 áo thun cổ trụ đồng phục thành viên – ảnh 4](/assets/uploads/kh-tenis-club-4.png)
+![Tenis Club đặt 50 áo thun cổ trụ đồng phục thành viên – ảnh 4](/assets/uploads/kh-tenis-club-4.png)
 
 ## 4. TrueFit – xưởng may đồng phục và sản xuất quà tặng theo yêu cầu
 

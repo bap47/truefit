@@ -1,5 +1,5 @@
 ---
-title: "Đại sứ quán Việt Nam tại Brunei: 100 túi pouch quà tặng"
+title: "Đại sứ quán Việt Nam tại Brunei đặt 100 túi pouch quà tặng"
 chu_de: qua-tang
 date: 2026-03-06 10:00:00 +0700
 anh: /assets/uploads/kh-dai-su-quan-viet-nam-brunei-1.png
@@ -33,13 +33,13 @@ Logo được in PET ở mặt trước túi, sắc nét trên nền tối. Màu
 
 Dưới đây là hình ảnh thực tế mẫu túi pouch TrueFit sản xuất cho Đại sứ quán Việt Nam tại Brunei:
 
-![Đại sứ quán Việt Nam tại Brunei: 100 túi pouch quà tặng – ảnh 1](/assets/uploads/kh-dai-su-quan-viet-nam-brunei-1.png)
+![Đại sứ quán Việt Nam tại Brunei đặt 100 túi pouch quà tặng – ảnh 1](/assets/uploads/kh-dai-su-quan-viet-nam-brunei-1.png)
 
-![Đại sứ quán Việt Nam tại Brunei: 100 túi pouch quà tặng – ảnh 2](/assets/uploads/kh-dai-su-quan-viet-nam-brunei-2.png)
+![Đại sứ quán Việt Nam tại Brunei đặt 100 túi pouch quà tặng – ảnh 2](/assets/uploads/kh-dai-su-quan-viet-nam-brunei-2.png)
 
-![Đại sứ quán Việt Nam tại Brunei: 100 túi pouch quà tặng – ảnh 3](/assets/uploads/kh-dai-su-quan-viet-nam-brunei-3.png)
+![Đại sứ quán Việt Nam tại Brunei đặt 100 túi pouch quà tặng – ảnh 3](/assets/uploads/kh-dai-su-quan-viet-nam-brunei-3.png)
 
-![Đại sứ quán Việt Nam tại Brunei: 100 túi pouch quà tặng – ảnh 4](/assets/uploads/kh-dai-su-quan-viet-nam-brunei-4.png)
+![Đại sứ quán Việt Nam tại Brunei đặt 100 túi pouch quà tặng – ảnh 4](/assets/uploads/kh-dai-su-quan-viet-nam-brunei-4.png)
 
 ## 4. TrueFit – xưởng may đồng phục và sản xuất quà tặng theo yêu cầu
 

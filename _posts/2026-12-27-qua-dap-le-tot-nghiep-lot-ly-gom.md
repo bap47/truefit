@@ -1,5 +1,5 @@
 ---
-title: "Quà đáp lễ tốt nghiệp: 50 lót ly gốm in UV"
+title: "50 lót ly gốm in UV làm quà đáp lễ tốt nghiệp"
 chu_de: qua-tang
 date: 2026-08-17 19:00:00 +0700
 anh: /assets/uploads/kh-qua-dap-le-tot-nghiep-1.png
@@ -33,11 +33,11 @@ Lót ly giúp giữ mặt bàn khô ráo khi đặt ly nước, đồng thời l
 
 Dưới đây là hình ảnh thực tế lót ly gốm TrueFit thực hiện làm quà đáp lễ tốt nghiệp:
 
-![Quà đáp lễ tốt nghiệp: 50 lót ly gốm in UV – ảnh 1](/assets/uploads/kh-qua-dap-le-tot-nghiep-1.png)
+![50 lót ly gốm in UV làm quà đáp lễ tốt nghiệp – ảnh 1](/assets/uploads/kh-qua-dap-le-tot-nghiep-1.png)
 
-![Quà đáp lễ tốt nghiệp: 50 lót ly gốm in UV – ảnh 2](/assets/uploads/kh-qua-dap-le-tot-nghiep-2.png)
+![50 lót ly gốm in UV làm quà đáp lễ tốt nghiệp – ảnh 2](/assets/uploads/kh-qua-dap-le-tot-nghiep-2.png)
 
-![Quà đáp lễ tốt nghiệp: 50 lót ly gốm in UV – ảnh 3](/assets/uploads/kh-qua-dap-le-tot-nghiep-3.png)
+![50 lót ly gốm in UV làm quà đáp lễ tốt nghiệp – ảnh 3](/assets/uploads/kh-qua-dap-le-tot-nghiep-3.png)
 
 ## 4. TrueFit – xưởng may đồng phục và sản xuất quà tặng theo yêu cầu
 

@@ -1,5 +1,5 @@
 ---
-title: "JBL 80 năm: 5.000 combo túi pouch và túi tote quà tặng"
+title: "JBL đặt 5.000 combo túi pouch và túi tote mừng 80 năm"
 chu_de: qua-tang
 date: 2026-11-01 19:00:00 +0700
 anh: /assets/uploads/kh-jbl-combo-pouch-tote-1.png
@@ -33,13 +33,13 @@ Logo JBL trên túi pouch được thêu vi tính, còn túi tote được in ch
 
 Dưới đây là hình ảnh thực tế combo túi pouch và túi tote TrueFit sản xuất cho JBL:
 
-![JBL 80 năm: 5.000 combo túi pouch và túi tote quà tặng – ảnh 1](/assets/uploads/kh-jbl-combo-pouch-tote-1.png)
+![JBL đặt 5.000 combo túi pouch và túi tote mừng 80 năm – ảnh 1](/assets/uploads/kh-jbl-combo-pouch-tote-1.png)
 
-![JBL 80 năm: 5.000 combo túi pouch và túi tote quà tặng – ảnh 2](/assets/uploads/kh-jbl-combo-pouch-tote-2.png)
+![JBL đặt 5.000 combo túi pouch và túi tote mừng 80 năm – ảnh 2](/assets/uploads/kh-jbl-combo-pouch-tote-2.png)
 
-![JBL 80 năm: 5.000 combo túi pouch và túi tote quà tặng – ảnh 3](/assets/uploads/kh-jbl-combo-pouch-tote-3.png)
+![JBL đặt 5.000 combo túi pouch và túi tote mừng 80 năm – ảnh 3](/assets/uploads/kh-jbl-combo-pouch-tote-3.png)
 
-![JBL 80 năm: 5.000 combo túi pouch và túi tote quà tặng – ảnh 4](/assets/uploads/kh-jbl-combo-pouch-tote-4.jpg)
+![JBL đặt 5.000 combo túi pouch và túi tote mừng 80 năm – ảnh 4](/assets/uploads/kh-jbl-combo-pouch-tote-4.jpg)
 
 ## 4. TrueFit – xưởng may đồng phục và sản xuất quà tặng theo yêu cầu
 

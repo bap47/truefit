@@ -1,5 +1,5 @@
 ---
-title: "JBL Fest 2025: 5.000 mini bag quà tặng khách hàng"
+title: "JBL tặng khách hàng 5.000 mini bag từ JBL Fest 2025"
 chu_de: su-kien
 date: 2026-03-06 15:00:00 +0700
 anh: /assets/uploads/kh-jbl-1.png
@@ -21,13 +21,13 @@ Túi kích thước 8 × 11 × 4 cm, vải bố 600D PVC, lót polyester 210D, k
 
 Xem thông số chi tiết tại trang dự án [Mini bag JBL](/khach-hang/jbl/).
 
-![JBL Fest 2025: 5.000 mini bag quà tặng khách hàng – ảnh 1](/assets/uploads/kh-jbl-1.png)
+![JBL tặng khách hàng 5.000 mini bag từ JBL Fest 2025 – ảnh 1](/assets/uploads/kh-jbl-1.png)
 
-![JBL Fest 2025: 5.000 mini bag quà tặng khách hàng – ảnh 2](/assets/uploads/kh-jbl-2.jpg)
+![JBL tặng khách hàng 5.000 mini bag từ JBL Fest 2025 – ảnh 2](/assets/uploads/kh-jbl-2.jpg)
 
-![JBL Fest 2025: 5.000 mini bag quà tặng khách hàng – ảnh 3](/assets/uploads/kh-jbl-3.jpg)
+![JBL tặng khách hàng 5.000 mini bag từ JBL Fest 2025 – ảnh 3](/assets/uploads/kh-jbl-3.jpg)
 
-![JBL Fest 2025: 5.000 mini bag quà tặng khách hàng – ảnh 4](/assets/uploads/kh-jbl-4.jpg)
+![JBL tặng khách hàng 5.000 mini bag từ JBL Fest 2025 – ảnh 4](/assets/uploads/kh-jbl-4.jpg)
 
 ## Tổng kết
 

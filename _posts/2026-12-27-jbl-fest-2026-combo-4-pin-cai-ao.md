@@ -1,5 +1,5 @@
 ---
-title: "JBL Fest 2026: 2.000 bộ 4 pin cài áo tráng men"
+title: "2.000 bộ 4 pin cài áo tráng men cho JBL Fest 2026"
 chu_de: su-kien
 date: 2026-12-18 19:00:00 +0700
 anh: /assets/uploads/kh-jbl-pin-canh-buom-1.png
@@ -17,9 +17,9 @@ Bộ 4 mẫu khác nhau cũng khiến người nhận muốn có đủ cả bộ
 
 ## Bộ pin tại JBL Fest 2026
 
-![JBL Fest 2026: 2.000 bộ 4 pin cài áo tráng men – ảnh 1](/assets/uploads/kh-jbl-quat-3.jpg)
+![2.000 bộ 4 pin cài áo tráng men cho JBL Fest 2026 – ảnh 1](/assets/uploads/kh-jbl-quat-3.jpg)
 
-![JBL Fest 2026: 2.000 bộ 4 pin cài áo tráng men – ảnh 2](/assets/uploads/kh-jbl-quat-4.jpg)
+![2.000 bộ 4 pin cài áo tráng men cho JBL Fest 2026 – ảnh 2](/assets/uploads/kh-jbl-quat-4.jpg)
 
 ## TrueFit triển khai bộ pin thế nào
 
@@ -27,13 +27,13 @@ Mỗi bộ gồm 4 pin hợp kim kẽm tráng men, chân cài cánh bướm, kí
 
 Xem thông số chi tiết tại trang dự án [Combo 4 pin cài áo JBL](/khach-hang/jbl-pin-canh-buom/).
 
-![JBL Fest 2026: 2.000 bộ 4 pin cài áo tráng men – ảnh 1](/assets/uploads/kh-jbl-pin-canh-buom-1.png)
+![2.000 bộ 4 pin cài áo tráng men cho JBL Fest 2026 – ảnh 1](/assets/uploads/kh-jbl-pin-canh-buom-1.png)
 
-![JBL Fest 2026: 2.000 bộ 4 pin cài áo tráng men – ảnh 2](/assets/uploads/kh-jbl-pin-canh-buom-2.png)
+![2.000 bộ 4 pin cài áo tráng men cho JBL Fest 2026 – ảnh 2](/assets/uploads/kh-jbl-pin-canh-buom-2.png)
 
-![JBL Fest 2026: 2.000 bộ 4 pin cài áo tráng men – ảnh 3](/assets/uploads/kh-jbl-pin-canh-buom-3.png)
+![2.000 bộ 4 pin cài áo tráng men cho JBL Fest 2026 – ảnh 3](/assets/uploads/kh-jbl-pin-canh-buom-3.png)
 
-![JBL Fest 2026: 2.000 bộ 4 pin cài áo tráng men – ảnh 4](/assets/uploads/kh-jbl-pin-canh-buom-4.jpg)
+![2.000 bộ 4 pin cài áo tráng men cho JBL Fest 2026 – ảnh 4](/assets/uploads/kh-jbl-pin-canh-buom-4.jpg)
 
 ## Tổng kết
 
