@@ -1,11 +1,11 @@
 ---
-title: "Red Dragon Landscape đặt 50 áo bảo hộ đồng phục"
+title: "Rồng Đỏ đặt 50 áo bảo hộ đồng phục"
 chu_de: dong-phuc
 date: 2026-05-24 19:00:00 +0700
 anh: /assets/uploads/kh-rong-do-1.png
-mo_ta: "Red Dragon Landscape (Công ty TNHH TMDV Rồng Đỏ) trang bị cho đội ngũ 50 áo bảo hộ đồng phục màu đỏ đô do TrueFit thiết kế riêng. Vải chuyên dụng chống sờn, bền bỉ mà vẫn thoáng mát."
+mo_ta: "Công ty TNHH TMDV Rồng Đỏ trang bị cho đội ngũ 50 áo bảo hộ đồng phục màu đỏ đô do TrueFit thiết kế riêng. Vải chuyên dụng chống sờn, bền bỉ mà vẫn thoáng mát."
 ---
-Red Dragon Landscape (Công ty TNHH TMDV Rồng Đỏ) vừa trang bị cho đội ngũ 50 áo bảo hộ đồng phục do TrueFit thiết kế riêng và sản xuất. Áo bền bỉ, chuyên nghiệp mà vẫn thoáng mát khi làm việc ngoài trời.
+Công ty TNHH TMDV Rồng Đỏ vừa trang bị cho đội ngũ 50 áo bảo hộ đồng phục do TrueFit thiết kế riêng và sản xuất. Áo bền bỉ, chuyên nghiệp mà vẫn thoáng mát khi làm việc ngoài trời.
 
 ## Áo bảo hộ cho công việc ngoài trời
 
@@ -17,15 +17,15 @@ Red Dragon Landscape (Công ty TNHH TMDV Rồng Đỏ) vừa trang bị cho đ�
 
 Xem thêm tại trang dự án [Rồng Đỏ](/khach-hang/rong-do/).
 
-![Red Dragon Landscape đặt 50 áo bảo hộ đồng phục – ảnh 1](/assets/uploads/kh-rong-do-1.png)
+![Rồng Đỏ đặt 50 áo bảo hộ đồng phục – ảnh 1](/assets/uploads/kh-rong-do-1.png)
 
-![Red Dragon Landscape đặt 50 áo bảo hộ đồng phục – ảnh 2](/assets/uploads/kh-rong-do-2.png)
+![Rồng Đỏ đặt 50 áo bảo hộ đồng phục – ảnh 2](/assets/uploads/kh-rong-do-2.png)
 
-![Red Dragon Landscape đặt 50 áo bảo hộ đồng phục – ảnh 3](/assets/uploads/kh-rong-do-3.png)
+![Rồng Đỏ đặt 50 áo bảo hộ đồng phục – ảnh 3](/assets/uploads/kh-rong-do-3.png)
 
-![Red Dragon Landscape đặt 50 áo bảo hộ đồng phục – ảnh 4](/assets/uploads/kh-rong-do-4.png)
+![Rồng Đỏ đặt 50 áo bảo hộ đồng phục – ảnh 4](/assets/uploads/kh-rong-do-4.png)
 
-![Red Dragon Landscape đặt 50 áo bảo hộ đồng phục – ảnh 5](/assets/uploads/kh-rong-do-5.png)
+![Rồng Đỏ đặt 50 áo bảo hộ đồng phục – ảnh 5](/assets/uploads/kh-rong-do-5.png)
 
 ## Tổng kết
 
