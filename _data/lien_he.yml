@@ -12,18 +12,14 @@ telegram_url: https://script.google.com/macros/s/AKfycbxfDXgSif6Ri-CDmSvc0ycQm34
 kenh:
   - ten: Zalo
     link: https://zalo.me/0909914059
-    icon: /assets/uploads/image 1.png
   - ten: Gọi điện
     link: tel:0909914059
-    icon: /assets/uploads/Group 4.png
   - ten: Gmail
     link: mailto:truefit.hello@gmail.com
-    icon: /assets/uploads/Mail.png
   - ten: LinkedIn
     link: https://www.linkedin.com/company/truefituniform
   - ten: Facebook
     link: https://www.facebook.com/truefituniform
-    icon: /assets/uploads/Group 5.png
   - ten: Instagram
     link: https://www.instagram.com/truefituniform
   - ten: TikTok
