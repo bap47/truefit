@@ -1,5 +1,5 @@
 ---
-title: Kè Café
+title: Kè Kafé
 logo: /assets/uploads/logo-ke-cafe.png
 thu_vien:
   - /assets/uploads/kh-ke-cafe-1.png
